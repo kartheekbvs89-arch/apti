@@ -1,0 +1,2099 @@
+{
+  "num": 25,
+  "title": "Volume and Surface Area",
+  "section": "Arithmetical Ability",
+  "theory": "25 Volume and Surface Areas\nIMPORTANT FORMULAE\nI. Cuboid\nLet length = l, breadth = b and height = h units. Then,\n1. Volume = (l × b × h) cubic units.\n2. Surface area = 2 ( lb + bh + lh) sq. units.\n3. Diagonal = 22 2units. lb++ h\nII. Cube\nLet each edge of a cube be of length a. Then,\n1. Volume = a3 cubic units.\n2. Surface area = 6a2 sq. units.\n3. Diagonal = 3 units.a\nIII. Cylinder\nLet radius of base = r and Height (or length) = h. Then,\n1. Volume = (π r2h) cubic units.\n2. Curved surface area = (2π rh) sq. units.\n3. Total surface area = (2π rh + 2π r 2) sq. units\n= 2π r (h + r) sq. units.\nIV. Cone\nLet radius of base = r and Height = h. Then,\n1. Slant height, 22units. l hr=+\n2. Volume = 21\n3rhπ cubic units.\n3. Curved surface area = (π rl) sq. units.\n4. Total surface area = (π rl + π r2) sq. units.\nV. Frustum of a Cone\nWhen a cone is cut by a plane parallel to the base of the\ncone then the portion between the plane and the base is\ncalled the frustum of the cone.\nLet radius of base = R, radius of top = r, and height = h. Then,\n1. Volume = 22( ) cubic units.3hR r Rrπ++\n2. Slant height, l = 22( – ) units.Rr h +\n3. Lateral (or curved) surface area = p.l (R + r) sq. units.\n4. Total surface area = p [R2 + r2 + l ( R + r)] sq. units .\nVI. Sphere\nLet the radius of the sphere be r. Then,\n1. Volume = 34\n3rπ cubic units.\n2. Surface area = (4π r2) sq. units.\nVOLUME AND SURFACE AREAS 767\nVII. Hemisphere\nLet the radius of a hemisphere be r. Then,\n1. Volume = π32\n3r cubic units.\n2. Curved surface area = (2π r2) sq. units.\n3. Total surface area = (3π r2) sq. units.\nVIII. Pyramid\n1. Volume = ××1area of base height.3\n2. Whole surface area = Area of base + Area of each of the lateral faces\nRemember : 1 litre = 1000 cm3.r",
+  "formulas": [
+    "1. Volume = (l × b × h) cubic units.",
+    "2. Surface area = 2 ( lb + bh + lh) sq. units.",
+    "3. Diagonal = 22 2units. lb++ h",
+    "1. Volume = a3 cubic units.",
+    "2. Surface area = 6a2 sq. units.",
+    "3. Diagonal = 3 units.a",
+    "1. Volume = (π r2h) cubic units.",
+    "2. Curved surface area = (2π rh) sq. units.",
+    "3. Total surface area = (2π rh + 2π r 2) sq. units",
+    "= 2π r (h + r) sq. units.",
+    "1. Slant height, 22units. l hr=+",
+    "2. Volume = 21",
+    "3. Curved surface area = (π rl) sq. units.",
+    "4. Total surface area = (π rl + π r2) sq. units.",
+    "1. Volume = 22( ) cubic units.3hR r Rrπ++",
+    "2. Slant height, l = 22( – ) units.Rr h +",
+    "3. Lateral (or curved) surface area = p.l (R + r) sq. units.",
+    "4. Total surface area = p [R2 + r2 + l ( R + r)] sq. units .",
+    "1. Volume = 34",
+    "2. Surface area = (4π r2) sq. units.",
+    "1. Volume = π32",
+    "2. Curved surface area = (2π r2) sq. units.",
+    "3. Total surface area = (3π r2) sq. units.",
+    "1. Volume = ××1area of base height.3",
+    "2. Whole surface area = Area of base + Area of each of the lateral faces",
+    "Remember : 1 litre = 1000 cm3.r"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Find the volume and surface area of a cuboid 16 m long , 14 m broad and 7 m high.",
+      "solution": "Volume = (16 × 14 × 7) m3 = 1568 m3.\nSurface area = [2 (16 × 14 + 14 × 7 + 16 × 7)] cm2 = (2 × 434) cm2 = 868 cm2."
+    },
+    {
+      "num": 2,
+      "question": "A room is 12 metres long, 9 metres broad and 8 metres high. Find the length of the longest bamboo pole\nthat can be placed in it. (P.C.S., 2008)",
+      "solution": "Length of the longest pole = Length of the diagonal of the room\n= 222(12) 9 8 m 289 m 17m. ++ = ="
+    },
+    {
+      "num": 3,
+      "question": "The volume of a wall , 5 times as high as it is broad and 8 times as long as it is high , is 12.8 cu. metres.\nFind the breadth of the wall.",
+      "solution": "Let the breadth of the wall be x metres.\nThen, Height = 5x metres and Length = 40x metres.\n∴ x × 5x × 40 x = 12.8 ⇔ x3 = ==12.8 128 64.200 2000 1000\nSo, x = =× =44m 100 cm 40 cm.10 10"
+    },
+    {
+      "num": 4,
+      "question": "Find the number of bricks , each measuring 24 cm × 12 cm × 8 cm , required to construct a wall 24 m long ,\n8m high and 60 cm thick , if 10% of the wall is filled with mortar? (M.B.A., 2010)",
+      "solution": "Volume of the wall = (2400 × 800 × 60) cu. cm.\nVolume of bricks = 90% of the volume of the wall\n= × ×× 902400 800 60 cu. cm.100\nVolume of 1 brick = (24 × 12 × 8) cu. cm.\n∴ Number of bricks = 2400 800 60 9045000.100 24 12 8 ×××=×× "
+    },
+    {
+      "num": 5,
+      "question": "A rectangular sheet of paper, 10 cm long and 8 cm wide has squares of side 2 cm cut from each of its\ncorners. The sheet is then folded to form a tray of depth 2 cm. Find the volume of this tray. (R.R.B., 2006)",
+      "solution": "Clearly, we have:\nLength of the tray = (10 – 2 × 2) cm = 6 cm.\nBreadth of the tray = (8 – 2 × 2) cm = 4 cm.\nDepth of the tray = 2 cm.\n∴ Volume of the tray = (6 × 4 × 2) cm3 = 48 cm3."
+    },
+    {
+      "num": 6,
+      "question": "Water flows into a tank 200 m × 150 m through a rectangular pipe 1.5 m × 1.25 m @ 20 kmph. In what time\n(in minutes ) will the water rise by 2 metres?",
+      "solution": "Volume required in the tank = (200 × 150 × 2) m3 = 60000 m3.\n768 QUANTITATIVE APTITUDE\nLength of water column flown in 1 min. = 20 1000 1000m m.60 3× = \nVolume flown per minute = 33 10001.5 1.25 m 625 m .3×× = \n∴ Required time = 60000min. 96 min.625= "
+    },
+    {
+      "num": 7,
+      "question": "The dimensions of an open box are 50 cm , 40 cm and 23 cm. Its thickness is 3 cm. If 1 cubic cm of metal\nused in the box weighs 0.5 gms , find the weight of the box.",
+      "solution": "Volume of the metal used in the box = External volume – Internal volume\n= [(50 × 40 × 23) – (44 × 34 × 20)] cm3\n= 16080 cm3.\n∴ Weight of the metal = 16080 0.5kg 8.04 kg.1000× = "
+    },
+    {
+      "num": 8,
+      "question": "The diagonal of a cube is 6 3 cm. Find its volume and surface area.",
+      "solution": "Let the edge of the cube be a.\n∴ 3 6 3 6.aa= ⇒=\nSo, Volume = a3 = (6 × 6 × 6) cm3 = 216 cm3.\nSurface area = 6a2 = (6 × 6 × 6) cm2 = 216 cm2."
+    },
+    {
+      "num": 9,
+      "question": "The surface area of a cube is 1734 sq. cm. Find its volume.",
+      "solution": "Let the edge of the cube be a. Then,\n6 a2 = 1734 ⇒ a2 = 289 ⇒ a = 17 cm.\n∴ Volume = a3 = (17)3 cm3 = 4913 cm3."
+    },
+    {
+      "num": 10,
+      "question": "A rectangular block 6 cm by 12 cm by 15 cm is cut up into an exact number of equal cubes. Find the least\npossible number of cubes.",
+      "solution": "Volume of the block = (6 × 12 × 15) cm3 = 1080 cm3.\nSide of the largest cube = H.C.F. of 6 cm, 12 cm, 15 cm = 3 cm.\nVolume of this cube = (3 × 3 × 3) cm3 = 27 cm3.\nNumber of cubes = 108040.27= "
+    },
+    {
+      "num": 11,
+      "question": "A cube of edge 15 cm is immersed completely in a rectangular vessel containing water. If the dimensions of\nthe base of vessel are 20 cm × 15 cm , find the rise in water level. (R.R.B., 2003)",
+      "solution": "Increase in volume = Volume of the cube = (15 × 15 × 15) cm3.\n∴ Rise in water level = 15 15 15 Volumecm 11.25 cm.Area 20 15 ×× ==    × "
+    },
+    {
+      "num": 12,
+      "question": "Three solid cubes of sides 1 cm , 6 cm and 8 cm are melted to form a new cube. Find the surface area of the\ncube so formed. (Bank P.O., 2009)",
+      "solution": "Volume of new cube = (13 + 63 + 83) cm3 = 729 cm3.\nEdge of new cube = 3729 cm 9 cm. =\n∴ Surface area of the new cube = (6 × 9 × 9) cm2 = 486 cm2."
+    },
+    {
+      "num": 13,
+      "question": "If each edge of a cube is increased by 50% , find the percentage increase in its surface area. (R.R.B., 2010)",
+      "solution": "Let original length of each edge = a. Then, original surface area = 6a2.\nNew edge = 150 3(150% of ) = .100 2aaa= \nNew surface area = 2\n2 3 276.22aa×=\nIncrease percent in surface area = 2\n215 1100 % 125%.2 6a\na×× = \nVOLUME AND SURFACE AREAS 769"
+    },
+    {
+      "num": 14,
+      "question": "Two cubes have their volumes in the ratio 1 : 27. Find the ratio of their surface areas. (A.A.O. Exam, 2010)",
+      "solution": "Let their edges be a and b. Then, 33 3\n31 11or or .27 3 3aa a\nbb b = ==   \n∴ Ratio of their surface areas = 2 22\n2261, . ., 1 : 9.9 6aa aieb bb== = "
+    },
+    {
+      "num": 15,
+      "question": "Find the volume , curved surface area and the total surface area of a cylinder with diameter of base 7 cm\nand height 40 cm.",
+      "solution": "Volume = 2 33 22 7 740 cm 1540 cm .7 22rhπ = ××× = \nCurved surface area = 22 22 72 2 40 cm 880 cm .72rhπ = × ×× = \nTotal surface area = 2prh + 2pr2 = 2pr (h + r)\n= 22 22 72 (40 3.5) cm 957 cm .72× ×× + ="
+    },
+    {
+      "num": 16,
+      "question": "If the capacity of a cylindrical tank is 1848 m3 and the diameter of its base is 14 m , then find the depth\nof the tank.",
+      "solution": "Let the depth of the tank be h metres. Then,\np × (7)2 × h = 1848 ⇔ h = 711848 12 m.22 7 7×× =× "
+    },
+    {
+      "num": 17,
+      "question": "2.2 cubic dm of lead is to be drawn into a cylindrical wire 0.50 cm in diam eter. Find the length of the wire\nin metres.",
+      "solution": "Let the length of the wire be h metres. Then,\n2100 100 0.50 2.2 2.2 7112 m.2 100 1000 1000 0.25 0.25 22hh   ×π× × = ⇔ = × × =  ××  "
+    },
+    {
+      "num": 18,
+      "question": "How many iron rods , each of length 7 m and diameter 2 cm can be made out of 0.88 cubic metre of iron?",
+      "solution": "Volume of 1 rod = 22 1 1 117 cu. m = cu. m.7 100 100 5000××× \nVolume of iron = 0.88 cu. m.\nNumber of rods = 50000.88 400.11×= "
+    },
+    {
+      "num": 19,
+      "question": "A well with 14 m inside diameter is dug 10 m deep. Earth taken out of it has been evenly spread all around\nit to a width of 21 m to form an embankment. Find the height of the embankment. (L.I.C.A.AO., 2007)",
+      "solution": "Volume of earth dug out = 33 227 7 10 m 1540 m .7××× = \nArea of embankment = 22 2 22 22[(28) – (7) ] 35 21 m77× = ××  = 2310 m2.\n∴ Height of embankment = Volume 1540 2m m.Area 2310 3  ==     "
+    },
+    {
+      "num": 20,
+      "question": "The radii of the bases of two cylinders are in the ratio 3 : 5 and their heights are in the ratio 2 : 3. Find\nthe ratio of their curved surface areas. (C.P.O., 2007)",
+      "solution": "Let the radii of the cylinders be 3 x, 5x and their heights be 2 y, 3y respectively.\nThen, Ratio of their curved surface areas = 232 22:5 .253 5xy\nxyπ× ×==π× ×"
+    },
+    {
+      "num": 21,
+      "question": "If 1 cubic cm of cast iron weighs 21 gms , then find the weight of a cast iron pipe of length 1 metre with a\nbore of 3 cm and in which thickness of the metal is 1 cm.",
+      "solution": "Inner radius = 3cm2 = 1.5 cm,\n770 QUANTITATIVE APTITUDE\nOuter radius = (1.5 + 1) cm = 2.5 cm.\n∴ Volume of iron = [ p × (2.5)2 × 100 – p × (1.5)2 × 100] cm3\n= 2 23 3 22 8800100 [(2.5) (1.5) ] cm cm .77×× − = \n∴ Weight of the pipe = 8800 21kg 26.4 kg.7 1000×= "
+    },
+    {
+      "num": 22,
+      "question": "Find the slant height , volume , curved surface area and the whole surface area of a cone of radius 21 cm\nand height 28 cm.",
+      "solution": "Here, r = 21 cm and h = 28 cm.\n∴ Slant height, l = 22 2 2(21) (28) 1225 35 cm. rh+= + = =\nVolume = 2 33 1 1 2221 21 28 cm 12936 cm .3 37rhπ = × ××× = \nCurved surface area = 22 2221 35 cm 2310 cm .7rlπ= × × = \nTotal surface area = 2 22 22( ) 2310 21 21 cm 3696 cm .7rl rπ +π = + × × = "
+    },
+    {
+      "num": 23,
+      "question": "A conical tent is required to accommodate 5 persons and each person needs 16 cm2 of space on the ground\nand 100 cubic metres of air to breathe. Find the vertical height of the tent.",
+      "solution": "Let the radius of the base of the tent be r and the vertical height be h.\nThen, area of the base = pr2.\n∴ pr2 = 16 × 5 = 80 ⇒ r2 = 80.π\nVolume of the tent = π = ×π× × =π21 1 80 80.33 3hrh h\n∴ 80 75 3100 5 80 1500 18 .3 44hhh = ×⇒ = ⇒= =\nHence, height of the tent = 318 m.4"
+    },
+    {
+      "num": 24,
+      "question": "How many metres of cloth 5 m wide will be required to make a conical tent, the radius of whose base is\n7m and height is 24 m? (M.A.T., 2006)",
+      "solution": "Here, r = 7 m and h = 24 m.\nSo, l = 22 2 27 (24) 625 25 m. rh+= + = =\nArea of canvas = prl = 22 227 25 m 550 m .7×× = \n∴ Length of canvas = Area 550m 110 m.Width 5  ==     "
+    },
+    {
+      "num": 25,
+      "question": "The heights of two right circular cones are in the ratio 1 : 2 and the perimeters of their bases are in the\nratio 3 : 4. Find the ratio of their volumes.",
+      "solution": "Let the radii of their bases be r and R and their heights be h and 2 h respectively.\nThen, 23 3 4.2 R4 R4 3rrRrπ=⇒ =⇒=π\n∴ Ratio of volumes = 2\n9 39 : 32.32 14(2 )33rh\nrhπ\n==\nπ\nVOLUME AND SURFACE AREAS 771"
+    },
+    {
+      "num": 26,
+      "question": "If the heights of two cones are in the ratio 7 : 3 and their diameters are in the ratio 6 : 7, what is the ratio\nof their volumes? (M.B.A., 2009)",
+      "solution": "Let the heights of the two cones be 7 h and 3 h and their radii be 6 r and 7 r respectively. Then,\nRatio of their volumes = 2\n21(6 ) 736 7 12 3.1 49 3 7(7 ) 33rh\nrh×π× ××==××π× ×\nHence, required ratio = 12 : 7."
+    },
+    {
+      "num": 27,
+      "question": "The radii of the bases of a cylinder and a cone are in the ratio of 3 : 4 and their heights are in the ratio\n2 : 3. Find the ratio of their volumes.",
+      "solution": "Let the radii of the cylinder and the cone be 3 r and 4 r and their heights be 2 h and 3 h respectively.\n∴ 2\n2Volume of cylinder (3 ) 2 99:8 .1 Volume of cone 8(4 ) 33rh\nrhπ× ×= ==\nπ× ×"
+    },
+    {
+      "num": 28,
+      "question": "A conical vessel , whose internal radius is 12 cm and height 50 cm , is full of liquid. The contents are\nemptied into a cylindrical vessel with internal radius 10 cm. Find the height to which the liquid rises in\nthe cylindrical vessel.",
+      "solution": "Volume of the liquid in the cylindrical vessel\n= Volume of the conical vessel\n= 33 22 4 12 50 1 2212 12 50 cm cm .37 7×× ×  × ××× =  \nLet the height of the liquid in the vessel be h.\nThen, 22 4 12 50 4 12 50 2210 10 or 24 cm.7 7 10 10hh × ×× ××××× = = =× "
+    },
+    {
+      "num": 29,
+      "question": "The radius and height of a right solid circular cone are r and h respectively.\nA conical cavity of radius r\n2 and height h\n2 is cut out of this cone. What is\nthe whole surface area of the rest of the portion?",
+      "solution": "Clearly, required surface area = Total surface area of bigger cone\n+ Curved surface area of smaller cone – Area of base of smaller cone\n= ( )22 2\n22 2–22 2 2rr h rrr h r  π + +π +π + π       \n= 22 2\n22 2–24 4rhrrrr h r+ πππ + +π +\n= 2\n22 2 22–44rrr rh r rhπππ + +π + +\n= 22 2 22 244 –\n4r rh r r rh rπ + + π +π + π\n= ( )22 2\n22535 3.44rr h r rrh rπ + +π π= ++"
+    },
+    {
+      "num": 30,
+      "question": "In a rocket shaped firecracker, explosive powder is to be filled up inside the metallic enclosure. The metallic\nenclosure is made up of a cylindrical base and conical top with the base of radius 8 cm. The ratio of height\nof cylinder and cone is 5 : 3. A cylindrical hole is drilled through the metal solid with height one-third\nthe height of metal solid. What should be the radius of the hole, so that volume of the hole (in which gun\npowder is to be filled up) is half of the volume of metal after drilling? (I.I.F.T., 2010)",
+      "solution": "Let the height of cylinder and cone be 5 x and 3 x cm respectively.\nThen, height of metal solid = (5 x + 3x) cm = 8 x cm.\n772 QUANTITATIVE APTITUDE\nHeight of hole = 8cm.3x\nRadius of cylinder = Radius of cone = 8 cm.\nLet the radius of the hole be r cm.\nVolume of metal solid after drilling\n= Volume of cylinder + Volume of cone – Volume of hole\n= 2 22 3 1885 83 – c m33xx xrπ× × + π× × π × = 238320 64 – . cm3xx xrπ+ π π  = 238384 – . cm .3xxrππ \n∴ 22 288 8384 – · 2 · 3 . 38433 3xx xxr r r xπ π =π ⇒π = π ⇒ r2 = 38448.8=\n⇒ r = 4 3 cm."
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "A cuboid has .......... edges. (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "16\n 2. 1 litre is equal to"
+        ],
+        [
+          "a",
+          "1 cu. cm"
+        ],
+        [
+          "b",
+          "10 cu. cm"
+        ],
+        [
+          "c",
+          "100 cu. cm"
+        ],
+        [
+          "d",
+          "1000 cu. cm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 3,
+      "question": "A rectangular water tank is 8 m high, 6 m long\nand 2.5 m wide. How many litres of water can it\nhold? (R.R.B., 2008)",
+      "options": [
+        [
+          "a",
+          "120 litres"
+        ],
+        [
+          "b",
+          "1200 litres"
+        ],
+        [
+          "c",
+          "12000 litres"
+        ],
+        [
+          "d",
+          "120000 litres"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 4,
+      "question": "The dimensions of a cuboid are 7cm, 11 cm and 13\ncm. The total surface area is (Teachers‘ Exam, 2011)",
+      "options": [
+        [
+          "a",
+          "311 cm2"
+        ],
+        [
+          "b",
+          "622 cm2"
+        ],
+        [
+          "c",
+          "1001 cm2"
+        ],
+        [
+          "d",
+          "2002 cm2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 5,
+      "question": "A closed aquarium of dimensions 30 cm × 25 cm\n× 20 cm is made up entirely of glass plates held\ntogether with tapes. The total length of tape required\nto hold the plates together (ignore the overlapping\ntapes) is (Hotel Management, 2009)",
+      "options": [
+        [
+          "a",
+          "75 cm"
+        ],
+        [
+          "b",
+          "120 cm"
+        ],
+        [
+          "c",
+          "150 cm"
+        ],
+        [
+          "d",
+          "300 cm"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 6,
+      "question": "The dimensions of a room are 15 m, 10 m and 8\nm. The volume of a bag is 2.25 m3. The maximum\nnumber of bags that can be a accommodated in the\nroom is",
+      "options": [
+        [
+          "a",
+          "531"
+        ],
+        [
+          "b",
+          "533"
+        ],
+        [
+          "c",
+          "535"
+        ],
+        [
+          "d",
+          "550"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 7,
+      "question": "A rectangular water reservoir contains 42000 litres of\nwater. If the length of reservoir is 6 m and breadth of\nthe reservoir is 3.5 m, then the depth of the reservoir\nwill be (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "2 m"
+        ],
+        [
+          "b",
+          "5 m"
+        ],
+        [
+          "c",
+          "6 m"
+        ],
+        [
+          "d",
+          "8 m"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 8,
+      "question": "A cistern 6 m long and 4 m wide contains water up\nto a depth of 1 m 25 cm. The total area of the wet\nsurface is",
+      "options": [
+        [
+          "a",
+          "49 m2"
+        ],
+        [
+          "b",
+          "50 m2"
+        ],
+        [
+          "c",
+          "53.5 m2"
+        ],
+        [
+          "d",
+          "55 m2 9. A boat having a length 3 m and breadth 2 m is \nfloating on a lake. The boat sinks by 1 cm when a \nman gets on it. The mass of man is"
+        ],
+        [
+          "a",
+          "12 kg"
+        ],
+        [
+          "b",
+          "60 kg"
+        ],
+        [
+          "c",
+          "72 kg"
+        ],
+        [
+          "d",
+          "96 kg"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 10,
+      "question": "A water tank is 30 m long, 20 m wide and 12\nm deep. It is made of iron sheet which is 3 m\nwide. The tank is open at the top. If the cost\nof the iron sheet is ` 10 per metre, then the\ntotal cost of the iron sheet required to build the\ntank is",
+      "options": [
+        [
+          "a",
+          "` 6000"
+        ],
+        [
+          "b",
+          "` 8000"
+        ],
+        [
+          "c",
+          "` 9000"
+        ],
+        [
+          "d",
+          "` 10000"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 12,
+      "question": "Half cubic metre of gold sheet is extended by\nhammering so as to cover an area of 1 hectare. The\nthickness of the sheet is",
+      "options": [
+        [
+          "a",
+          "0.0005 cm"
+        ],
+        [
+          "b",
+          "0.005 cm"
+        ],
+        [
+          "c",
+          "0.05 cm"
+        ],
+        [
+          "d",
+          "0.5 cm"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 13,
+      "question": "In a shower, 5 cm of rain falls. The volume of water\nthat falls on 1.5 hectares of ground is :",
+      "options": [
+        [
+          "a",
+          "75 cu. m"
+        ],
+        [
+          "b",
+          "750 cu. m"
+        ],
+        [
+          "c",
+          "7500 cu. m"
+        ],
+        [
+          "d",
+          "75000 cu. m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 14,
+      "question": "The breadth of a room is twice its height and half\nits length. The volume of the room is 512 cu. m.\nThe length of the room is (N.M.A.T., 2007)",
+      "options": [
+        [
+          "a",
+          "16 m"
+        ],
+        [
+          "b",
+          "18 m"
+        ],
+        [
+          "c",
+          "20 m"
+        ],
+        [
+          "d",
+          "32 m"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 15,
+      "question": "The length of a cold storage is double its breadth.\nIts height is 3 metres. The area of its four walls\n(including the doors) is 108 m2. Find its volume.",
+      "options": [
+        [
+          "a",
+          "215 m3"
+        ],
+        [
+          "b",
+          "216 m3"
+        ],
+        [
+          "c",
+          "217 m3"
+        ],
+        [
+          "d",
+          "218 m3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 16,
+      "question": "The length of a hall is 20 metres and the width is 16\nmetres. The sum of the areas of the floor and roof\nVOLUME AND SURFACE AREAS 775\nis equal to the sum of the areas of the four walls.\nFind the volume of the hall.",
+      "options": [
+        [
+          "a",
+          "2844.4 m3"
+        ],
+        [
+          "b",
+          "2866.8 m3"
+        ],
+        [
+          "c",
+          "2877.8 m3"
+        ],
+        [
+          "d",
+          "2899.8 m3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 17,
+      "question": "If V be the volume and S be the surface area of a\ncuboid of dimensions a, b, c, then 1\nV is equal to",
+      "options": [
+        [
+          "a",
+          "()2Sabc++"
+        ],
+        [
+          "b",
+          "21 1 1\nSa b c++"
+        ],
+        [
+          "c",
+          "2S\nabc++"
+        ],
+        [
+          "d",
+          "2S (a + b +  c)"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 18,
+      "question": "The volume of a rectangular block of stone is 10368\ndm3. Its dimensions are in the ratio of 3 : 2 : 1. If its\nentire surface is polished at 2 paise per dm2, then\nthe total cost will be",
+      "options": [
+        [
+          "a",
+          "` 31.50"
+        ],
+        [
+          "b",
+          "` 31.68"
+        ],
+        [
+          "c",
+          "` 63"
+        ],
+        [
+          "d",
+          "` 63.36"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 19,
+      "question": "The dimensions of a rectangular box are in the\nratio 2 : 3 : 4 and the difference between the cost\nof covering it with sheet of paper at the rate of\n` 8 and ` 9.50 per square metre is ` 1248. Find the\ndimensions of the box in meters.",
+      "options": [
+        [
+          "a",
+          "2 m, 12 m, 8 m"
+        ],
+        [
+          "b",
+          "4 m, 9 m, 16 m"
+        ],
+        [
+          "c",
+          "8 m, 12 m, 16 m"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 20,
+      "question": "It is required to construct a big rectangular hall to\naccommodate 500 persons, allowing 22.5 m3 space\nper person. The height of the hall is to be kept at\n7.5 m, while the total inner surface area of the walls\nmust be 1200 sq. m. Then the length and breadth of\nthe hall respectively are",
+      "options": [
+        [
+          "a",
+          "40 m and 30 m"
+        ],
+        [
+          "b",
+          "45 m and 35 m"
+        ],
+        [
+          "c",
+          "50 m and 30 m"
+        ],
+        [
+          "d",
+          "60 m and 20 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 21,
+      "question": "A cuboidal water tank contains 216 litres of water.\nIts depth is 1\n3 of its length and breadth is 11of23\nof the difference between length and depth. The\nlength of the tank is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "2 dm"
+        ],
+        [
+          "b",
+          "6 dm"
+        ],
+        [
+          "c",
+          "18 dm"
+        ],
+        [
+          "d",
+          "72 dm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 22,
+      "question": "The length of the longest rod that can be placed in\na room of dimensions 10 m × 10 m × 5 m is\n(S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "15 3"
+        ],
+        [
+          "b",
+          "15"
+        ],
+        [
+          "c",
+          "10 2"
+        ],
+        [
+          "d",
+          "53"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 23,
+      "question": "Find the length of the longest rod that can be placed\nin a room 16 m long, 12 m broad and 210 m3 high.",
+      "options": [
+        [
+          "a",
+          "122 m3"
+        ],
+        [
+          "b",
+          "222 m3"
+        ],
+        [
+          "c",
+          "23 m"
+        ],
+        [
+          "d",
+          "68 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 24,
+      "question": "The volume of a rectangular solid is 210 cm3 and\nthe surface area is 214 cm2. If the area of the base is 42 cm2, then the edges of the rectangular solid are",
+      "options": [
+        [
+          "a",
+          "3, 4 and 5 cm"
+        ],
+        [
+          "b",
+          "4, 5 and 6 cm"
+        ],
+        [
+          "c",
+          "5, 6 and 7 cm"
+        ],
+        [
+          "d",
+          "6, 6 and 8 cm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "How many bricks, each measuring 25 cm × 11.25\ncm × 6 cm, will be needed to build a wall 8 m × 6\nm × 22.5 cm? (M.A.T., 2008)",
+      "options": [
+        [
+          "a",
+          "5600"
+        ],
+        [
+          "b",
+          "6000"
+        ],
+        [
+          "c",
+          "6400"
+        ],
+        [
+          "d",
+          "7200"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 28,
+      "question": "A swimming bath is 24 m long and 15 m broad.\nWhen a number of men dive into the bath, the height\nof the water rises by 1 cm. If the average amount\nof water displaced by one of the men be 0.1 cu. m,\nhow many men are there in the bath?\n(N.M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "32"
+        ],
+        [
+          "b",
+          "36"
+        ],
+        [
+          "c",
+          "42"
+        ],
+        [
+          "d",
+          "46"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 29,
+      "question": "A school room is to be built to accommodate 70\nchildren so as to allow 2.2 m2 of floor and 11 m3 of\nspace for each child. If the room be 14 metres long,\nwhat must be its breadth and height? (M.A.T., 2010)",
+      "options": [
+        [
+          "a",
+          "11 m, 4 m"
+        ],
+        [
+          "b",
+          "11 m, 5 m"
+        ],
+        [
+          "c",
+          "12 m, 5.5 m"
+        ],
+        [
+          "d",
+          "13 m, 6 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 30,
+      "question": "A rectangular tank measuring 5 m × 4.5 m × 2.1 m\nis dug in the centre of the field measuring 13.5 m\nby 2.5 m. The earth dug out is evenly spread over\nthe remaining portion of the field. How much is the\nlevel of the field raised? (M.A.T. 2005)",
+      "options": [
+        [
+          "a",
+          "4 m"
+        ],
+        [
+          "b",
+          "4.1 m"
+        ],
+        [
+          "c",
+          "4.2 m"
+        ],
+        [
+          "d",
+          "4.3 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 31,
+      "question": "A plot of land in the form of a rectangle has\ndimensions 240 m × 180 m. A drainlet 10 m wide\nis dug all around it (outside) and the earth dug out\nis evenly spread over the plot, increasing its surface\nlevel by 25 cm. The depth of the drainlet is\n(M.A.T., 2006)",
+      "options": [
+        [
+          "a",
+          "1.223 m"
+        ],
+        [
+          "b",
+          "1.225 m"
+        ],
+        [
+          "c",
+          "1.227 m"
+        ],
+        [
+          "d",
+          "1.229 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 32,
+      "question": "A cistern, open at the top, is to be lined with sheet\nof lead which weights 27 kg/m2. The cistern is 4.5\nm long and 3 m wide and holds 50 m3. The weight\nof lead required is (M.A.T., 2009)",
+      "options": [
+        [
+          "a",
+          "1660.5 kg"
+        ],
+        [
+          "b",
+          "1764.5 kg"
+        ],
+        [
+          "c",
+          "1860.5 kg"
+        ],
+        [
+          "d",
+          "1864.5 kg\n776 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 33,
+      "question": "If a river 2.5 m deep and 45 m wide is flowing at\nthe rate of 3.6 km per hour, then the amount of\nwater that runs into the sea per minute is",
+      "options": [
+        [
+          "a",
+          "6650 cu. m"
+        ],
+        [
+          "b",
+          "6750 cu. m"
+        ],
+        [
+          "c",
+          "6850 cu. m"
+        ],
+        [
+          "d",
+          "6950 cu. m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 34,
+      "question": "A rectangular water tank is 80 m × 40 m. Water flows\ninto it through a pipe 40 sq. cm at the opening at a\nspeed of 10 km / hr. By how much, the water level\nwill rise in the tank in half an hour?",
+      "options": [
+        [
+          "a",
+          "3cm2"
+        ],
+        [
+          "b",
+          "4cm9"
+        ],
+        [
+          "c",
+          "5cm8"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 35,
+      "question": "A rectangular tank is 225 m by 162 m at the base.\nWith what speed must water flow into it through\nan aperture 60 cm by 45 cm so that the level may\nbe raised 20 cm in 5 hours? (M.A.T., 2006)",
+      "options": [
+        [
+          "a",
+          "5000 m/hr"
+        ],
+        [
+          "b",
+          "5200 m/hr"
+        ],
+        [
+          "c",
+          "5400 m/hr"
+        ],
+        [
+          "d",
+          "5600 m/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 36,
+      "question": "The water in a rectangular reservoir having a base\n80 m by 60 m is 6.5 m deep. In what time can the\nwater be emptied by a pipe of which the cross-section\nis a square of side 20 cm, if the water runs through\nthe pipe at the rate of 15 km per hour?",
+      "options": [
+        [
+          "a",
+          "26 hrs"
+        ],
+        [
+          "b",
+          "42 hrs"
+        ],
+        [
+          "c",
+          "52 hrs"
+        ],
+        [
+          "d",
+          "65 hrs"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 37,
+      "question": "Rita and Meeta both are having lunch boxes of a\ncuboidal shape. Length and breadth of Rita’s lunch\nbox are 10% more than that of Meeta’s lunch box,\nbut the depth of Rita’s lunch box is 20% less than\nthat of Meeta’s lunch box. The ratio of the capacity\nof Rita’s lunch box to that of Meeta’s lunch box is\n(Hotel Management, 2010)",
+      "options": [
+        [
+          "a",
+          "11 : 15"
+        ],
+        [
+          "b",
+          "15 : 11"
+        ],
+        [
+          "c",
+          "121 : 125"
+        ],
+        [
+          "d",
+          "125 : 121"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 38,
+      "question": "The sum of the length, breadth and depth of a cuboid\nis 19 cm and its diagonal is 5 5 cm. It surface area\nis",
+      "options": [
+        [
+          "a",
+          "125 cm2"
+        ],
+        [
+          "b",
+          "236 cm2"
+        ],
+        [
+          "c",
+          "361 cm2"
+        ],
+        [
+          "d",
+          "486 cm2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 39,
+      "question": "The sum of perimeters of the six faces of a cuboid\nis 72 cm and the total surface area of the cuboid is\n16 cm2. Find the longest possible length that can be\nkept inside the cuboid",
+      "options": [
+        [
+          "a",
+          "5.2 cm"
+        ],
+        [
+          "b",
+          "7.8 cm"
+        ],
+        [
+          "c",
+          "8.05 cm"
+        ],
+        [
+          "d",
+          "8.36 cm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 40,
+      "question": "A swimming pool 9 m wide and 12 m long is\n1 m deep on the shallow side and 4 m deep on the\ndeeper side. Its volume is :",
+      "options": [
+        [
+          "a",
+          "208 m3"
+        ],
+        [
+          "b",
+          "270 m3"
+        ],
+        [
+          "c",
+          "360 m3"
+        ],
+        [
+          "d",
+          "408 m3 41. Length of a rectangular solid is increased by 10% \nand breadth is decreased by 10%. Then the volume \nof the solid"
+        ],
+        [
+          "a",
+          "remains unchanged"
+        ],
+        [
+          "b",
+          "decreases by 1%"
+        ],
+        [
+          "c",
+          "decreases by 10%"
+        ],
+        [
+          "d",
+          "increases by 10%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 42,
+      "question": "The length, breadth and height of a cuboid are in\nthe ratio 1 : 2 : 3. The length, breadth and height of\nthe cuboid are increased by 100%, 200% and 200%\nrespectively. Then the increase in the volume of the\ncuboid is",
+      "options": [
+        [
+          "a",
+          "5 times"
+        ],
+        [
+          "b",
+          "6 times"
+        ],
+        [
+          "c",
+          "12 times"
+        ],
+        [
+          "d",
+          "17 times"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 43,
+      "question": "A rectangular piece of cardboard 18 cm × 24 cm\nis made into an open box by cutting a square of 5\ncm side from each corner and building up the side.\nFind the volume of the box in cu. cm.",
+      "options": [
+        [
+          "a",
+          "216"
+        ],
+        [
+          "b",
+          "432"
+        ],
+        [
+          "c",
+          "560"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 44,
+      "question": "An open box is made by cutting the congruent\nsquares from the corners of a rectangular sheet of\ncardboard of dimensions 20 cm × 15 cm. If the side\nof each square is 2 cm, the total outer surface area\nof the box is (Hotel Management, 2010)",
+      "options": [
+        [
+          "a",
+          "148 cm2"
+        ],
+        [
+          "b",
+          "284 cm2"
+        ],
+        [
+          "c",
+          "316 cm2"
+        ],
+        [
+          "d",
+          "460 cm2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 45,
+      "question": "A closed box made of wood of uniform thickness\nhas length, breadth and height 12 cm, 10 cm and\n8 cm respectively. If the thickness of the wood is 1\ncm, the inner surface area is (E.S.T.C., 2006)",
+      "options": [
+        [
+          "a",
+          "264 cm2"
+        ],
+        [
+          "b",
+          "376 cm2"
+        ],
+        [
+          "c",
+          "456 cm2"
+        ],
+        [
+          "d",
+          "696 cm2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 46,
+      "question": "A covered wooden box has the inner measures as\n115 cm, 75 cm and 35 cm and the thickness of wood\nis 2.5 cm. Find the volume of the wood. (M.B.A., 2008)",
+      "options": [
+        [
+          "a",
+          "81000 cu.cm"
+        ],
+        [
+          "b",
+          "81775 cu.cm"
+        ],
+        [
+          "c",
+          "82125 cu.cm"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 47,
+      "question": "The dimensions of an open box are 52 cm × 40 cm\n× 29 cm. Its thickness is 2 cm. If 1 cu. cm of metal\nused in the box weighs 0.5 gm, then the weight of\nthe box is (M.B.A., 2011)",
+      "options": [
+        [
+          "a",
+          "6.832 kg"
+        ],
+        [
+          "b",
+          "7.576 kg"
+        ],
+        [
+          "c",
+          "7.76 kg"
+        ],
+        [
+          "d",
+          "8.56 kg"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 48,
+      "question": "An open box is made of wood 3 cm thick. Its external\ndimensions are 1.46 m, 1.16 m and 8.3 dm. The cost\nof painting the inner surface of the box at 50 paise\nper 100 sq. cm is",
+      "options": [
+        [
+          "a",
+          "` 138.50"
+        ],
+        [
+          "b",
+          "` 277"
+        ],
+        [
+          "c",
+          "` 415. 50"
+        ],
+        [
+          "d",
+          "` 554"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 49,
+      "question": "A cistern of capacity 8000 litres measures externally\n3.3 m by 2.6 m by 1.1 m and its walls are 5 cm thick.\nThe thickness of the bottom is",
+      "options": [
+        [
+          "a",
+          "90 cm"
+        ],
+        [
+          "b",
+          "1 dm"
+        ],
+        [
+          "c",
+          "1 m"
+        ],
+        [
+          "d",
+          "1.1 m\nVOLUME AND SURFACE AREAS 777"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 50,
+      "question": "If a metallic cuboid weighs 16 kg, how much would\na miniature cuboid of metal weigh, if all dimensions\nare reduced to one-fourth of the original?",
+      "options": [
+        [
+          "a",
+          "0.25 kg"
+        ],
+        [
+          "b",
+          "0.50 kg"
+        ],
+        [
+          "c",
+          "0.75 kg"
+        ],
+        [
+          "d",
+          "1 kg"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 51,
+      "question": "A rectangular water tank is open at the top. Its\ncapacity is 24 m3. Its length and breadth are 4 m\nand 3 m respectively. Ignoring the thickness of the\nmaterial used for building the tank, the total cost\nof painting the inner and outer surfaces of the tank\nat the rate of ` 10 per m2 is (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "` 400"
+        ],
+        [
+          "b",
+          "` 500"
+        ],
+        [
+          "c",
+          "` 600"
+        ],
+        [
+          "d",
+          "` 800"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 52,
+      "question": "If the areas of three adjacent faces of a cuboid are\nx, y, z respectively, then the volume of the cuboid\nis (M.B.A. 2005, 2007)",
+      "options": [
+        [
+          "a",
+          "xyz"
+        ],
+        [
+          "b",
+          "2xyz"
+        ],
+        [
+          "c",
+          "xyz"
+        ],
+        [
+          "d",
+          "3xyz"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 53,
+      "question": "If the areas of the three adjacent faces of a cuboidal\nbox are 120 cm2, 72 cm2 and 60 cm2 respectively,\nthen find the volume of the box.",
+      "options": [
+        [
+          "a",
+          "720 cm3"
+        ],
+        [
+          "b",
+          "864 cm3"
+        ],
+        [
+          "c",
+          "7200 cm3"
+        ],
+        [
+          "d",
+          "(72)2 cm3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 54,
+      "question": "If the areas of three adjacent faces of a rectangular\nblock are in the ratio of 2 : 3 : 4 and its volume is\n9000 cu. cm; then the length of the shortest side is",
+      "options": [
+        [
+          "a",
+          "10 cm"
+        ],
+        [
+          "b",
+          "15 cm"
+        ],
+        [
+          "c",
+          "20 cm"
+        ],
+        [
+          "d",
+          "30 cm"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 55,
+      "question": "The dimensions of a certain machine are 48 ″ × 30″\n× 52″. If the size of the machine is increased\nproportionately until the sum of its dimensions\nequals 156 ″, what will be the increase in the shortest\nside? (Campus Recruitment, 2009)",
+      "options": [
+        [
+          "a",
+          "4″"
+        ],
+        [
+          "b",
+          "6″"
+        ],
+        [
+          "c",
+          "8″"
+        ],
+        [
+          "d",
+          "9″"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 56,
+      "question": "If a metal slab of size 1 m × 20 cm × 1 cm is melted\nto another slab of 1 mm thickness and 1 m width,\nthen the length of the new slab thus formed will be",
+      "options": [
+        [
+          "a",
+          "200 cm"
+        ],
+        [
+          "b",
+          "400 cm"
+        ],
+        [
+          "c",
+          "600 cm"
+        ],
+        [
+          "d",
+          "1000 cm"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 57,
+      "question": "Rahul hired a contractor to dig a well of 10 metres\nlength, 10 metres breadth and 10 metres depth for\n` 40000. However, when the contractor was about\nto start the work, he changed his mind and asked\nhim to get two wells dug, each with a length of 5\nmetres, breadth of 5 metres and depth of 5 metres.\nHow much should Rahul pay to the contractor?",
+      "options": [
+        [
+          "a",
+          "` 10000"
+        ],
+        [
+          "b",
+          "` 20000"
+        ],
+        [
+          "c",
+          "` 40000"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 58,
+      "question": "Each side of a cube measures 8 metres. What is the\nvolume of the cube? (P.C.S., 2008)",
+      "options": [
+        [
+          "a",
+          "72 cu. m"
+        ],
+        [
+          "b",
+          "144 cu. m"
+        ],
+        [
+          "c",
+          "196 cu. m"
+        ],
+        [
+          "d",
+          "None of these 59. The perimeter of one face of a cube is 20 cm. Its \nvolume must be"
+        ],
+        [
+          "a",
+          "125 cm3"
+        ],
+        [
+          "b",
+          "400 cm3"
+        ],
+        [
+          "c",
+          "1000 cm3"
+        ],
+        [
+          "d",
+          "8000 cm3"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 60,
+      "question": "Total surface area of a cube whose side is 0.5 cm is",
+      "options": [
+        [
+          "a",
+          "2 1cm4"
+        ],
+        [
+          "b",
+          "2 1cm8"
+        ],
+        [
+          "c",
+          "2 3cm4"
+        ],
+        [
+          "d",
+          "2 3cm2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 61,
+      "question": "The cost of the paint is ` 36.50 per kg. If 1 kg of\npaint covers 16 square feet, how much will it cost to\npaint outside of a cube having 8 feet each side?",
+      "options": [
+        [
+          "a",
+          "` 692"
+        ],
+        [
+          "b",
+          "` 768"
+        ],
+        [
+          "c",
+          "` 876"
+        ],
+        [
+          "d",
+          "` 972"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 62,
+      "question": "If the volume of a cube is 729 cm3, then the surface\narea of the cube will be",
+      "options": [
+        [
+          "a",
+          "456 cm2"
+        ],
+        [
+          "b",
+          "466 cm2"
+        ],
+        [
+          "c",
+          "476 cm2"
+        ],
+        [
+          "d",
+          "486 cm2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 63,
+      "question": "The surface area of a cube is 150 cm2. Its volume\nis (E.S.I.C., 2006)",
+      "options": [
+        [
+          "a",
+          "64 cm3"
+        ],
+        [
+          "b",
+          "125 cm3"
+        ],
+        [
+          "c",
+          "150 cm3"
+        ],
+        [
+          "d",
+          "216 cm3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 64,
+      "question": "The dimensions of a piece of iron in the shape of a\ncuboid are 270 cm × 100 cm × 64 cm. If it is melted\nand recast into a cube, then the surface area of the\ncube will be",
+      "options": [
+        [
+          "a",
+          "14400 cm2"
+        ],
+        [
+          "b",
+          "44200 cm2"
+        ],
+        [
+          "c",
+          "57600 cm2"
+        ],
+        [
+          "d",
+          "86400 cm2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 65,
+      "question": "The cost of painting the whole surface area of a cube\nat the rate of 13 paise per sq. cm is ` 343.98. Then\nthe volume of the cube is :",
+      "options": [
+        [
+          "a",
+          "8500 cm3"
+        ],
+        [
+          "b",
+          "9000 cm3"
+        ],
+        [
+          "c",
+          "9250 cm3"
+        ],
+        [
+          "d",
+          "9261 cm3"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 66,
+      "question": "An aluminium sheet 27 cm long, 8 cm broad and\n1 cm thick is melted into a cube. The difference in\nthe surface areas of the two solids would be\n(M.B.A., 2008)",
+      "options": [
+        [
+          "a",
+          "Nil"
+        ],
+        [
+          "b",
+          "284 cm2"
+        ],
+        [
+          "c",
+          "286 cm2"
+        ],
+        [
+          "d",
+          "296 cm2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 67,
+      "question": "The length of an edge of a hollow cube open at one\nface is 3 metres. What is the length of the largest\npole that it can accommodate?",
+      "options": [
+        [
+          "a",
+          "3m"
+        ],
+        [
+          "b",
+          "3 m"
+        ],
+        [
+          "c",
+          "3 3m"
+        ],
+        [
+          "d",
+          "3m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 68,
+      "question": "What is the volume of a cube (in cubic cm) whose\ndiagonal measures 4 3 cm?",
+      "options": [
+        [
+          "a",
+          "8"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "27"
+        ],
+        [
+          "d",
+          "64\n778 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 69,
+      "question": "If the total length of diagonals of a cube is 12 cm,\nthen what is the total length of the edges of the\ncube? (C.D.S., 2005)",
+      "options": [
+        [
+          "a",
+          "6 3 cm"
+        ],
+        [
+          "b",
+          "12 cm"
+        ],
+        [
+          "c",
+          "15 cm"
+        ],
+        [
+          "d",
+          "12 3 cm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 70,
+      "question": "If the surface area of a cube is 13254 cm2, then the\nlength of its diagonal is",
+      "options": [
+        [
+          "a",
+          "44 3 cm"
+        ],
+        [
+          "b",
+          "45 3 cm"
+        ],
+        [
+          "c",
+          "46 3 cm"
+        ],
+        [
+          "d",
+          "47 3 cm"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 71,
+      "question": "V1, V2, V3 and V4 are the volumes of four cubes of\nside lengths x cm, 2 x cm, 3 x cm and 4 x cm respec -\ntively. Some statements regarding these volumes are\ngiven below\n(1) V1 + V2 + 2V3 < V4\n(2) V1 + 4V2 + V3 < V4\n( 3) 2(V1 + V3) + V2 = V4\nWhich of these statements are correct?",
+      "options": [
+        [
+          "a",
+          "1 and 2"
+        ],
+        [
+          "b",
+          "2 and 3"
+        ],
+        [
+          "c",
+          "1 and 3"
+        ],
+        [
+          "d",
+          "1, 2 and 3"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 72,
+      "question": "From a cube of side 8m, a square hole of 3m side\nis hollowed from end to end. What is the volume\nof the remaining solid? (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "440 m3"
+        ],
+        [
+          "b",
+          "480 m3"
+        ],
+        [
+          "c",
+          "508 m3"
+        ],
+        [
+          "d",
+          "520 m3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 73,
+      "question": "If the numbers representing volume and surface area\nof a cube are equal, then the length of the edge of\nthe cube in terms of the unit of measurement will\nbe",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 74,
+      "question": "The volume of a cube is numerically equal to the\nsum of its edges. What is its total surface area in\nsquare units?",
+      "options": [
+        [
+          "a",
+          "36"
+        ],
+        [
+          "b",
+          "66"
+        ],
+        [
+          "c",
+          "72"
+        ],
+        [
+          "d",
+          "183"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 75,
+      "question": "Except for one face of a given cube, identical cubes\nare glued through their faces to all the other faces\nof the given cube. If each side of the given cube\nmeasures 3 cm, then what is the total surface area\nof the solid body thus formed?",
+      "options": [
+        [
+          "a",
+          "225 cm2"
+        ],
+        [
+          "b",
+          "234 cm2"
+        ],
+        [
+          "c",
+          "270 cm2"
+        ],
+        [
+          "d",
+          "279 cm2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 76,
+      "question": "A solid cube just gets completely immersed in water\nwhen a 0.2 kg mass is placed on it. If the mass is\nremoved, the cube is 2 cm above the water level.\nWhat is the length of each side of the cube?\n(P.C.S., 2009)",
+      "options": [
+        [
+          "a",
+          "6 cm"
+        ],
+        [
+          "b",
+          "8 cm"
+        ],
+        [
+          "c",
+          "10 cm"
+        ],
+        [
+          "d",
+          "12 cm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 77,
+      "question": "A cube of length 1 cm is taken out from a cube of\nlength 8 cm. What is the weight of the remaining\nportion? (C.P.F., 2007)",
+      "options": [
+        [
+          "a",
+          "7\n8 of the weight of the original cube"
+        ],
+        [
+          "b",
+          "8\n9 of the weight of the original cube"
+        ],
+        [
+          "c",
+          "63\n64 of the weight of the original cube"
+        ],
+        [
+          "d",
+          "511\n512 of the weight of the original cube"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 78,
+      "question": "How many cubes of 10 cm edge can be put in a\ncubical box of 1 m edge? (M.B.A., 2008)",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "100"
+        ],
+        [
+          "c",
+          "1000"
+        ],
+        [
+          "d",
+          "10000"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 79,
+      "question": "A 4 cm cube is cut into 1 cm cubes. The total surface\narea of all the small cubes is (M.B.A., 2005)",
+      "options": [
+        [
+          "a",
+          "24 cm2"
+        ],
+        [
+          "b",
+          "96 cm2"
+        ],
+        [
+          "c",
+          "384 cm2"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 80,
+      "question": "A rectangular block with a volume of 250 cm3 was\nsliced into two cubes of equal volume. How much\ngreater (in sq. cm) is the combined surface area of\nthe two cubes then the original surface area of the\nrectangular block?",
+      "options": [
+        [
+          "a",
+          "48.64"
+        ],
+        [
+          "b",
+          "50"
+        ],
+        [
+          "c",
+          "56.25"
+        ],
+        [
+          "d",
+          "84.67"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 81,
+      "question": "A rectangular box measures internally 1.6 m long,\n1 m broad and 60 cm deep. The number of cubical\nblocks each of edge 20 cm that can be packed inside\nthe box is",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "53"
+        ],
+        [
+          "c",
+          "60"
+        ],
+        [
+          "d",
+          "120"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 82,
+      "question": "How many cubes of 3 cm edge can be cut out of a\ncube of 18 cm edge?",
+      "options": [
+        [
+          "a",
+          "36"
+        ],
+        [
+          "b",
+          "216"
+        ],
+        [
+          "c",
+          "218"
+        ],
+        [
+          "d",
+          "432"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 83,
+      "question": "Shobhraj takes a cube of 1 m edge-length and me -\nticulously cuts smaller cubes, each of edge-length 1\nmm from the parent cube. He joins these small cubes\nend-to-end. Thus, the total length of this ‘cube-robe’\nwill be",
+      "options": [
+        [
+          "a",
+          "1 km"
+        ],
+        [
+          "b",
+          "10 km"
+        ],
+        [
+          "c",
+          "100 km"
+        ],
+        [
+          "d",
+          "1000 km"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 84,
+      "question": "How many small cubes, each of 96 cm surface area,\ncan be formed from the material obtained by melting\na larger cube of 384 cm surface area? (M.A.T., 2007)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "800"
+        ],
+        [
+          "d",
+          "8000"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 85,
+      "question": "The volume of a cuboid is twice that of a cube. If\nthe dimensions of the cuboid are 9 cm, 8 cm and 6\ncm, the total surface area of the cube is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "72 cm2"
+        ],
+        [
+          "b",
+          "108 cm2"
+        ],
+        [
+          "c",
+          "216 cm2"
+        ],
+        [
+          "d",
+          "432 cm2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 86,
+      "question": "A cuboidal block of 6 cm × 9 cm × 12 cm is cut\nup into an exact number of equal cubes. The least\npossible number of cubes will be\nVOLUME AND SURFACE AREAS 779",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "24"
+        ],
+        [
+          "d",
+          "30"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 87,
+      "question": "The size of a wooden block is 5 × 10 × 20 cm. How\nmany such blocks will be required to construct a\nsolid wooden cube of minimum size?",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "16"
+        ]
+      ],
+      "answer": "b"
+    }
+  ],
+  "total_examples_parsed": 42,
+  "total_questions_parsed": 283,
+  "total_answered": 283
+}

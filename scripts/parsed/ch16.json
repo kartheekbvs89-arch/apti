@@ -1,0 +1,1046 @@
+{
+  "num": 16,
+  "title": "Pipes and Cisterns",
+  "section": "Arithmetical Ability",
+  "theory": "510IMPORTANT FACTS AND FORMULAE\nI. Inlet: A pipe connected with a tank or a cistern or a reservoir, that fills it, is known as an inlet .\nOutlet: A pipe connected with a tank or a cistern or a reservoir, emptying it, is known as an outlet .\nII. (i) If a pipe can fill a tank in x hours, then part filled in 1 hour = 1.x\n( ii) If a pipe can empty a full tank in y hours, then part emptied in 1 hour = 1.y\n(iii) If a pipe can fill a tank in x hours and another pipe can empty the full tank in y hours (where y > x),\nthen on opening both the pipes, the net part filled in 1 hour = 11.xy−\n( iv) If a pipe can fill a tank in x hours and another pipe can empty the full tank in y hours (where x > y),\nthen on opening both the pipes, the net part emptied in 1 hour = 11.yx−16 Pipes and Cisterns",
+  "formulas": [
+    "II. (i) If a pipe can fill a tank in x hours, then part filled in 1 hour = 1.x",
+    "( ii) If a pipe can empty a full tank in y hours, then part emptied in 1 hour = 1.y",
+    "then on opening both the pipes, the net part filled in 1 hour = 11.xy−",
+    "then on opening both the pipes, the net part emptied in 1 hour = 11.yx−16 Pipes and Cisterns"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "A tank 9 ft by 5 ft by 2ft is fitted with an inlet pipe and an exhaust pipe. The inlet pipe pours in 576 cu.\ninch of water per minute and the exhaust pipe can empty the full tank in 3 hours. If the tank is full and\nboth pipes are open, how many hours will it take to empty it?",
+      "solution": "Volume of the tank = (9 × 5 × 2) cu. ft = 90 cu. ft.\n= (90 × 12 × 12 × 12) cu. inch.\nVolume of water drained by the exhaust pipe in one minute\n= 90 12 12 12\n3 60 ×××\n×  cu. inch = 864 cu. inch.\nNet volume drained in one minute, when both the pipes are opened = (864 – 576) cu. inch = 288 cu. inch.\n∴ Required time = 90 12 12 12\n288 60 ×××\n× hrs = 9 hrs."
+    },
+    {
+      "num": 2,
+      "question": "Pipe A can fill a tank in 30 hours and pipe B in 45 hours. If both the pipes are opened in an empty tank,\nhow much time will they take to fill it?",
+      "solution": "Part filled by A in 1 hour = 1;30 Part filled by B in 1 hour =1.45\nPart filled by (A + B) in 1 hour = 11\n30 45+  = 10\n180 = 1.18\nHence, pipes A and B together will fill the tank in 18 hours."
+    },
+    {
+      "num": 3,
+      "question": "A cistern can be filled by pipes A and B in 4 hours and 6 hours respectively. When full, the cistern can be\nemptied by pipe C in 8 hours. If all the pipes were turned on at the same time, in how much time will the\ncistern be filled?",
+      "solution": "Net part filled in 1 hour = 111\n468+− = 7.24\n∴ The cistern will be full in 24\n7 hrs, i.e. 337 hrs."
+    },
+    {
+      "num": 4,
+      "question": "A pipe can empty a tank in 40 minutes. A second pipe with diameter twice as much as that of the first is\nalso attached with the tank to empty it. How much time will the two pipes together take to empty the\ntank? (C.P.O., 2005)",
+      "solution": "Let the diameters of the pipes be d and 2d and the times taken by them to empty the tank be t and T min -\nutes respectively.\nSince the time taken to fill or empty a tank is inversely proportional to the square of the diameter of the\npipe, we have:\nt ∝ 21\nd ⇒ t = 2k\nd ⇒ 2k\nd = 40.\nAgain, T ∝ 21\n(2 )d ⇒ T = 24k\nd ⇒ T = 21\n4k\nd× = 1404× = 10.\nThus, net part emptied in 1 min = 11\n40 10+  = 5\n40 = 1.8\nHence, the two pipes together will empty the tank in 8 minutes."
+    },
+    {
+      "num": 5,
+      "question": "A tap can fill a tank in 10 minutes and another can empty it in 6 minutes. If the tank is already two-fifths\nfull and both the taps are opened together, will the tank be filled or emptied? How long will it take before\nthe tank is either filled completely or emptied completely, as the case may be? (M.A.T., 2004, 05; S.S.C., 2004)",
+      "solution": "Clearly, the outlet pipe is faster than the inlet pipe and so, the tank will be emptied.\nPart to be emptied = 2.5\nNet part emptied in 1 minute = 11\n6 10− = 2\n30 = 1.15\n∴ 12: :: 1 :15 5x or x = 21 155×× = 6 min.\nSo, the tank will be emptied in 6 minutes."
+    },
+    {
+      "num": 6,
+      "question": "A cistern has two taps which fill it in 12 minutes and 15 minutes respectively. There is also a waste pipe\nin the cistern. When all the three are opened, the empty cistern is full in 20 minutes. How long will the\nwaste pipe take to empty the full cistern? (M.A.T., 2005)",
+      "solution": "Work done by the waste pipe in 1 minute\n=− + 1 11\n20 12 15 = −1\n10 [–ve sign means emptying]\n∴ Waste pipe will empty the full cistern in 10 minutes."
+    },
+    {
+      "num": 7,
+      "question": "An electric pump can fill a tank in 3 hours. Because of a leak in the tank it took 132 hours to fill the tank. If\nthe tank is full, how much time will the leak take to empty it?",
+      "solution": "Work done by the leak in 1 hour = 11\n7 3\n2−   = 12\n37− = 1\n21.\n∴ The leak will empty the tank in 21 hours."
+    },
+    {
+      "num": 8,
+      "question": "Two pipes can fill a cistern in 14 hours and 16 hours respectively. The pipes are opened simultaneously and\nit is found that due to leakage in the bottom it took 32 minutes more to fill the cistern. When the cistern\nis full, in what time will the leak empty it? (I.I.F.T., 2005)",
+      "solution": "Work done by the two pipes in 1 hour = 11\n14 16+  = 15\n112.\n∴ Time taken by these pipes to fill the tank = 112\n15 hrs = 7 hrs 28 min.\nDue to leakage, time taken = 7 hrs 28 min + 32 min = 8 hrs.\n∴ Work done by (two pipes + leak) in 1 hour = 1.8\n512 QUANTITATIVE APTITUDE\nWork done by the leak in 1 hour = 15 1\n112 8−  = 1.112\nHence, the leak will empty the full cistern in 112 hours."
+    },
+    {
+      "num": 9,
+      "question": "If two pipes function simultaneously, the reservoir will be filled in 12 hours. The second pipe fills the\nreservoir 10 hours faster than the first. How many hours does it take the second pipe to fill the reservoir?",
+      "solution": "Let the reservoir be filled by first pipe in x hours.\nThen, second pipe will fill it in (x + 10) hours.\n∴ 11\n( 10)xx++ = 1\n12 ⇔ 10\n( 10)xx\nxx++\n+ = 1\n12 ⇔ x2 – 14x – 120 = 0\n⇔ (x – 20)(x + 6) = 0 ⇔ x = 20 [Neglecting –ve value of x]\nSo, the second pipe will take (20 + 10) i.e. 30 hrs to fill the reservoir."
+    },
+    {
+      "num": 10,
+      "question": "A tank is fitted with two inlet pipes A and B, and an outlet pipe C. A is twice as efficient as B which in\nturn is twice as efficient as C. The empty tank gets filled in 16 hours when all the three pipes are opened.\nHow many hours will be taken to fill the empty tank if B is plugged and the other two pipes are opened?",
+      "solution": "Suppose A alone takes x hours to fill the tank. Then, B alone takes 2x hours to fill the tank and C alone\ntakes 4x hours to empty the tank.\n[Q time taken to fill or empty a tank is inversely proportional to the efficiency of the pipe]\n∴ 11 1\n24xxx+− = 1\n16 ⇔ 842\n8x+− = 1\n16 ⇔ x = 10 16\n8×\n = 20.\nNet part filled by A and C in 1 hour = 11\n4xx− = 3\n4x = 3.80\nHence, A and C will fill the tank in 80\n3 hrs. i.e. 2263 hrs. or 26 hrs 40 mins."
+    },
+    {
+      "num": 11,
+      "question": "Two pipes A and B can fill a tank in 12 minutes and 15 minutes respectively while a third pipe C can empty\nthe full tank in 20 minutes. All the three pipes are opened in the beginning. However, pipe C is closed 6\nminutes before the tank is filled. In what time will the tank be full?",
+      "solution": "Let the tank be full in x minutes.\nThen, pipes A and B worked for x minutes, while pipe C worked for (x – 6) minutes.\n∴ ( 6)\n12 15 20x xx −+− = 1 ⇔ 5 4 3( 6)\n60xx x+− − = 1 ⇔ 6x + 18 = 60 ⇔ 6x = 42 ⇔ x = 7.\nHence, the tank will be full in 7 minutes."
+    },
+    {
+      "num": 12,
+      "question": "Pipes A and B can completely fill a water tank in 4 hours and 5 hours respectively. A pipe C can empty a\ntank filled completely with water in 3 hours. Initially, the tank is empty and all pipes are closed. Pipe A is\nopened first at time t = 0 and pipe C is opened at the instant when the tank is exactly half filled with water.\nPipe B is opened after pipe C and at the instant when the tank is exactly one-fourth filled with water. Find\nthe total time taken to fill the tank completely counting from t = 0.",
+      "solution": "The whole process involves 3 steps:\nStep 1: Pipe A alone fills half the tank.\nLet time taken be t1. Then, t1 = 2 hrs.\nStep 2: Pipe A and C together empty 11–24 = 1\n4 of the tank.\nLet time taken be t2.\nWork alone by A and C in 1 hour = 11\n43− = 1.12− [– ve sign means emptying]\n∴ 11: ::1:12 4 t2 or t2 = 1124× = 3 hrs.\nStep 3: Pipes A, B and C together fill 11–4 = 3\n4 of the tank.\nLet time taken be t3.\nWork done by A, B and C in 1 hour = 111\n453+− = 607.\n∴ 73: ::1:60 4 t3 or t3 = 3 60\n47× = 45\n7 = 367 hrs.\nHence, total time taken = (t1 + t2 + t3) = 32367++ hrs. = 3117 hrs."
+    },
+    {
+      "num": 13,
+      "question": "A cistern has three pipes A, B and C. A and B can fill it in 3 hours and 4 hours respectively while C can\nempty the completely filled cistern in 1 hour. If the pipes are opened in order at 3, 4 and 5 p.m. respectively,\nat what time will the cistern be empty? (S.S.C., 2007)",
+      "solution": "Let the cistern be emptied t hours after 3 p.m.\nThen, work done by pipe A in t hours + work done by pipe B in (t – 1) hours + work done by pipe C in\n(t – 2) hours = 0\n⇒ ( 1) ( 2)\n34 1tt t −−+− = 0 ⇒ 4t + 3(t – 1) – 12(t – 2) = 0\n⇒ – 5t + 21 = 0 ⇒ 5t = 21 ⇒ t = 145 hrs = 4 hrs 12 min.\nSo, the cistern will be emptied 4 hrs 12 min after 3 p.m. i.e. 7 : 12 p.m."
+    },
+    {
+      "num": 14,
+      "question": "Three pipes A, B and C are attached to a tank. A and B can fill it in 20 and 30 minutes respectively while\nC can empty it in 15 minutes. If A, B and C are kept open successively for 1 minute each, how soon will\nthe tank be filled? (Campus Recruitment, 2006)",
+      "solution": "(A + B + C)’s 3 minutes’ work when opened alternately = 111\n20 30 15+−  = 1.60\nPart filled in (3 × 55) i.e. 165 min = 55\n60 = 11.12 Remaining part = 11112− = 1.12\nNow it is A′s turn.\nPart filled by A in 1 min = 1.20 Remaining part = 11\n12 20−  = 1,30 which is filled by B in the next minute.\nSo, total time taken = (165 + 2) min = 167 min = 2 hrs 47 min."
+    },
+    {
+      "num": 15,
+      "question": "Two pipes A and B can fill a tank in 24 minutes and 32 minutes respectively. If both the pipes are opened\nsimultaneously, after how much time B should be closed so that the tank is full in 18 minutes? (S.S.C., 2006)",
+      "solution": "Let B be closed after x minutes. Then,\nPart filled by (A + B) in x min + part filled by A in (18 – x) min = 1\n∴ 11 1(18 )24 32 24xx+ + −×  = 1 ⇔ 18 7\n96 24x x −+ = 1 ⇔ 7x + 4(18 – x) = 96 ⇔ x = 8.\nHence, B must be closed after 8 minutes."
+    },
+    {
+      "num": 16,
+      "question": "A keg is fitted with 3 taps – A, B and C. All the three taps, if opened together, can drain the full keg in 112\nminutes. Taps B and C together take 2 minutes to drain the keg while taps A and C together take 4213\nminutes to drain it. How long will taps A and B together take to drain the keg?",
+      "solution": "Let taps A, B and C individually take, x, y and z minutes respectively to drain the keg.\nThen, 111\nxyz++ = 2;3 11\nyz+ = 1;2 11\nxz+ = 13.30\n(A + B)’s 1 minute’s work = 11\nxy+ = 2111 11 11––xyz yz xz   + +++        \n= 2 1 132323 0×−− = 4 1 13\n3 2 30−− = 12\n30 = 2.5\nHence, A and B together can drain the keg in 5\n2 i.e., 122 minutes.\n514 QUANTITATIVE APTITUDE\nDirections: Mark (√) against the correct answer:\n1. In 1 minute, 3\n7 of a bucket is filled. The rest of the\nbucket can be filled in (R.R.B., 2006)\n(a) 7\n3 minutes (b) 7\n4 minutes\n( c) 4\n3 minutes (d) None of these\n2. The petrol tank of an automobile can hold g litres. If\na litres was removed when the tank was full, what\npart of the full tank was removed?\n(Campus Recruitment, 2008)\n( a) g – a ( b) g\na\n( c) a\ng ( d) ()ga\na−\n( e) ()ga\ng−\n3. Water is continuously supplied from a reservoir to\na locality at the steady rate of 10,000 litres per hour.\nWhen delivery exceeds demand the excess water is\nstored in a tank. If the demand for 8 consecutive\nthree-hour periods is 10000, 10000, 45000, 25000,\n40000, 15000, 60000 and 35000 litres respectively,\nwhat will be the minimum capacity required of the\nwater tank (in thousand litres) to meet the demand\nand avoid any wastage? (Campus Recruitment, 2004)\n(a) 10 (b) 30\n( c) 40 (d) 50\n4. Two pipes A and B can fill a tank in 20 and 30\nminutes respectively. If both the pipes are used\ntogether, how long will it take to fill the tank?\n(M.A.T., 2003; C.P.O., 2003)\n(a) 12 minutes (b) 15 minutes\n( c) 25 minutes (d) 50 minutes\n5. A pipe can fill a tank in x hours and another pipe\ncan empty it in y (y > x) hours. If both the pipes are\nopen, in how many hours will the tank be filled?\n(S.S.C., 2007)\n( a) (x – y) hours (b) (y – x) hours\n( c) xy\nxy− hours (d) xy\nyx− hours\n6. A tap can completely fill a water tank in 8 hours.\nThe water tank has a hole in it through which the\nwater leaks out. The leakage will cause the full water\ntank to get empty in 12 hours. How much time will EXERCISE\n(OBJECTIVE TYPE QUESTIONS)\nit take for the tap to fill the tank completely with\nthe hole? (R.B.I., 2004)\n(a) 16 hours (b) 18 hours\n( c) 24 hours (d) None of these\n7. A tap can fill a tank in 48 minutes whereas another\ntap can empty it in 2 hours. If both the taps are\nopened at 11 : 40 A.M, then the tank will be filled\nat (JMET, 2004)\n(a) 12 : 40 P.M. (b) 1 : 00 P.M\n( d) 1 : 20 P.M (d) 1 : 30 P.M.\n8. A tank with capacity T litres is empty. If water flows\ninto the tank from pipe X at the rate of x litres per\nminute and water is pumped out by Y at the rate\nof y litres per minute and x > y, then in how many\nminutes will the tank be filled? (M.B.A., 2002)\n( a) (x – y) 60 T (b) (T – x)y\n( c) ()T\nxy− ( d) ()T\nyx−\n9. Pipes A and B can fill a tank in 20 hours and 30 hours\nrespectively and pipe C can empty the full tank in\n40 hours. If all the pipes are opened together, how\nmuch time will be needed to make the tank full?\n(D.E.T. Exam, 2004)\n( a) 3107 hours (b) 4125 hours\n( c) 1177 hours (d) 1194 hours\n10. A pipe can fill a tank in 3 hours. There are two\noutlet pipes from the tank which can empty it in\n7 and 10 hours respectively. If all the three pipes are\nopened simultaneously, then the tank will be filled\nin (M.B.A., 2002)\n( a) 8 hours (b) 9 hours\n( c) 10 hours (d) 11 hours\n11. In what time would a cistern be filled by three pipes\nwhose diameters are 1 cm,113cm and 2 cm running\ntogether, when the largest alone will fill it in 61\nminutes, the amount of water flowing in by each\npipe, being proportional to the square of its\ndiameter? (Railways, 2006)\n(a) 25 minutes (b) 30 minutes\n( c) 36 minutes (d) 40 minutes\n12. A tap can fill a tank in 6 hours. After half the tank\nis filled, three more similar taps are opened. What\nis the total time taken to fill the tank completely?\n( a) 3 hrs 15 min ( b) 3 hrs 45 min\n( c) 4 hrs (d) 4 hrs 15 min\n13. A cistern has two pipes. One can fill it with water\nin 8 hours and other can empty it in 5 hours. In\nhow many hours will the cistern be emptied if both\nthe pipes are opened together when 3\n4 of the cistern\nis already full of water?\n( a) 133 hours (b) 6 hours\n( c) 10 hours (d) 1133 hours\n14. A vessel has three pipes connected to it, two to\nsupply liquid and one to draw liquid. The first alone\ncan fill the vessel in 142 hours, the second in 3 hours\nand the third can empty it in 112 hours. If all the\npipes are opened simultaneously when the vessel is\nhalf full, how soon will it be emptied? (M.B.A., 2007)\n( a) 142 hours (b) 152 hours\n( c) 162 hours (d) None of these\n15. Two pipes A and B can separately fill a cistern in\n60 minutes and 75 minutes respectively. There is\na third pipe in the bottom of the cistern to empty\nit. If all the three pipes are simultaneously opened\nthen the cistern is full in 50 minutes. In how much\ntime, the third pipe alone can empty the cistern?\n( a) 90 min (b) 100 min\n( c) 110 min (d) 120 min\n16. Eight pipes are fitted to a water tank. Some of these\nare water pipes to fill the tank and the remaining\nare waste pipes used to empty the tank. Each water\npipe can fill the tank in 12 hours and each waste\npipe can empty it in 36 hours. On opening all the\npipes an empty tank is filled in 3 hours. The number\nof waste pipes is\n( a) 2 (b) 3\n( c) 4 (d) 5\n17. A pump can fill a tank with water in 2 hours.\nBecause of a leak, it took 123 hours to fill the tank.\nThe leak can drain all the water of the tank in\n(C.P.O., 2006; S.S.C., 2002)\n( a) 143 hours (b) 7 hours\n( c) 8 hours (d) 14 hours\n18. Two taps A and B can fill a tank in 5 hours and 20\nhours respectively. If both the taps are open then\ndue to a leakage, it took 30 minutes more to fill the tank. If the tank is full, how long will it take for the\nleakage alone to empty the tank?\n( a) 142 hrs (b) 9 hrs\n( c) 18 hrs (d) 36 hrs\n19. Three pipes A, B and C can fill a tank from empty\nto full in 30 minutes, 20 minutes and 10 minutes\nrespectively. When the tank is empty, all the three\npipes are opened. A, B and C discharge chemical\nsolutions P, Q and R respectively. What is the\nproportion of solution R in the liquid in the tank\nafter 3 minutes? (D.M.R.C., 2003)\n( a) 5\n11 ( b) 6\n( c) 7\n11 ( d) 8\n20. Two pipes A and B together can fill a cistern in 4\nhours. Had they been opened separately, then B\nwould have taken 6 hours more than A to fill the\ncistern. How much time will be taken by A alone\nto fill the cistern?\n(a) 1 hr (b) 2 hrs\n( c) 6 hrs (d) 8 hrs\n21. One pipe can fill a tank three times as fast as another\npipe. If together the two pipes can fill the tank in\n36 minutes, then the slower pipe alone will be able\nto fill the tank in (C.B.I., 2003)\n( a) 81 min (b) 108 min\n( c) 144 min (d) 192 min\n22. A tank is filled in 5 hours by three pipes A, B and C.\nThe pipe C is twice as fast as B and B is twice as fast\nas A. How much time will pipe A alone take to fill the\ntank?\n( a) 20 hrs (b) 25 hrs\n( c) 35 hrs (d) Cannot be determined\n( e) None of these\n23. A swimming pool is filled by three pipes with uni-\nform flow. The first two pipes operating simultane -\nously fill the pool in the same time during which\nthe pool is filled by the third pipe alone. The second\npipe fills the pool 5 hours faster than the first pipe\nand 4 hours slower than the third pipe. The time\nrequired by the first pipe is (M.B.A., 2002; M.A.T., 2006)\n( a) 6 hrs (b) 10 hrs\n( c) 15 hrs (d) 30 hrs\n24. 12 buckets of water fill a tank when the capacity of each\nbucket is 13.5 litres. How many buckets will be needed\nto fill the same tank, if the capacity of each bucket is\n9 litres?\n( a) 8 (b) 15\n( c) 16 (d) 18\n516 QUANTITATIVE APTITUDE\n25. Bucket P has thrice the capacity as bucket Q. It takes\n60 turns for bucket P to fill the empty drum. How\nmany turns will it take for both the buckets P and\nQ, having each turn together to fill the empty drum?\n( a) 30 (b) 40\n( c) 45 (d) 90\n26. Two pipes A and B can fill a tank in 12 minutes\nand 15 minutes respectively. If both the pipes are\nopened simultaneously and pipe A is closed after\n3 minutes, then how much more time will it take\nto fill the tank by pipe B? (C.D.S., 2002; Bank P.O., 2006)\n( a) 7 min 15 sec ( b) 7 min 45 sec\n( c) 8 min 5 sec (d) 8 min 15 sec\n27. Two pipes A and B can fill a tank in 15 minutes and\n20 minutes respectively. Both the pipes are opened\ntogether but after 4 minutes, pipe A is turned off.\nWhat is the total time required to fill the tank?\n( a) 10 min 20 sec ( b) 11 min 45 sec\n( c) 12 min 30 sec ( d) 14 min 40 sec\n28. Two pipes A and B can fill a tank in 15 hours and\n20 hours respectively while a third pipe C can\nempty the full tank in 25 hours. All the three pipes\nare opened in the beginning. After 10 hours, C is\nclosed. In how much time will the tank be full?\n( a) 12 hrs (b) 13 hrs\n( c) 16 hrs (d) 18 hrs\n29. A large tanker can be filled by two pipes A and B in\n60 minutes and 40 minutes respectively. How many\nminutes will it take to fill the tanker from empty\nstate if B is used for half the time and A and B fill\nit together for the other half? (D.M.R.C., 2003)\n( a) 15 min (b) 20 min\n( c) 27.5 min (d) 30 min\n30. Two pipes A and B can fill a cistern in 12 minutes\nand 15 minutes respectively while a third pipe C\ncan empty the full cistern in 6 minutes. A and B\nare kept open for 5 minutes in the beginning and\nthen C is also opened. In what time is the cistern\nemptied? (M.A.T., 2005)\n(a) 30 min (b) 33 min\n( c) 1372 min (d) 45 min\n31. Two pipes A and B can fill a tank in 20 and 30\nhours respectively. Both the pipes are opened to fill\nthe tank but when the tank is one-third full, a leak\ndevelops in the tank through which one-third water\nsupplied by both the pipes goes out. The total time\ntaken to fill the tank is (M.A.T., 2006)\n(a) 12 hours (b) 14 hours\n( c) 16 hours (d) 18 hours 32. Four pipes can fill a reservoir in 15, 20, 30 and 60\nhours respectively. The first pipe was opened at\n8 a.m, second at 9 a.m., third at 10 a.m. and fourth\nat 11 a.m. When will the reservoir be full?\n( a) 1 p.m. (b) 2 p.m.\n( c) 2.30 p.m. (d) 3 p.m.\n33. Two pipes can fill a tank with water in 15 and 12\nhours respectively and a third pipe can empty it in\n4 hours. If the pipes be opened in order at 8, 9 and\n11 a.m. respectively, the tank will be emptied at\n(S.S.C., 2005)\n(a) 11 : 40 a.m. (b) 12 : 40 p.m.\n( c) 1 : 40 p.m. (d) 2 : 40 p.m.\n34. Tap A fills a tank in 4 hours whereas tap B empties\nthe full tank in 24 hours. A and B are opened\nalternately for 1 hour each. Every 2 hours the level\nof water is found to increase by 0.5 m. The depth\nof the tank is\n( a) 2.4 m (b) 4.8 m\n( c) 6.4 m (d) 24 m\n35. Two pipes A and B can fill a tank in 6 hours and 4\nhours respectively. If they are opened on alternate\nhours and if pipe A is opened first, in how many\nhours, the tank shall be full? (Campus Recruitment, 2003)\n(a) 4 (b) 142\n( c) 5 (d) 152\n36. Three taps A, B and C can fill a tank in 12, 15 and\n20 hours respectively. If A is open all the time and\nB and C are open for one hour each alternately, the\ntank will be full in\n( a) 6 hrs (b) 263 hrs\n( c) 7 hrs (d) 172\n37. Pipe A can fill a tank in 10 hours. Pipe B can fill\nthe same tank in 15 hours. Pipe C can empty the\nfull tank in 20 hours. Pipes A, B and C are opened\nalternatively for one hour each. If A is opened first,\nthen how many hours will they take to fill the empty\ntank? (M.B.A., 2004)\n( a) 24 hrs (b) 2243 hrs\n( c) 25 hrs (d) 26 hrs\n38. A booster pump can be used for filling as well as\nfor emptying a tank. The capacity of the tank is\n2400 m3. The emptying capacity of the tank is 10\nm3 per minute higher than its filling capacity and\nthe pump needs 8 minutes lesser to empty the tank\nthan it needs to fill it. What if the filling capacity of\nthe pump?\n( a) 50 m3/min (b) 60 m3/min\n( c) 72 m3/min ( d) None of these\n39. A leak in the bottom of a tank can empty the full\ntank in 8 hours. An inlet pipe fills water at the\nrate of 6 litres a minute. When the tank is full,\nthe inlet is opened and due to the leak, the tank\nis empty in 12 hours. How many litres does the\ntank hold? (M.A.T., 2005)\n( a) 7580 (b) 7960\n( c) 8290 (d) 8640\n40. Two pipes can fill a tank in 20 and 24 minutes\nrespectively and a waste pipe can empty 3 gallons\nper minute. All the three pipes working together\ncan fill the tank in 15 minutes. The capacity of the\ntank is :\n( a) 60 gallons (b) 100 gallons\n( c) 120 gallons (d) 180 gallons\n41. Two pipes A and B can fill a cistern in 1372 minutes\nand 45 minutes respectively. Both the pipes are\nopened. The cistern will be filled in just half an hour,\nif the pipe B is turned off after (S.S.C., 2004)\n(a) 5 min (b) 9 min\n( c) 10 min (d) 15 min\n42. A cistern can be filled by two pipes filling separately\nin 12 and 16 minutes separately. Both the pipes are\nopened together for a certain time but being clogged,\nonly 7\n8 of the full quantity of water flows through\nthe former and only 5\n6 through the latter pipe. The\nobstructions, however, being suddenly removed, the\ncistern is filled in 3 minutes from that moment. How\nlong was it before the full flow began? (M.A.T., 2006)\n(a) 122 min (b) 132 min\n( c) 142 min (d) 152 min\n43. Three pipes can fill a reservoir in 10, 15 and 20 hours\nrespectively. If the three taps are opened one after\nanother in the given order, with a certain fixed time\ngap between them, the reservoir fills in 5 hours. The\ntime gap is\n( a) 15 min (b) 30 min\n( c) 45 min (d) 1 hr\n44. Three pipes A, B and C can fill a tank in 6 hours.\nAfter working at it together for 2 hours, C is closed\nand A and B can fill the remaining part in 7 hours.\nThe number of hours taken by C alone to fill the\ntank is (L.I.C.A.A.O., 2003)\n( a) 10 (b) 12\n( c) 14 (d) 16 45. A bath can be filled by the cold water pipe in 10\nminutes and by the hot water pipe in 15 minutes.\nA person leaves the bathroom after turning on both\nthe pipes. He returns just when the bath should have\nbeen full. Finding however, the waste pipe was open,\nhe closes it. In 4 minutes more, the bath is full. In\nwhat time will the waste water pipe empty it?\n(a) 6 minutes (b) 8 minutes\n( c) 9 minutes (d) None of these\n46. A large fresh water reservoir is fitted with two types of\nfeeder pipes – hot water pipes and cold water pipes. Six\ncold water pipes alone can fill the reservoir in 12 hours.\n3 cold water pipes and 9 hot water pipes together\ncan fill the reservoir in 8 hours. How long will 5 hot\nwater pipes alone take to fill the reservoir?\n(a) 18 hrs 36 min ( b) 20 hrs 45 min\n( c) 21 hrs 36 min ( d) None of these\n47. A town is supplied with water from a big overhead\ntank which is fed with a constant volume of water\nregularly. When the tank is full, if 32000 gallons are\nused daily, the supply fails in 50 days. However, if\n37000 gallons are used daily, the supply lasts for\n40 days only. How much water can be used daily\nwithout the supply ever failing?\n(a) 12000 gallons ( b) 15000 gallons\n( c) 18000 gallons ( d) 20000 gallons\n48. Water flows through a cylindrical pipe of internal\ndiameter 7 cm at the rate of 5 m/s. The time, in\nminutes, the pipe would take to fill an empty rect-\nangular tank 4m × 3m × 2.31m is [CDS, 2016]\n(a) 28 (b) 24\n(c) 20 (d) 12\n49. An outlet pipe can empty a cistern in 3 hours. In\nwhat time will the empty 2\n3part of the cistern?\n[DMRC—Customer Relationship Assistant (CRA) Exam, 2016]\n(a) 3 hours (b) 5 hours\n(c) 2 hours (d) 4 hours\n50. Two pipes A and B can fill a tank in 24h and\n30 h respectively. If both the pipes are opened\nsimultaneously in the empty tank, how much time\nwill be taken by them to fill it?\n[UPSSC—Lower Subordinate (Pre.) Exam, 2016]\n(a) 13h 20 min (b) 12h 10min\n(c) 14h (d) 10h 5min\n51. A tank is 7 metre long and 4 metre wide. At what\nspeed should water run through a pipe 5 cm broad\nand 4 cm deep so that in 6 hours and 18 minutes\nwater level in the tank rise by 4.5 metre?\n[DMRC—Train Operator (Station Controller) Exam, 2016]\n(a) 10 km/hr. (b) 12 km/hr.\n(c) 8 km/hr. (d) None of these\n518 QUANTITATIVE APTITUDE\n52. Two pieces A and B can fill a tank in 18 hrs and\n6 hrs respectively. If both the pipes are opened\nsimultaneously, how much time will be taken to fill\nthe tank?\n[Indian Railway Gr. ‘D’ Exam, 2014]\n(a) 41\n2hrs ( b) 7 hrs\n(c) 6 hrs () 10 hrs\n53. Two pipes can fill a tank in 12 hours and 16 hours\nrespectively. A third pipe can empty the tank in 30\nhours. If all the three pipes are opened and function\nsimultaneously, they in how much time the tank will\nbe full? (in hours)\n[United India Insurance (UIICL) Assistant (Online) Exam, 2015]\nANSWERS\n1. (c) 2. (c) 3. (c) 4. (a) 5. (d) 6. (c) 7. (b) 8. (c) 9. (c) 10. (d)\n11. (c) 12. (b) 13. (c) 14. (a) 15. (b) 16. (b) 17. (d) 18. (d) 19. (b) 20. (c)\n21. (c) 22. (c) 23. (c) 24. (d) 25. (c) 26. (d) 27. (d) 28. (a) 29. (d) 30. (d)\n31. (c) 32. (d) 33. (d) 34. (a) 35. (c) 36. (c) 37. (b) 38. (a) 39. (d) 40. (c)\n41. (b) 42. (c) 43. (b) 44. (c) 45. (c) 46. (c) 47. (a) 48. (b) 49. (a) 50. (a)\n51. (a) 52. (a) 53. (c) 54. (d)\nSOLUTIONS(a) 104\n9 ( b) 91\n(c) 88\n9 ( d) 72\n54. A tank has two outlets A and B, which together\ntake 6h to empty a full tank when they are opened\nsimultaneously. The tank was initially half-full and\nboth the outlets were opened. After an hour, an inlet\npipe ‘X’ was also opened. If the inlet alone can fill\nan empty tank in 4h, how much time will it now\ntake to fill the tank completely? (in hours)\n[CET—Maharashtra (MBA) Exam, 2016]\n(a) 8 (b) 7\n(c) 81\n2 (d) 9\n1. Time taken to fill the whole bucket = 7\n3 min.\n∴ Required time =713− minutes = 4\n3 minutes.\n2. Required part = Quantity removed\nTotal capacity = .a\ng\n3. We have the following table:\nPeriod Supply Demand Excess Qty. in tank\n0–3 hrs 30000 10000 20000\n3–6 hrs 30000 10000 40000\n6–9 hrs 30000 45000 25000\n9–12 hrs 30000 25000 30000\n12–15 hrs 30000 40000 20000\n15–18 hrs 30000 15000 35000\n18–21 hrs 30000 60000 5000\n21–24 hrs 30000 35000 0\nThe excess quantity in tank at any time does not exceed\n40000 litres, which is the required minimum capacity to\navoid wastage.\n4. Part filled by A in 1 min = 1;20 Part filled by B in 1 min\n= 1.30\nPart filled by (A + B) in 1 min = 11\n20 30+  = 1.12\n∴ Both the pipes can fill the tank in 12 minutes. 5. Net part filled in 1 hour = 11\nxy−\n = .yx\nxy−\n\n\n∴ The tank will be filled in xy\nyx\n− hours.\n6. Net part filled in 1 hour = 11\n8 12− = 1.24\n∴ The tank will be filled in 24 hours.\n7. Net part filled in 1 hour = 11\n48 120−  = 3\n240 = 1.80\n∴ The tank will be filled 80 mins i.e. 1 hour 20 min.\nafter 11 : 40 A.M. i.e. at 1 P.M.\n8. Net volume filled in 1 minute = (x – y) litres. ∴ Time\ntaken to fill the tank = ()T\nxy− minutes.\n9. Net part filled in 1 hour = 111\n20 30 40+−  = 7.120\n∴ The tank will be full in 120\n7 i.e. 1177 hours.\n10. Net part filled in 1 hour = 1 11\n3 7 10−+ = 1 17\n3 70− = 19.210\n∴ The tank will be filled in 210\n19 hrs i.e. 11119 hrs ≅ 11 hrs.\n11. Let t1, t2 and t3 be the times taken by pipes with diameters\n1 cm, 4\n3 cm and 2 cm respectively.\n17. Work done by the leak in 1 hour = 13\n27− = 1.14\n∴ Leak will empty the tank in 14 hours.\n18. Part filled by (A + B) in 1 hour = 11\n5 20+ = 1.4\nSo, A and B together can fill the tank in 4 hours.\nWork done by the leak in 1 hour = 12\n49−=1.36\n∴ Leak will empty the tank in 36 hours.\n19. Part filled by (A + B + C) in 3 minutes\n= 111330 20 10++  = 11360× = 11.20\nPart filled by C in 3 minutes = 3.10\n∴ Required ratio = 3 20\n10 11× = 6.11\n20. Let the cistern be filled by pipe A alone in x hour.\nThen, pipe B will fill it in (x + 6) hours.\n∴ 11\n( 6)xx++ = 1\n4 ⇔ 6\n( 6)xx\nxx++\n+ = 14\n⇔ x2 – 2x – 24 = 0\n⇔ (x – 6)(x + 4) = 0 ⇔ x = 6.\n[Neglecting – ve value of x]\nSo, A alone will fill the cistern in 6 hrs.\n21. Let the slower pipe alone fill the tank in x minutes.\nThen, faster pipe alone will fill it in 3x minutes.\n\\ + =⇔ =⇔ =13 1 4 1144.36 36xxx x\nSo, slower pipe alone will fill the tank in 144 min.\n22. Suppose pipe A alone takes x hours to fill the tank.\nThen, pipes B and C will take 2x and 4x hours respec -\ntively to fill the tank.\n∴ 124\nxxx++ = 17\n5 x⇔ = 1\n5 ⇔ x = 35.\nSo, pipe A alone takes 35 hours to fill the tank.\n23. Suppose first pipe alone takes x hours to fill the tank.\nThen, second and third pipes will take (x – 5) and (x – 9)\nhours respectively to fill the tank.\n∴ 11\n( 5)xx+− = 1\n( 9)x− ⇔ 5\n( 5)xx\nxx−+\n− = 1\n( 9)x−\n⇔ (2x – 5) (x – 9) = x(x – 5)\n⇔ x2 – 18x + 45 = 0\n⇔ (x – 15) (x – 3) = 0\n⇔ x = 15. [neglecting x = 3]\nSo, first pipe alone takes 15 hrs to fill the tank.\n24. Capacity of the tank = (12 × 13.5) litres = 162 litres.\nCapacity of each bucket = 9 litres.\nNumber of buckets needed = 162\n9\n = 18. Since time taken to fill the tank is inversely proportional\nto the amount of water flowing through it, we have\nt3 ∝ 21\nr or t3 = 2k\nr ⇒ 61 = 4k ⇒ k = 244.\nThus, t1 = 2(1)k = 244; t2 = 24\n3k\n = 924416× = 549.4\nNet part filled in 1 min = 114\n244 61 549++\n= 11 4161 4 9++ = 9 36 161\n61 36++\n\n= 1 61\n61 36× = 1.36\nHence, all the three pipes together would fill the tank in\n36 minutes.\n12. Time taken by one tap to fill half the tank = 3 hrs.\nPart filled by the four taps in one hour = 146× = 2.3\nRemaining part = 1.2\n∴ 21: ::1:32x or x = 13122×× = 3\n4 hrs i.e. 45 min.\nSo, total time taken = 3 hrs 45 min.\n13. Net part emptied in one hour = 11\n58− = 3.40\n∴ 33: ::1:40 4x or x = 3 40143×× = 10 hrs.\nSo, the cistern will be emptied in 10 hrs.\n14. Net part emptied in 1 hour = 2 21\n3 93−+ = 2539\n−\n= 1.9\n∴ 11: ::1:92x or x = 192× = 142 hours.\nSo, the tank will be emptied in 142 hours.\n15. Work done by the third pipe in 1 min.\n= 1 11\n50 60 75−+ = 13\n50 100−  = 1.100−\n[– ve sign means emptying]\n∴ The third pipe alone can empty the cistern in 100 min.\n16. Let there be x water pipes and (8 – x) waste pipes.\nNow, part filled by each water pipe = 1;12 part emptied\nby each waste pipe = 1.36\n∴ (8 )\n12 36x x −− = 1\n3 ⇔ 3x – (8 – x) = 12 ⇔ 4x = 20\n⇔ x = 5.\nSo, number of waste pipes = (8 – 5) = 3.\n520 QUANTITATIVE APTITUDE\n25. Let capacity of bucket P be x litres. Then, capacity of\nbucket Q = 3x\n litres.\nCapacity of the drum = 60 x litres.\n∴ Required number of turns = 60\n3x\nxx+ = 3604xx×  = 45.\n26. Part filled in 3 min = 11312 15+  = 9360× = 9.20\nRemaining part = 9120− = 11.20\nPart filled by B in 1 min = 1.15\n1 11: ::1:15 20x or x = 111 1520××  = 184 min\n= 8 min 15 sec.\n∴ Remaining part is filled by B in 8 min 15 sec.\n27. Part filled in 4 minutes = 11415 20+  = 7.15\nRemaining part = 7115− = 8.15\nPart filled by B in 1 minute = 1.20 18: ::1:20 15x\nor x = 81 2015×× = 2103 min = 10 min 40 sec.\n∴ The tank will be full in (4 min + 10 min 40 sec)\n= 14 min 40 sec.\n28. Part filled in 10 hours = 11 11015 20 25+−  = 23.30\nRemaining part = 23130− = 7.30\n(A + B)’s 1 hour’s work = 11\n15 20+  = 7.60 77: ::1:60 30x\nor x = 7 60130 7××  = 2 hours.\n∴ The tank will be full in (10 + 2) hrs = 12 hrs.\n29. Part filled by (A + B) in 1 minute = 11\n60 40+  = 1.24\nSuppose the tank is filled in x minutes.\nThen, 11\n2 24 40x+  = 1 ⇔ 1\n2 15x× = 1 ⇔ x = 30.\n30. Part filled in 5 min = 11512 15+  = 9560× = 3.4\nPart emptied in 1 min when all the pipes are opened\n= 1 11\n6 12 15−+ = 13\n6 20− = 1.60\nNow, 1\n60 part is emptied in 1 min.\n∴ 3\n4part will be emptied in 3604× = 45 min. 31. Part filled by (A + B) in 1 hour = 11\n20 30+  = 1.12\nSo, A and B together can fill the tank in 12 hrs. 1\n3 part\nis filled by (A + B) in 1123× = 4 hrs.\nSince the leak empties one - third water, so time taken\nto fill the tank = Time taken by (A + B) to fill the whole\ntank + Time taken by (A + B) to fill one - third tank =\n(12 + 4) hrs = 16 hrs.\n32. Let the time be t hours after 8 a.m.\nThen, the first pipe worked for t hours; second pipe for\n(t – 1) hours; third for (t – 2) hours and fourth for (t – 3)\nhours.\n∴ ( 1) ( 2) ( 3)\n15 20 30 60ttt t −−−+++ = 1 ⇔ 4t + 3(t – 1) + 2(t – 2)\n+ (t – 3) = 60 ⇔ 10t = 70 ⇔ t = 7.\nSo, the reservoir will be full 7 hours after 8 a.m. i.e. at 3\np.m.\n33. Let the tank be emptied t hours after 8 a.m. Then,\nWork done by first pipe in t hours + work done by second\npipe in ( t – 1) hours + work done by third pipe in (t – 3)\nhours = 0\n⇒ ( 1) ( 3)\n15 12 4tt t −−+− = 0\n⇒ 4t + 5(t – 1) – 15(t – 3) = 0\n⇒ – 6t + 40 = 0 ⇒ 6t = 40 ⇒ t = 263 hrs = 6 hrs 40 min.\nSo, the tank will be emptied 6 hrs 40 min after 8 a.m. i.e.,\nat 2 : 40 p.m.\n34. Part filled in 2 hours = 11\n4 24− = 5.24\nLet the depth of the tank be h metres.\nThen, 5\n24 h = 0.5 ⇒ h = 0.5 24\n5× \n = 2.4 m.\n35. (A + B)’s 2 hours’ work when opened alternately\n= 11\n64+ = 5.12\nPart filled in 4 hrs = 10 5.12 6=\nRemaining part = 516− = 1.6\nNow it is A’s turn and 1\n6 part is filled by A in 1 hour.\n∴ Total time taken to fill the tank = (4 + 1) hrs = 5 hrs.\n36. (A + B)’s 1 hour’s work = 11\n12 15+  = 9\n60 = 3.20\n(A + C)’s 1 hour’s work = 11\n12 20+  = 8\n60 = 2.15\nPart filled in 2 hrs = 32\n20 15+  = 17;60 Part filled in 6 hrs\n= 17360× = 17.20\nRemaining part = 17120− = 3.20\nNow, it is the turn of A and B and 3\n20 part is filled by\nA and B in 1 hour.\n∴ Total time taken to fill the tank = (6 + 1) hrs = 7 hrs.\n37. (A + B + C)’s 3 hours’ work when opened alternately\n= 111\n10 15 20+−  = 7.60\nPart filled in (3 × 8) i.e. 24 hrs = 7860× = 14.15\nRemaining part = 14115− = 1.15\nNow it is A’s turn. 1\n10 part is filled by A in 1 hr.\n15 part will be filled by A in 11015×hrs = 2\n3hr.\nSo, total time taken = 2243 hrs.\n38. Let the filling capacity of the pump be x m3/min.\nThen, emptying capacity of the pump = (x + 10) m3/min.\nSo, 2400 2400\n( 10) xx−+ = 8 ⇔ x2 + 10x – 3000 = 0 ⇔ (x – 50\n(x + 60) = 0 ⇔ x = 50.\n[neglecting – ve value of x]\nHence, filling capacity of the pump = 50 m3/min.\n39. Work done by the inlet in 1 hour = 11\n8 12− = 1.24\nWork done by the inlet in 1 min = 11\n24 60×  = 1.1440\n∴ Volume of 1\n1440 part = 6 litres.\nVolume of whole tank = (1440 × 6) litres = 8640 litres.\n40. Work done by the waste pipe in 1 minute\n= 1 11\n15 20 24−+ = 1 11\n15 120−  = 1.40−\n[– ve sign means emptying]\n∴ Volume of 1\n40 part = 3 gallons.\nVolume of whole tank = (3 × 40) gallons = 120 gallons.\n41. Let B be turned off after x minutes. Then,\nPart filled by (A + B) in x min + Part filled by A in\n(30 – x) min = 1\n∴ 21 2(30 ).75 45 75xx+ +−  = 1\n⇔ (60 2 ) 11\n225 75x x −+ = 1\n⇔ 11x + 180 – 6x = 225.\n⇔ 5x = 45 ⇔ x = 9. 42. Suppose the full flow began after x minutes.\nThen, part filled by both pipes with obstruction in x min\n+ part filled by both pipes with full flow in 3 min = 1\n⇒ 7151 1 138 12 6 16 12 16x  × +× + +     = 1\n⇒ 75 7396 96 48x+ +×  = 1 ⇒ 8x = 9\n⇒ x = 9\n2 = 142.\n43. Let the fixed time gap be x hrs. Then, Part filled by first\npipe in 5 hrs + part filled by second pipe in (5 – x) hrs\n+ part filled by third pipe in (5 – 2x) hrs = 1\n⇒ (5 ) (5 2 ) 5\n10 15 20xx−−++ = 1\n⇒ 30 + 4(5 – x) + 3(5 – 2x) = 60 ⇒ 10x = 5 ⇒ x = 1.2\nHence, the fixed time gap is 1\n2 hr i.e. 30 min.\n44. Part filled in 2 hours = 2\n6 = 1,3\nRemaining part = 113− = 2.3\n(A + B)’s 7 hours’ work = 2;3 (A + B)’s 1 hour’s work\n= 2.21\n∴ C’s 1 hour’s work = [(A + B + C)’s 1 hour’s work\n– (A + B)’s 1 hour’s work] = 12\n6 21− = 1.14\nHence, C alone can fill the tank in 14 hours.\n45. Part filled by two inlet pipes in 1 min = 11\n10 15+ = 1.6\nPart filled by two inlet pipes in 4 min = 146× = 2.3\nTime after which the waste pipe is closed = Time taken\nby two inlets to fill the bath = 6 min.\nPart filled by (2 inlets + 1 waste pipe) in 6 min\n= 213− = 1.3\nPart filled by (2 inlets + 1 waste pipe) in 1 min\n= 11\n36× = 1.18\n∴ Work done by waste pipe in 1 min = 11\n18 6−  = 1.9−\n[– ve sign means emptying]\nHence, the waste pipe can empty the cistern in 9 minutes.\n46. Let one cold water pipe and one hot water pipe individu -\nally take x and y hours respectively to fill the reservoir.\nThen, 6\nx = 1\n12 or x = 72.\n522 QUANTITATIVE APTITUDE\nAlso, 39\nxy+ = 1\n8 ⇒ 39\n72 y+ = 1\n⇒ 91 1 1– 108.8 24 12yy= = ⇒=\nWork done by 5 hot water pipes in 1 hr = 5\ny = 5.108\nSo, 5 hot water pipes alone will take 108\n5 hrs, i.e. 3215\nhrs or 21 hrs 36 min to fill the reservoir.\n47. Let the volume of the overhead tank be x litres and the\nconstant volume being fed per day to the tank be y litres.\nThen, x + 50 y = 32000 × 50 ⇒ x + 50 y = 1600000 ...(i)\nx + 40y = 37000 × 40 ⇒ x + 40y = 1480000 ...(ii)\nSubtracting (ii) from (i), we get 10 y = 120000 or y = 12000.\nClearly, the supply won’t ever fail if the regular demand\nis equal to the regular supply, which is 12000 gallons.\n48. Volume of water in a rectangular tank\n= 400 × 300 × 231 cc\nVolume of cylinder = 2rhπ = π× ×275002\nRequired time\n= 2400 300 231\n75002××\nπ× ×\n400 300 231 4 7\n22 49 500× × ××=××\n= 1440 seconds = 24 minutes\n49. The outlet pipe empties the one complete cistern in 3\nhours.\n∴ Time taken to empty 2\n3 Part of the cistern\n= ×=2323hours.\n50. A’s 1 hour work = 1\nB’s 1 hour work = 1\nLCM of 24 and 30 = 120\n1 hour work of together A and B’s\n= 1 1 54 9 3\n24 30 120 120 40++= = =\n∴ Total time to fill the tank = 40\n= 1133hour = 13 hours 20 minutes\n51. Rate of flow of water = x cm/minute\n∴ Volume of water that flowed in the tank in 1 minutes\n= 5 × 4 × x = 20x cu.cm.\n∴ Volume of water that flowed in the tank in 6 hours 18\nminutes. i.e. (6 × 60 + 18) = 378 minutes\n= 2 x × 378 cu.cm.\nAccording to the question, 20 x × 378 = 700 × 400 × 450\n⇒ 700 400 450\n20 378x×× =×  cm/minutes\n= 700 400 450 60\n100000 20 378××× ××  km/hour.\n= 10 km/hour.\n52. Part of tank filled by A in 1 hour = 1\n18part\nPart of tank filled by B in 1 hour = 1\n6part\nPart of tank filled by pipes A and B in 1 hour = 11\n18 6+\n= 13 4 2\n18 18 9+==\n∴ Required time taken by pipe A and B = 9\n2 hours\n= 41\n2hours\n53. First pipe fill the tank in 1 hour = 1\n12part of tank\nSecond pipe fill the tank in 1 hour = 1\n16part of tank\nThird pipe empty the tank in 1 hour = 1\n30 part of tank.\nWhen all three pipes are opened simultaneously, part of\nthe tank filled in 1 hour\n= 111\n12 16 30+−\nLCM of 12, 16 and 30 = 240\n20 15 8 27\n240 240+−==\n∴ Required time taken by all the three pipes = 240\n80 8899== Hours\n54. Part of the tank filled by inlet in 1h. = 1\nPart of the tank emptied by outlets A and B together in\n1h = 1\nLet the time taken to fill the tank completely = ah\n∴ 11\n4 62aa−−= \n⇒ 6 64 1\n24 2aa−−=\n⇒ 2 6 12a−=\n⇒ 2 18a=\n⇒ 9ah="
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 7,
+      "question": "A tap can fill a tank in 48 minutes whereas another\ntap can empty it in 2 hours. If both the taps are\nopened at 11 : 40 A.M, then the tank will be filled\nat (JMET, 2004)",
+      "options": [
+        [
+          "a",
+          "12\t:\t40\tP.M."
+        ],
+        [
+          "b",
+          "1\t:\t00\tP.M"
+        ],
+        [
+          "d",
+          "1\t:\t20\tP.M"
+        ],
+        [
+          "d",
+          "1\t:\t30\tP.M."
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 8,
+      "question": "A tank with capacity T litres is empty. If water flows\ninto the tank from pipe X at the rate of x litres per\nminute and water is pumped out by Y at the rate\nof y litres per minute and x > y, then in how many\nminutes will the tank be filled? (M.B.A., 2002)",
+      "options": [
+        [
+          "a",
+          "(x\t–\ty)\t60\tT"
+        ],
+        [
+          "b",
+          "(T\t–\tx)y"
+        ],
+        [
+          "c",
+          "()T\nxy−"
+        ],
+        [
+          "d",
+          "()T\nyx−"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 9,
+      "question": "Pipes A and B can fill a tank in 20 hours and 30 hours\nrespectively and pipe C can empty the full tank in\n40 hours. If all the pipes are opened together, how\nmuch time will be needed to make the tank full?\n(D.E.T. Exam, 2004)",
+      "options": [
+        [
+          "a",
+          "3107 hours"
+        ],
+        [
+          "b",
+          "4125 hours"
+        ],
+        [
+          "c",
+          "1177 hours"
+        ],
+        [
+          "d",
+          "1194 hours"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 10,
+      "question": "A pipe can fill a tank in 3 hours. There are two\noutlet pipes from the tank which can empty it in\n7 and 10 hours respectively. If all the three pipes are\nopened simultaneously, then the tank will be filled\nin (M.B.A., 2002)",
+      "options": [
+        [
+          "a",
+          "8\thours"
+        ],
+        [
+          "b",
+          "9\thours"
+        ],
+        [
+          "c",
+          "10\thours"
+        ],
+        [
+          "d",
+          "11\thours"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 11,
+      "question": "In what time would a cistern be filled by three pipes\nwhose diameters are 1 cm,113cm and 2 cm running\ntogether, when the largest alone will fill it in 61\nminutes, the amount of water flowing in by each\npipe, being proportional to the square of its\ndiameter? (Railways, 2006)",
+      "options": [
+        [
+          "a",
+          "25\tminutes"
+        ],
+        [
+          "b",
+          "30\tminutes"
+        ],
+        [
+          "c",
+          "36\tminutes"
+        ],
+        [
+          "d",
+          "40\tminutes"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 12,
+      "question": "A tap can fill a tank in 6 hours. After half the tank\nis filled, three more similar taps are opened. What\nis the total time taken to fill the tank completely?",
+      "options": [
+        [
+          "a",
+          "3\thrs\t15\tmin"
+        ],
+        [
+          "b",
+          "3\thrs\t45\tmin"
+        ],
+        [
+          "c",
+          "4\thrs"
+        ],
+        [
+          "d",
+          "4\thrs\t15\tmin"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 13,
+      "question": "A cistern has two pipes. One can fill it with water\nin 8 hours and other can empty it in 5 hours. In\nhow many hours will the cistern be emptied if both\nthe pipes are opened together when 3\n4 of the cistern\nis already full of water?",
+      "options": [
+        [
+          "a",
+          "133 hours"
+        ],
+        [
+          "b",
+          "6\thours"
+        ],
+        [
+          "c",
+          "10\thours"
+        ],
+        [
+          "d",
+          "1133 hours"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 14,
+      "question": "A vessel has three pipes connected to it, two to\nsupply liquid and one to draw liquid. The first alone\ncan fill the vessel in 142 hours, the second in 3 hours\nand the third can empty it in 112 hours. If all the\npipes are opened simultaneously when the vessel is\nhalf full, how soon will it be emptied? (M.B.A., 2007)",
+      "options": [
+        [
+          "a",
+          "142 hours"
+        ],
+        [
+          "b",
+          "152 hours"
+        ],
+        [
+          "c",
+          "162 hours"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 15,
+      "question": "Two pipes A and B can separately fill a cistern in\n60 minutes and 75 minutes respectively. There is\na third pipe in the bottom of the cistern to empty\nit. If all the three pipes are simultaneously opened\nthen the cistern is full in 50 minutes. In how much\ntime, the third pipe alone can empty the cistern?",
+      "options": [
+        [
+          "a",
+          "90\tmin"
+        ],
+        [
+          "b",
+          "100\tmin"
+        ],
+        [
+          "c",
+          "110\tmin"
+        ],
+        [
+          "d",
+          "120\tmin"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 16,
+      "question": "Eight pipes are fitted to a water tank. Some of these\nare water pipes to fill the tank and the remaining\nare waste pipes used to empty the tank. Each water\npipe can fill the tank in 12 hours and each waste\npipe can empty it in 36 hours. On opening all the\npipes an empty tank is filled in 3 hours. The number\nof waste pipes is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 17,
+      "question": "A pump can fill a tank with water in 2 hours.\nBecause of a leak, it took 123 hours to fill the tank.\nThe leak can drain all the water of the tank in\n(C.P.O., 2006; S.S.C., 2002)",
+      "options": [
+        [
+          "a",
+          "143 hours"
+        ],
+        [
+          "b",
+          "7\thours"
+        ],
+        [
+          "c",
+          "8\thours"
+        ],
+        [
+          "d",
+          "14\thours"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 18,
+      "question": "Two taps A and B can fill a tank in 5 hours and 20\nhours respectively. If both the taps are open then\ndue to a leakage, it took 30 minutes more to fill the tank. If the tank is full, how long will it take for the\nleakage alone to empty the tank?",
+      "options": [
+        [
+          "a",
+          "142 hrs"
+        ],
+        [
+          "b",
+          "9\thrs"
+        ],
+        [
+          "c",
+          "18\thrs"
+        ],
+        [
+          "d",
+          "36\thrs"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 19,
+      "question": "Three pipes A, B and C can fill a tank from empty\nto full in 30 minutes, 20 minutes and 10 minutes\nrespectively. When the tank is empty, all the three\npipes are opened. A, B and C discharge chemical\nsolutions P, Q and R respectively. What is the\nproportion of solution R in the liquid in the tank\nafter 3 minutes? (D.M.R.C., 2003)",
+      "options": [
+        [
+          "a",
+          "5\n11"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "7\n11"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 20,
+      "question": "Two pipes A and B together can fill a cistern in 4\nhours. Had they been opened separately, then B\nwould have taken 6 hours more than A to fill the\ncistern. How much time will be taken by A alone\nto fill the cistern?",
+      "options": [
+        [
+          "a",
+          "1\thr"
+        ],
+        [
+          "b",
+          "2\thrs"
+        ],
+        [
+          "c",
+          "6\thrs"
+        ],
+        [
+          "d",
+          "8\thrs"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 21,
+      "question": "One pipe can fill a tank three times as fast as another\npipe. If together the two pipes can fill the tank in\n36 minutes, then the slower pipe alone will be able\nto fill the tank in (C.B.I., 2003)",
+      "options": [
+        [
+          "a",
+          "81\tmin"
+        ],
+        [
+          "b",
+          "108\tmin"
+        ],
+        [
+          "c",
+          "144\tmin"
+        ],
+        [
+          "d",
+          "192\tmin"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 22,
+      "question": "A tank is filled in 5 hours by three pipes A, B and C.\nThe pipe C is twice as fast as B and B is twice as fast\nas A. How much time will pipe A alone take to fill the\ntank?",
+      "options": [
+        [
+          "a",
+          "20\thrs"
+        ],
+        [
+          "b",
+          "25\thrs"
+        ],
+        [
+          "c",
+          "35\thrs"
+        ],
+        [
+          "d",
+          "Cannot\tbe\tdetermined"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "Bucket P has thrice the capacity as bucket Q. It takes\n60 turns for bucket P to fill the empty drum. How\nmany turns will it take for both the buckets P and\nQ, having each turn together to fill the empty drum?",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "40"
+        ],
+        [
+          "c",
+          "45"
+        ],
+        [
+          "d",
+          "90"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 26,
+      "question": "Two pipes A and B can fill a tank in 12 minutes\nand 15 minutes respectively. If both the pipes are\nopened simultaneously and pipe A is closed after\n3 minutes, then how much more time will it take\nto fill the tank by pipe B? (C.D.S., 2002; Bank P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "7\tmin\t15\tsec"
+        ],
+        [
+          "b",
+          "7\tmin\t45\tsec"
+        ],
+        [
+          "c",
+          "8\tmin\t5\tsec"
+        ],
+        [
+          "d",
+          "8\tmin\t15\tsec"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 27,
+      "question": "Two pipes A and B can fill a tank in 15 minutes and\n20 minutes respectively. Both the pipes are opened\ntogether but after 4 minutes, pipe A is turned off.\nWhat is the total time required to fill the tank?",
+      "options": [
+        [
+          "a",
+          "10\tmin\t20\tsec"
+        ],
+        [
+          "b",
+          "11\tmin\t45\tsec"
+        ],
+        [
+          "c",
+          "12\tmin\t30\tsec"
+        ],
+        [
+          "d",
+          "14\tmin\t40\tsec"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 28,
+      "question": "Two pipes A and B can fill a tank in 15 hours and\n20 hours respectively while a third pipe C can\nempty the full tank in 25 hours. All the three pipes\nare opened in the beginning. After 10 hours, C is\nclosed. In how much time will the tank be full?",
+      "options": [
+        [
+          "a",
+          "12\thrs"
+        ],
+        [
+          "b",
+          "13\thrs"
+        ],
+        [
+          "c",
+          "16\thrs"
+        ],
+        [
+          "d",
+          "18\thrs"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 29,
+      "question": "A large tanker can be filled by two pipes A and B in\n60 minutes and 40 minutes respectively. How many\nminutes will it take to fill the tanker from empty\nstate if B is used for half the time and A and B fill\nit together for the other half? (D.M.R.C., 2003)",
+      "options": [
+        [
+          "a",
+          "15\tmin"
+        ],
+        [
+          "b",
+          "20\tmin"
+        ],
+        [
+          "c",
+          "27.5\tmin"
+        ],
+        [
+          "d",
+          "30\tmin"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 30,
+      "question": "Two pipes A and B can fill a cistern in 12 minutes\nand 15 minutes respectively while a third pipe C\ncan empty the full cistern in 6 minutes. A and B\nare kept open for 5 minutes in the beginning and\nthen C is also opened. In what time is the cistern\nemptied? (M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "30\tmin"
+        ],
+        [
+          "b",
+          "33\tmin"
+        ],
+        [
+          "c",
+          "1372 min"
+        ],
+        [
+          "d",
+          "45\tmin"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 33,
+      "question": "Two pipes can fill a tank with water in 15 and 12\nhours respectively and a third pipe can empty it in\n4 hours. If the pipes be opened in order at 8, 9 and\n11 a.m. respectively, the tank will be emptied at\n(S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "11\t:\t40\ta.m."
+        ],
+        [
+          "b",
+          "12\t:\t40\tp.m."
+        ],
+        [
+          "c",
+          "1\t:\t40\tp.m."
+        ],
+        [
+          "d",
+          "2\t:\t40\tp.m."
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 34,
+      "question": "Tap A fills a tank in 4 hours whereas tap B empties\nthe full tank in 24 hours. A and B are opened\nalternately for 1 hour each. Every 2 hours the level\nof water is found to increase by 0.5 m. The depth\nof the tank is",
+      "options": [
+        [
+          "a",
+          "2.4\tm"
+        ],
+        [
+          "b",
+          "4.8\tm"
+        ],
+        [
+          "c",
+          "6.4\tm"
+        ],
+        [
+          "d",
+          "24\tm"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 35,
+      "question": "Two pipes A and B can fill a tank in 6 hours and 4\nhours respectively. If they are opened on alternate\nhours and if pipe A is opened first, in how many\nhours, the tank shall be full? (Campus Recruitment, 2003)",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "142"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "152"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 36,
+      "question": "Three taps A, B and C can fill a tank in 12, 15 and\n20 hours respectively. If A is open all the time and\nB and C are open for one hour each alternately, the\ntank will be full in",
+      "options": [
+        [
+          "a",
+          "6\thrs"
+        ],
+        [
+          "b",
+          "263 hrs"
+        ],
+        [
+          "c",
+          "7\thrs"
+        ],
+        [
+          "d",
+          "172"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 37,
+      "question": "Pipe A can fill a tank in 10 hours. Pipe B can fill\nthe same tank in 15 hours. Pipe C can empty the\nfull tank in 20 hours. Pipes A, B and C are opened\nalternatively for one hour each. If A is opened first,\nthen how many hours will they take to fill the empty\ntank? (M.B.A., 2004)",
+      "options": [
+        [
+          "a",
+          "24\thrs"
+        ],
+        [
+          "b",
+          "2243 hrs"
+        ],
+        [
+          "c",
+          "25\thrs"
+        ],
+        [
+          "d",
+          "26\thrs"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 38,
+      "question": "A booster pump can be used for filling as well as\nfor emptying a tank. The capacity of the tank is\n2400 m3. The emptying capacity of the tank is 10\nm3 per minute higher than its filling capacity and\nthe pump needs 8 minutes lesser to empty the tank\nthan it needs to fill it. What if the filling capacity of\nthe pump?",
+      "options": [
+        [
+          "a",
+          "50\tm3/min"
+        ],
+        [
+          "b",
+          "60\tm3/min"
+        ],
+        [
+          "c",
+          "72\tm3/min"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 39,
+      "question": "A leak in the bottom of a tank can empty the full\ntank in 8 hours. An inlet pipe fills water at the\nrate of 6 litres a minute. When the tank is full,\nthe inlet is opened and due to the leak, the tank\nis empty in 12 hours. How many litres does the\ntank hold? (M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "7580"
+        ],
+        [
+          "b",
+          "7960"
+        ],
+        [
+          "c",
+          "8290"
+        ],
+        [
+          "d",
+          "8640"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 40,
+      "question": "Two pipes can fill a tank in 20 and 24 minutes\nrespectively and a waste pipe can empty 3 gallons\nper minute. All the three pipes working together\ncan fill the tank in 15 minutes. The capacity of the\ntank is :",
+      "options": [
+        [
+          "a",
+          "60\tgallons"
+        ],
+        [
+          "b",
+          "100\tgallons"
+        ],
+        [
+          "c",
+          "120\tgallons"
+        ],
+        [
+          "d",
+          "180\tgallons"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 41,
+      "question": "Two pipes A and B can fill a cistern in 1372 minutes\nand 45 minutes respectively. Both the pipes are\nopened. The cistern will be filled in just half an hour,\nif the pipe B is turned off after (S.S.C., 2004)",
+      "options": [
+        [
+          "a",
+          "5\tmin"
+        ],
+        [
+          "b",
+          "9\tmin"
+        ],
+        [
+          "c",
+          "10\tmin"
+        ],
+        [
+          "d",
+          "15\tmin"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 42,
+      "question": "A cistern can be filled by two pipes filling separately\nin 12 and 16 minutes separately. Both the pipes are\nopened together for a certain time but being clogged,\nonly 7\n8 of the full quantity of water flows through\nthe former and only 5\n6 through the latter pipe. The\nobstructions, however, being suddenly removed, the\ncistern is filled in 3 minutes from that moment. How\nlong was it before the full flow began? (M.A.T., 2006)",
+      "options": [
+        [
+          "a",
+          "122 min"
+        ],
+        [
+          "b",
+          "132 min"
+        ],
+        [
+          "c",
+          "142 min"
+        ],
+        [
+          "d",
+          "152 min"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 43,
+      "question": "Three pipes can fill a reservoir in 10, 15 and 20 hours\nrespectively. If the three taps are opened one after\nanother in the given order, with a certain fixed time\ngap between them, the reservoir fills in 5 hours. The\ntime gap is",
+      "options": [
+        [
+          "a",
+          "15\tmin"
+        ],
+        [
+          "b",
+          "30\tmin"
+        ],
+        [
+          "c",
+          "45\tmin"
+        ],
+        [
+          "d",
+          "1\thr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 46,
+      "question": "A large fresh water reservoir is fitted with two types of\nfeeder pipes – hot water pipes and cold water pipes. Six\ncold water pipes alone can fill the reservoir in 12 hours.\n3 cold water pipes and 9 hot water pipes together\ncan fill the reservoir in 8 hours. How long will 5 hot\nwater pipes alone take to fill the reservoir?",
+      "options": [
+        [
+          "a",
+          "18\thrs\t36\tmin"
+        ],
+        [
+          "b",
+          "20\thrs\t45\tmin"
+        ],
+        [
+          "c",
+          "21\thrs\t36\tmin"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 47,
+      "question": "A town is supplied with water from a big overhead\ntank which is fed with a constant volume of water\nregularly. When the tank is full, if 32000 gallons are\nused daily, the supply fails in 50 days. However, if\n37000 gallons are used daily, the supply lasts for\n40 days only. How much water can be used daily\nwithout the supply ever failing?",
+      "options": [
+        [
+          "a",
+          "12000\tgallons"
+        ],
+        [
+          "b",
+          "15000\tgallons"
+        ],
+        [
+          "c",
+          "18000\tgallons"
+        ],
+        [
+          "d",
+          "20000\tgallons"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 48,
+      "question": "Water flows through a cylindrical pipe of internal\ndiameter 7 cm at the rate of 5 m/s. The time, in\nminutes, the pipe would take to fill an empty rect-\nangular tank 4m × 3m × 2.31m is [CDS, 2016]",
+      "options": [
+        [
+          "a",
+          "28"
+        ],
+        [
+          "b",
+          "24"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "12"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 49,
+      "question": "An outlet pipe can empty a cistern in 3 hours. In\nwhat time will the empty 2\n3part of the cistern?\n[DMRC—Customer Relationship Assistant (CRA) Exam, 2016]",
+      "options": [
+        [
+          "a",
+          "3\thours"
+        ],
+        [
+          "b",
+          "5\thours"
+        ],
+        [
+          "c",
+          "2\thours"
+        ],
+        [
+          "d",
+          "4\thours"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 50,
+      "question": "Two pipes A and B can fill a tank in 24h and\n30 h respectively. If both the pipes are opened\nsimultaneously in the empty tank, how much time\nwill be taken by them to fill it?\n[UPSSC—Lower Subordinate (Pre.) Exam, 2016]",
+      "options": [
+        [
+          "a",
+          "13h\t20\tmin"
+        ],
+        [
+          "b",
+          "12h\t10min"
+        ],
+        [
+          "c",
+          "14h"
+        ],
+        [
+          "d",
+          "10h\t5min"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 51,
+      "question": "A tank is 7 metre long and 4 metre wide. At what\nspeed should water run through a pipe 5 cm broad\nand 4 cm deep so that in 6 hours and 18 minutes\nwater level in the tank rise by 4.5 metre?\n[DMRC—Train Operator (Station Controller) Exam, 2016]",
+      "options": [
+        [
+          "a",
+          "10\tkm/hr."
+        ],
+        [
+          "b",
+          "12\tkm/hr."
+        ],
+        [
+          "c",
+          "8\tkm/hr."
+        ],
+        [
+          "d",
+          "None\tof\tthese\t\t\n518 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 52,
+      "question": "Two pieces A and B can fill a tank in 18 hrs and\n6 hrs respectively. If both the pipes are opened\nsimultaneously, how much time will be taken to fill\nthe tank?\n[Indian Railway Gr. ‘D’ Exam, 2014]",
+      "options": [
+        [
+          "a",
+          "41\n2hrs"
+        ],
+        [
+          "b",
+          "7\thrs"
+        ],
+        [
+          "c",
+          "6\thrs\t ()\t10\thrs"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 5,
+      "question": "A tank is fitted with two taps A and B. In how\nmuch time will the tank be full if both the taps are\nopened together? (SNAP, 2005)\nI. A is 50% more efficient than B.\nII. A alone takes 16 hours to fill the tank.\nIII. B alone takes 24 hours to fill the tank.",
+      "options": [
+        [
+          "a",
+          "II\tand\tIII\tonly"
+        ],
+        [
+          "b",
+          "All\tI,\tII\tand\tIII"
+        ],
+        [
+          "c",
+          "I\tand\tII\tonly"
+        ],
+        [
+          "d",
+          "I\tand\tIII\tonly"
+        ],
+        [
+          "e",
+          "Any\ttwo\tof\tthe\tthree"
+        ]
+      ],
+      "answer": "d"
+    }
+  ],
+  "total_examples_parsed": 16,
+  "total_questions_parsed": 41,
+  "total_answered": 41
+}

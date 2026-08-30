@@ -1,0 +1,2797 @@
+{
+  "num": 11,
+  "title": "Percentage",
+  "section": "Arithmetical Ability",
+  "theory": "30811 Percentage\nIMPORTANT FACTS AND FORMULAE\nI. Concept of Percentage: By a certain percent , we mean that many hundredths. Thus, x percent means x\nhundredths, written as x%.\nTo express x% as a fraction : We have, %= .100xx\n20 1 48 12Thus, 20% ; 48% , etc.100 5 100 25== ==\nThus, 1 1 63 3100 % 25%; 0.6 100 % 60%.4 4 10 5 5 = ×= = = = ×=  \nII. If a certain value p increases by x%, then increased value = (100 + x)% of p.\nIf a certain value p decreases by x%, then decreased value = (100 – x)% of p.\nIII. If the price of a commodity increases by R%, then the reduction in consumption so as not to increase the\nexpenditure is\nR100 %(100 R)× + \nIf the price of a commodity decreases by R%, then the increase in consumption so as not to decrease the\nexpenditure is\nR100 %(100 R)× − \nIV. Results on Population: Let the population of a town be P now and suppose it increases at the rate of R%\nper annum, then:\n1. RPopulation after years P 1 .100n\nn=+\n2. PPopulation years ago .\nR1100nn =\n+\nV. Results on Depreciation: Let the present value of a machine be P. Suppose it depreciates at the rate of R%\nper annum. Then:\n1. RValue of the machine after years P 1 .100n\nn=−\n2. PValue of the machine years ago .\nR1100nn =\n−\nVI. If A is R% more than B, then B is less than A by R100 %.(100 R)× + \nIf A is R% less than B, then B is more than A by R100 %.(100 R)× − ",
+  "formulas": [
+    "To express x% as a fraction : We have, %= .100xx",
+    "20 1 48 12Thus, 20% ; 48% , etc.100 5 100 25== ==",
+    "Thus, 1 1 63 3100 % 25%; 0.6 100 % 60%.4 4 10 5 5 = ×= = = = ×=  ",
+    "II. If a certain value p increases by x%, then increased value = (100 + x)% of p.",
+    "If a certain value p decreases by x%, then decreased value = (100 – x)% of p.",
+    "n=+",
+    "R1100nn =",
+    "n=−"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Express each of the following as a fraction:\n(i) 56% (ii) 4% (iii) 0.6% (iv) 0.08%",
+      "solution": "(i) ==56 1456% .100 25 (ii) 414% .100 25==\n( iii) 0.6 6 30.6% .100 1000 500== = (iv) 0.08 8 10.08% .100 10000 1250== ="
+    },
+    {
+      "num": 2,
+      "question": "Express each of the following as a decimal: (R.R.B., 2006)\n(i) 6% (ii) 28% (iii) 0.2% (iv) 0.04% (v) 1%2",
+      "solution": "(i) 66% 0.06.100== (ii) ==2828% 0.28.100\n( iii) 0.20.2% 0.002.100== (iv) 0.040.04% 0.0004.100==\n( v) 1 11 1% 0.005.2 2 100 200=× = ="
+    },
+    {
+      "num": 3,
+      "question": "Express each of the following as rate percent:\n( i) 23\n36 ( ii) 0.004 (iii) 364",
+      "solution": "(i) 23 23 575 8100 % % 63 %.36 36 9 9  =× = =    \n( ii) 440.004 100 % 0.4%.1000 1000== × = \n( iii) 3 27 276 100 % 675%.44 4== × = "
+    },
+    {
+      "num": 4,
+      "question": "Evaluate: (Bank P.O., 2009)\n(i) 70% of 320 + 45% of 240 (ii) 216 %3 of 600 gm – 133 %3 of 180 gm",
+      "solution": "(i) 70% of 320 + 45% of 240 = 70 45320 240100 100×+ ×  = 224 + 108 = 332.\n( ii) 2116 % of 600 gm 33 % of 180 gm33−\n50 1 100 1600 180 gm (100 60) gm 40 gm.3 100 3 100  = ×× − ×× = − =      "
+    },
+    {
+      "num": 5,
+      "question": "(i) 2 is what percent of 50?\n( ii) 1\n2 is what percent of 1?3\n(iii) What percent of 7 is 84?\n( iv) What percent of 2 metric tonnes is 40 quintals ?\n( v) What percent of 6.5 litres is 130 ml?\n( vi) What percent is 1 minute 10 seconds of half an hour ? (P.C.S., 2009)",
+      "solution": "(i) 2Required percentage = × 100 % = 4%.50\n( ii) Required percentage = 13× × 100 % = 150%.21\n310 QUANTITATIVE APTITUDE\n( iii) 84Required percentage 100 % 1200%.7=× =\n( iv) 1 metric tonne = 10 quintals.\n∴ 40Required percentage = × 100 % = 200%.2 × 10\n\n( v) 130Required percentage 100 % 2%.6.5 1000= ×=× \n( vi) 1 minute 10 seconds = 10160 min = 116 min = 7\n6 min.\nHalf an hour = 30 min.\n\\ Required percentage = 7 1 35100 % %6 30 9  ×× =     = 3.89%."
+    },
+    {
+      "num": 6,
+      "question": "Find the missing figures:\n( i)?% of 25 = 2.125 (ii) 9% of? = 63 ( iii) 0.25% of? = 0.04",
+      "solution": "(i) Let x% of 25 = 2.125. Then, 25 2.125 (2.125 4) 8.5.100xx × = ⇔ = ×=\n( ii) Let 9% of x = 6.3. 6.3 100 9Then, 6.3 70.100 9xx× = ⇔= = \n( iii) Let 0.25% of x = 0.04. 0.04 100 0.25Then, 0.04 16.100 0.25xx× = ⇔= = "
+    },
+    {
+      "num": 7,
+      "question": "Which is greatest in 2216 %,3 15 and 0.17?",
+      "solution": "2 50 1 1 216 % 0.166, 0.133.3 3 100 6 15= × == = Clearly, 0.17 is the greatest."
+    },
+    {
+      "num": 8,
+      "question": "Saroj invests ` 72318, which is 17% of her annual income, in mutual funds. What is her monthly\nincome? (Bank Recruitment, 2009)",
+      "solution": "Let the annual income be ` x.\nThen, 17% of x = 72318 ⇒ 1772318100x= ⇒ x = 72318 100425400.17× = \n\\ Saroj‘s monthly income = ` 42540035450.12= `"
+    },
+    {
+      "num": 9,
+      "question": "An inspector rejects 0.08% of the meters as defective. How many will he examine to reject 2?",
+      "solution": "Let the number of meters to be examined be x.\nThen, 0.08% of x = 2 ⇔ 2 100 100 812 2500.100 100 8xx×× × ×=⇔= =   "
+    },
+    {
+      "num": 10,
+      "question": "The price of a TV set inclusive of sales tax of 9% is ` 13407. Find its marked price. (R.R.B., 2008)",
+      "solution": "Let the M.P. of T.V. set be ` x.\nThen, x + 9% of x = 13407 ⇒ x + 913407100x=⇒ 10913407100x=⇒ x = 13407 10012300.109× = \nHence, marked price = ` 12300."
+    },
+    {
+      "num": 11,
+      "question": "The difference between 31% of a number and 13% of the same number is 576. What is 17% of that\nnumber? (Bank Recruitment, 2010)",
+      "solution": "Let the number be x.\nThen, 31% of x – 13% of x = 576 ⇒ (31 – 13)% of x = 576 ⇒ 18% of x = 576\n⇒ 576 100 18576 3200.100 18xx× = ⇒= = \n\\ 17% of the number = 17% of 3200 = 173200 544.100×= "
+    },
+    {
+      "num": 12,
+      "question": "Sixty-five percent of a number is 21 less than four-fifths of that number. What is the number?",
+      "solution": "Let the number be x.\n4 4 65Then, (65% of ) 21 21 15 2100 140.5 5 100x x xx x x− =⇔ − =⇔ = ⇔ ="
+    },
+    {
+      "num": 13,
+      "question": "If the sales tax be reduced from 113 % to 3 %,23then what difference does it make to a person who purchases\nan article with marked price of ` 8400?",
+      "solution": "Required difference = 113 % of 8400 3 % of 840023 −   ``\n= 7 10 1% of 8400 % of 840023 6−=`` = 118400 14.6 100×× =``"
+    },
+    {
+      "num": 14,
+      "question": "Difference of two numbers is 1660. If 7.5% of one number is 12.5% of the other number , find the two\nnumbers.",
+      "solution": "Let the numbers be x and y. 125 5Then, 7.5% of 12.5% of .75 3x y x yy= ⇔= =\n1660 3 52Now, 1660 1660 1660 2490.33 2xy yy y y× − =⇒ − =⇒ =⇒ = = \n∴ One number = 2490, Second number = 54150.3y="
+    },
+    {
+      "num": 15,
+      "question": "The difference between the value of a number increased by 25% and the value of the original number decreased\nby 30% is 22. What is the original number? (SNAP, 2010)",
+      "solution": "Let the number be x. Then,\n125% of x – 70% of x = 22 ⇒ 55% of x = 22 ⇒ 5522100x= ⇒ x = 22 10040.55×= \nHence, required number = 40."
+    },
+    {
+      "num": 16,
+      "question": "Mrs. Roy spent ` 44620 on Deepawali shopping, ` 32764 on buying laptop and the remaining 32% of the\ntotal amount she had as cash with her. What was the total amount? (S.B.I.,P.O., 2008)",
+      "solution": "Let the total amount be ` x. Then,\n(100 – 32)% of x = 44620 + 32764 ⇒ 68% of x = 77384 ⇒ x = 77384 100113800.68× = \nHence, total amount = ` 113800."
+    },
+    {
+      "num": 17,
+      "question": "In expressing a length 81.472 km as nearly as possible with three significant digits , find the percentage\nerror.",
+      "solution": "Error = (81.5 – 81.472) km = 0.028 km.\n∴ Required percentage = 0.028100 % 0.034%.81.472×= "
+    },
+    {
+      "num": 18,
+      "question": "The monthly income of a person was ` 13500 and his monthly expenditure was ` 9000. Next year, his income\nincreased by 14% and his expenditure by 7%. Find the percentage increase in his savings. (S.S.C., 2006)",
+      "solution": "Increased income = 114% of ` 13500 = ` 11413500 15390.100×=  `\nIncreased expenditure = 107% of ` 9000 = ` 1079000 9630.100×=  `\nIncreased saving = ` (15390 – 9630) = ` 5760.\nOriginal savings = ` (13500 – 9000) = ` 4500.\nIncrease = ` (5760 – 4500) = ` 1260.\n\\ Increase % in savings = 1260100 % 28%.4500×= \n312 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 19,
+      "question": "Salesperson A’s compensation for any week is ` 360 plus 6 percent of the portion of A’s total sales above\n` 1000 for that week. Salesperson B’s compensation for any week is 8 percent of B’s total sales for that week.\nFor what amount of total weekly sales would both salespersons earn the same compensation? (M.B.A., 2006)",
+      "solution": "Let the required weekly sales be ` x.\nThen, A’s compensation = ` [360 + 6% of ( x – 1000)]\nB’s compensation = 8% of ` x.\n\\ 360 + 6% of ( x – 1000) = 8% of x ⇒ 360 + 68( – 1000)100 100xx =\n⇒ 360 + 32– 60 300 15000.50 25 50xxx x = ⇒ = ⇒=\nHence, required weekly sales = ` 15000."
+    },
+    {
+      "num": 20,
+      "question": "A man buys a house for ` 5 lakh and rents it. He puts 112 %2 of each month’s rent aside for repairs, pays\n` 1660 as annual taxes and realizes 10% on his investment thereafter. Find the monthly rent of the house.\n(M.A.T., 2009)",
+      "solution": "Let the annual rent of the house be ` x. Then,\nx – 112 % of 1660 10% of 5000002x+= \n⇒ 25 1– 1660 500002 100xx× ×+ = \n⇒ 77– 1660 50000 5166088xx= ⇒= ⇒ x = 51660 859040.7× = \nHence, monthly rent = ` 590404920.12= `"
+    },
+    {
+      "num": 21,
+      "question": "The present population of a village is 5500. If the number of males increases by 11% and the number of\nfemales increases by 20%, then the population will become 6330. What is the present population of females\nin the village?",
+      "solution": "Let the number of males be x. Then, number of females = (5500 – x).\n\\ 111% of x + 120% of (5500 – x) = 6330\n⇒ 111 120(5500 – ) 6330100 100xx+=\n⇒ 111x + 660000 – 120 x = 633000 ⇒ 9x = 27000 ⇒ x = 3000.\nHence, present population of females = 5500 – 3000 = 2500."
+    },
+    {
+      "num": 22,
+      "question": "In an election between two candidates , 75% of the voters cast their votes , out of which 2% of the votes\nwere declared invalid. A candidate got 9261 votes which were 75% of the total valid votes. Find the total\nnumber of votes enrolled in that election.",
+      "solution": "Let the total number of votes enrolled be x. Then,\nNumber of votes cast = 75% of x. Valid votes = 98% of (75% of x).\n∴ 75% of [98% of (75% of x)] = 9261\n⇔ 9261 100 100 100 75 98 759261 16800.100 100 100 75 98 75xx ××× ××× = ⇔ = =    ×× "
+    },
+    {
+      "num": 23,
+      "question": "Shobha’s Mathematics Test had 75 problems i.e. , 10 arithmetic , 30 algebra and 35 geometry problems. Although\nshe answered 70% of the arithmetic , 40% of the algebra and 60% of the geometry problems correctly , she\ndid not pass the test because she got less than 60% of the problems right. How many more questions she\nwould have needed to answer correctly to earn a 60% passing grade?",
+      "solution": "Number of questions attempted correctly = (70% of 10 + 40% of 30 + 60% of 35)\n= (7 + 12 + 21) = 40.\nQuestions to be answered correctly for 60% grade = 60% of 75 = 45.\n∴ Required number of questions = (45 – 40) = 5."
+    },
+    {
+      "num": 24,
+      "question": "If 50% of (x – y ) = 30% of (x + y), then what percent of x is y?",
+      "solution": "50% of ( x – y) = 30% of ( x + y) ⇔ 50 30(–) ( )100 100xy xy =+\n⇔ 5 (x – y) = 3 (x + y) ⇔ 2x = 8y ⇔ x = 4y.\n∴ Required percentage 100 % 100 % 25%.4yy\nxy = ×= ×=   "
+    },
+    {
+      "num": 25,
+      "question": "Mr. Jones gave 40% of the money he had , to his wife. He also gave 20% of the remaining amount to each\nof his three sons. Half of the amount now left was spent on miscellaneous items and the remaining amount\nof ` 12,000 was deposited in the bank. How much money did Mr. Jones have initially?",
+      "solution": "Let the initial amount with Mr. Jones be ` x. Then,\nMoney given to wife = 40 2 2 3. Balance .100 5 5 5x xxxx= = −= `` ` `\nMoney given to 3 sons = 20 3 93.100 5 25xx  ××=  ``\nBalance = 39 6.5 25 25xx x−= ``\nAmount deposited in bank = 16 3.2 25 25xx ×=``\n∴ 12000 25 312000 100000.25 3xx× = ⇔= = \nSo, Mr. Jones initially had ` 1,00,000 with him.\nShort-cut Method: Let the initial amount with Mr. Jones be ` x. Then,\n1of [100 – (3 × 20)]% of (100 – 40)% of = 12000.2x\n⇔ 12000 25 1 40 60 312000 12000 100000.2 100 100 25 3x xx× ××× = ⇔ = ⇔ = = "
+    },
+    {
+      "num": 26,
+      "question": "Peter got 30% of the maximum marks in an examination and failed by 10 marks. However, Paul who took\nthe same examination got 40% of the total marks and got 15 marks more than the passing marks. What\nwere the passing marks in the examination? (M.B.A., 2007)",
+      "solution": "Let the maximum marks be x. Then,\n(30% of x) + 10 = (40% of x) – 15 ⇒ 30 4010 – 15100 100xx+= ⇒ 1025 250.100xx = ⇒=\n\\ Passing marks = (30% of 250) + 10 = 30250 10 85.100× += "
+    },
+    {
+      "num": 27,
+      "question": "10% of the inhabitants of a village having died of cholera , a panic set in , during which 25% of the\nremaining inhabitants left the village. The population is then reduced to 4050. Find the number of original\ninhabitants.",
+      "solution": "Let the total number of original inhabitants be x.\nThen, (100 – 25)% of (100 – 10)% of x = 4050\n⇔ 4050 40 75 90 274050 4050 6000.100 100 40 27x xx×  × × =⇔=⇔ = =   \n∴ Number of original inhabitants = 6000."
+    },
+    {
+      "num": 28,
+      "question": "If z = 2x\ny and x, y are both increased in value by 10%, find the percentage change in the value of z.\n(M.B.A., 2007)",
+      "solution": "Let X, Y and Z represent the changed values of x, y and z respectively.\nThen, X = 110% of x = 11 11; 110% .10 10y xY of y==\n314 QUANTITATIVE APTITUDE\n\\ Z = 2\n11 11 10. Z.11 10 10\n10x\nXx\ny Yy= ==\nIncrease in the value of z = 11–.10 10zzz= \n\\ Increase % = 1100 % 10%.10z\nz×× = "
+    },
+    {
+      "num": 29,
+      "question": "An investor earns 3% return on 1\n4 of his capital, 5% on 2\n3 and 11% on the remainder. What is the average\nrate of return he earns on his total capital? (M.A.T., 2008)",
+      "solution": "Let the investor’s total capital be ` x.\nThen, total return = ` 223% of 5% of 11% of –4 3 43x x xxx  ++ +     \n= ` 3 10 11.400 300 1200 20xxx x++ =  `\n\\ Average rate of return = 1100 % 5%.20x\nx×× = "
+    },
+    {
+      "num": 30,
+      "question": "In a tournament, a player has a record of 40% wins, out of the number of games he has played so far which\nin turn is 2\n5 of the total number of games he plays. What is the maximum percentage of the remaining\ngames that the player can lose and still win 50% of all the games played?",
+      "solution": "Let the total number of games played be x.\nNumber of games already played = 2.5x\nGames already lost = 60% of 26.5 25xx=\nNumber of games that the player can lose = 50% of x = .2x\n\\ Number of games that the player can still lose = 6 13–.2 25 50xx x= \nRemaining games to be played = 23–.55xxx= \n\\ Required percentage = 13 5100 % 43.3%.50 3x\nx×× = "
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "How is 3\n4 expressed as percentage? (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "0.75%"
+        ],
+        [
+          "b",
+          "7.5%"
+        ],
+        [
+          "c",
+          "75%"
+        ],
+        [
+          "d",
+          "60%"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 2,
+      "question": "The ratio 5: 4 expressed as a percent equals",
+      "options": [
+        [
+          "a",
+          "12.5%"
+        ],
+        [
+          "b",
+          "40%"
+        ],
+        [
+          "c",
+          "80%"
+        ],
+        [
+          "d",
+          "125% \n 3. 3.5 can be expressed in terms of percentage as"
+        ],
+        [
+          "a",
+          "0.35%"
+        ],
+        [
+          "b",
+          "3.5%"
+        ],
+        [
+          "c",
+          "35%"
+        ],
+        [
+          "d",
+          "350%  4. When expressed as a fraction 64% would mean"
+        ],
+        [
+          "a",
+          "16\n25"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "8\n81"
+        ],
+        [
+          "d",
+          "12"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 5,
+      "question": "Half of 1 percent written as a decimal is\n(L.I.C.A.D.O., 2008)",
+      "options": [
+        [
+          "a",
+          "0.005"
+        ],
+        [
+          "b",
+          "0.05"
+        ],
+        [
+          "c",
+          "0.02"
+        ],
+        [
+          "d",
+          "0.2 \n 6. 12% of 5000 =?  (CLAT, 2010)"
+        ],
+        [
+          "a",
+          "600"
+        ],
+        [
+          "b",
+          "620"
+        ],
+        [
+          "c",
+          "680"
+        ],
+        [
+          "d",
+          "720 \n318 QUANTITATIVE APTITUDE\n 7. 38% of 341 =?  (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "120.68"
+        ],
+        [
+          "b",
+          "129.58"
+        ],
+        [
+          "c",
+          "135.78"
+        ],
+        [
+          "d",
+          "136.28"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 8,
+      "question": "(550% of 250) ÷ 275 =? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "0.5"
+        ],
+        [
+          "c",
+          "1.5"
+        ],
+        [
+          "d",
+          "25"
+        ],
+        [
+          "e",
+          "None of these\n 9. 280% of 3940 =?  (L.I.C.A.D.O., 2007)"
+        ],
+        [
+          "a",
+          "10132"
+        ],
+        [
+          "b",
+          "11032"
+        ],
+        [
+          "c",
+          "11230"
+        ],
+        [
+          "d",
+          "11320"
+        ],
+        [
+          "e",
+          "None of these\n 10. 92.5% of 550 =?  (Bank Recruitment, 2008)"
+        ],
+        [
+          "a",
+          "506.45"
+        ],
+        [
+          "b",
+          "508.75"
+        ],
+        [
+          "c",
+          "518.55"
+        ],
+        [
+          "d",
+          "521.65"
+        ],
+        [
+          "e",
+          "None of these \n 11. 2% of 2 =?"
+        ],
+        [
+          "a",
+          "0.04"
+        ],
+        [
+          "b",
+          "0.4"
+        ],
+        [
+          "c",
+          "0.02"
+        ],
+        [
+          "d",
+          "0.004 \n 12. 10% of 5 and 5% of 10 add up to  (P.C.S., 2008)"
+        ],
+        [
+          "a",
+          "0.10"
+        ],
+        [
+          "b",
+          "0.25"
+        ],
+        [
+          "c",
+          "1.0"
+        ],
+        [
+          "d",
+          "2.5 \n 13. 36% of 245 – 40% of 210 = 10 –? (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "4.2"
+        ],
+        [
+          "b",
+          "4.9"
+        ],
+        [
+          "c",
+          "5.6"
+        ],
+        [
+          "d",
+          "6.8"
+        ],
+        [
+          "e",
+          "None of these \n 14. 45% of 300 + ? = 56% of 750 – 10% of 250\n    (R.R.B., 2009)"
+        ],
+        [
+          "a",
+          "60"
+        ],
+        [
+          "b",
+          "130"
+        ],
+        [
+          "c",
+          "260"
+        ],
+        [
+          "d",
+          "67600 \n 15. 15% of 578 + 22.5% of 644 =? (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "231.4"
+        ],
+        [
+          "b",
+          "231.6"
+        ],
+        [
+          "c",
+          "231.8"
+        ],
+        [
+          "d",
+          "233.6"
+        ],
+        [
+          "e",
+          "None of these\n 16. 140% of 56 + 56% of 140 =? (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "78.4"
+        ],
+        [
+          "b",
+          "87.4"
+        ],
+        [
+          "c",
+          "156.6"
+        ],
+        [
+          "d",
+          "158.6"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 17,
+      "question": "(7.9% of 134) – (3.4% of 79) =? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "7.3"
+        ],
+        [
+          "b",
+          "7.8"
+        ],
+        [
+          "c",
+          "8.1"
+        ],
+        [
+          "d",
+          "8.6"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 18,
+      "question": "(23.6% of 1254) – (16.6% of 834) =? (S.B.I.P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "153.5"
+        ],
+        [
+          "b",
+          "155.5"
+        ],
+        [
+          "c",
+          "157.5"
+        ],
+        [
+          "d",
+          "159.5"
+        ],
+        [
+          "e",
+          "None of these 19. (0.85% of 405) + (2.25% of 550) =? (Bank P.O., 2007)"
+        ],
+        [
+          "a",
+          "13.8175"
+        ],
+        [
+          "b",
+          "14.7125"
+        ],
+        [
+          "c",
+          "15.7150"
+        ],
+        [
+          "d",
+          "16.7175"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 20,
+      "question": "What is 45% of 25% of 4th of 850?5 (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "67.5"
+        ],
+        [
+          "b",
+          "69.5"
+        ],
+        [
+          "c",
+          "76.5"
+        ],
+        [
+          "d",
+          "83.5"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 21,
+      "question": "What is 28% of 36% of 5th of 5000 ?7 (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "360"
+        ],
+        [
+          "b",
+          "375"
+        ],
+        [
+          "c",
+          "420"
+        ],
+        [
+          "d",
+          "480"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 22,
+      "question": "(0.56% of 225) × (3.25% of 430) =? (Bank P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "15.3195"
+        ],
+        [
+          "b",
+          "15.6175"
+        ],
+        [
+          "c",
+          "17.3075"
+        ],
+        [
+          "d",
+          "17.6085"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 23,
+      "question": "An agent sells goods of value of ` 15000. The\ncommission which he receives at the rate of 112 %2\nis (SNAP, 2010)",
+      "options": [
+        [
+          "a",
+          "` 1875"
+        ],
+        [
+          "b",
+          "` 2000"
+        ],
+        [
+          "c",
+          "` 2125"
+        ],
+        [
+          "d",
+          "` 2700"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 24,
+      "question": "One-eighth of a number is 41.5. What will 69% of\nthat number be?",
+      "options": [
+        [
+          "a",
+          "219.12"
+        ],
+        [
+          "b",
+          "225.76"
+        ],
+        [
+          "c",
+          "229.08"
+        ],
+        [
+          "d",
+          "232.4"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "Ten percent of twenty plus twenty percent of ten\nequals",
+      "options": [
+        [
+          "a",
+          "10 percent of 20"
+        ],
+        [
+          "b",
+          "20 percent of 10"
+        ],
+        [
+          "c",
+          "1 percent of 200"
+        ],
+        [
+          "d",
+          "2 percent of 200 \n 26. 60% of 264 is the same as"
+        ],
+        [
+          "a",
+          "10% of 44"
+        ],
+        [
+          "b",
+          "15% of 1056"
+        ],
+        [
+          "c",
+          "30% of 132"
+        ],
+        [
+          "d",
+          "None of these \n 27. 270 candidates appeared for an examination, of \nwhich 252 passed. The pass percentage is:"
+        ],
+        [
+          "a",
+          "80%"
+        ],
+        [
+          "b",
+          "183 %2"
+        ],
+        [
+          "c",
+          "90 %31"
+        ],
+        [
+          "d",
+          "193 %3\n 28. 5 out of 2250 parts of earth is sulphur. What is the \npercentage of sulphur in earth?"
+        ],
+        [
+          "a",
+          "11\n50"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "1\n45"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 29,
+      "question": "In an examination Sumit scores a total of 626 marks\nout of 850. What is his approximate percentage in\nthe examination? (Bank Recruitment, 2009)",
+      "options": [
+        [
+          "a",
+          "64"
+        ],
+        [
+          "b",
+          "67"
+        ],
+        [
+          "c",
+          "74"
+        ],
+        [
+          "d",
+          "79"
+        ],
+        [
+          "e",
+          "83"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 30,
+      "question": "The marks obtained by a student are given below.\nWhat is his total percentage in all the subjects?\nSubjects Total Marks Marks\nObtained\nMathematics 100 100\nScience 100 84\nSocial Studies 100 67\nEnglish 50 25\nHindi 50 24",
+      "options": [
+        [
+          "a",
+          "56%"
+        ],
+        [
+          "b",
+          "68%"
+        ],
+        [
+          "c",
+          "75%"
+        ],
+        [
+          "d",
+          "80%"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 31,
+      "question": "The following table gives the marks obtained by a\nstudent in the first and second semester examinations\nin four subjects in a given year.\nSubjects1st\nSemester2nd\nSemesterMaximum\nMarks\nPhysics 35 30 50\nChemistry 30 25 50\nMathematics 65 45 100\nSocial Science 80 85 100\nThe aggregate percentage of marks obtained by the\nstudent in the given year is nearly",
+      "options": [
+        [
+          "a",
+          "56"
+        ],
+        [
+          "b",
+          "61"
+        ],
+        [
+          "c",
+          "64"
+        ],
+        [
+          "d",
+          "66"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 32,
+      "question": "I paid ` 27.20 as sales tax on a watch worth ` 340.\nFind the rate of sales tax.",
+      "options": [
+        [
+          "a",
+          "8%"
+        ],
+        [
+          "b",
+          "9%"
+        ],
+        [
+          "c",
+          "10%"
+        ],
+        [
+          "d",
+          "12%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 33,
+      "question": "What percent of 88 is 33?",
+      "options": [
+        [
+          "a",
+          "34.5%"
+        ],
+        [
+          "b",
+          "35.5%"
+        ],
+        [
+          "c",
+          "36.5%"
+        ],
+        [
+          "d",
+          "37.5%\n 34. 0.01 is what percent of 0.1? (S.S.C., 2005)"
+        ],
+        [
+          "a",
+          "1\n100"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 35,
+      "question": "What percent is 1 minute and 12 seconds of an\nhour?",
+      "options": [
+        [
+          "a",
+          "2%"
+        ],
+        [
+          "b",
+          "10%"
+        ],
+        [
+          "c",
+          "12%"
+        ],
+        [
+          "d",
+          "20%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 36,
+      "question": "The enrolment of students in a school increases\nfrom 560 to 581. What is the percent increase in the\nenrolment?",
+      "options": [
+        [
+          "a",
+          "2.75%"
+        ],
+        [
+          "b",
+          "3.25%"
+        ],
+        [
+          "c",
+          "3.72%"
+        ],
+        [
+          "d",
+          "3.75%"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 37,
+      "question": "What percent of 7.2 kg is 18 gms?",
+      "options": [
+        [
+          "a",
+          ".025%"
+        ],
+        [
+          "b",
+          ".25%"
+        ],
+        [
+          "c",
+          "2.5%"
+        ],
+        [
+          "d",
+          "25%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 38,
+      "question": "What percent of ` 2650 is ` 1987.50?",
+      "options": [
+        [
+          "a",
+          "60%"
+        ],
+        [
+          "b",
+          "75%"
+        ],
+        [
+          "c",
+          "80%"
+        ],
+        [
+          "d",
+          "90%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 39,
+      "question": "What percent of a day is 3 hours?",
+      "options": [
+        [
+          "a",
+          "112 %2"
+        ],
+        [
+          "b",
+          "216 %3"
+        ],
+        [
+          "c",
+          "218 %3"
+        ],
+        [
+          "d",
+          "122 %2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 40,
+      "question": "The price for a pair of cuff links is ` 1.00. The price\nfor a 5-pair package of cuff links is ` 3.40. The 5-pair\npackage is what percent cheaper per pair than 5\npairs purchased separately? (M.A.T., 2004)",
+      "options": [
+        [
+          "a",
+          "32%"
+        ],
+        [
+          "b",
+          "47%"
+        ],
+        [
+          "c",
+          "62%"
+        ],
+        [
+          "d",
+          "63%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 41,
+      "question": "A bakery opened with its daily supply of 40 dozen\nrolls. Half of the rolls were sold by noon and 60%\nof the remaining rolls were sold between noon\nand closing time. How many dozen rolls were left\nunsold? (SNAP, 2010)",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "12\n 42. 5 kg of metal A and 20 kg of metal B are mixed \nto form an alloy. The percentage of metal A in the \nalloy is"
+        ],
+        [
+          "a",
+          "20%"
+        ],
+        [
+          "b",
+          "25%"
+        ],
+        [
+          "c",
+          "40%"
+        ],
+        [
+          "d",
+          "None of these\n 43. 30% apples out of 450 are rotten. How many apples \nare in good condition?  (R.R.B., 2006)"
+        ],
+        [
+          "a",
+          "125"
+        ],
+        [
+          "b",
+          "180"
+        ],
+        [
+          "c",
+          "240"
+        ],
+        [
+          "d",
+          "315"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 44,
+      "question": "A company pays rent of ` 25000 per month for\noffice space to its owner. But if the company pays\nthe annual rent at the beginning of the year the\nowner gives a discount of 5% on the total annual\nrent. What is the annual amount the company pays\nto the owner after the discount?\n(Bank Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "` 2,75,000"
+        ],
+        [
+          "b",
+          "` 2,85,000"
+        ],
+        [
+          "c",
+          "` 2,95,000"
+        ],
+        [
+          "d",
+          "` 3,00,000"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 45,
+      "question": "An interval of 3 hours 40 minutes is wrongly\nestimated as 3 hours 45.5 minutes. The error\npercentage is (S.S.C., 2006)",
+      "options": [
+        [
+          "a",
+          "2.5"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "5.2"
+        ],
+        [
+          "d",
+          "5.5 \n320 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 46,
+      "question": "The following table gives the income distribution\nof 200 households of a village:\nMonthly Income (in ` )Number of Households\n< 1000\n< 2000\n< 5000\n< 1000025\nWhat is the percentage of households whose monthly\nincome is above ` 2000 but below ` 5000?\n(P.C.S., 2006)",
+      "options": [
+        [
+          "a",
+          "32.5"
+        ],
+        [
+          "b",
+          "45"
+        ],
+        [
+          "c",
+          "85"
+        ],
+        [
+          "d",
+          "90"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 47,
+      "question": "In two successive years 100 and 75 students of a\nschool appeared at the final examination. Respectively\n75% and 60% of them passed. The average rate of\npass is",
+      "options": [
+        [
+          "a",
+          "468 %7"
+        ],
+        [
+          "b",
+          "78%"
+        ],
+        [
+          "c",
+          "80%"
+        ],
+        [
+          "d",
+          "180 %2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 48,
+      "question": "A toy merchant announces 25% rebate in prices\nof balls. If one needs to have a rebate of ` 40,\nthen how many balls each costing ` 32, he should\npurchase? (M.B.A., 2007)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "7"
+        ],
+        [
+          "d",
+          "10\n 49. 1.14 expressed as a percent of 1.9 is  (S.S.C., 2010)"
+        ],
+        [
+          "a",
+          "6%"
+        ],
+        [
+          "b",
+          "10%"
+        ],
+        [
+          "c",
+          "60%"
+        ],
+        [
+          "d",
+          "90%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 50,
+      "question": "Kamal has 160 toffees. He gave 5% toffees to Ravi,\n15% toffees to Anita and one-fourth of the toffees\nto Gagan. How many toffees are left with Kamal\nafter the distribution? (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "78"
+        ],
+        [
+          "b",
+          "69"
+        ],
+        [
+          "c",
+          "88"
+        ],
+        [
+          "d",
+          "79"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 51,
+      "question": "A shopkeeper sells note-books at the rate of ` 45 each\nand earns a commission of 4%. He also sells pencil\nboxes at the rate of ` 80 each and earns a commission\nof 20%. How much amount of commission will he\nearn in two weeks if he sells 10 note-books and 6\npencil boxes a day?",
+      "options": [
+        [
+          "a",
+          "` 1496"
+        ],
+        [
+          "b",
+          "` 1586"
+        ],
+        [
+          "c",
+          "` 1596"
+        ],
+        [
+          "d",
+          "` 1956"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 54,
+      "question": "How many litres of pure acid are there in 8 litres\nof a 20% solution?",
+      "options": [
+        [
+          "a",
+          "1.4"
+        ],
+        [
+          "b",
+          "1.5"
+        ],
+        [
+          "c",
+          "1.6"
+        ],
+        [
+          "d",
+          "2.4"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 55,
+      "question": "Rajeev buys goods worth ` 6650. He gets a rebate\nof 6% on it. After getting the rebate, he pays sales\ntax @ 10%. Find the amount he will have to pay for\nthe goods. (M.A.T., 2002)",
+      "options": [
+        [
+          "a",
+          "` 6876.10"
+        ],
+        [
+          "b",
+          "` 6999.20"
+        ],
+        [
+          "c",
+          "` 6654"
+        ],
+        [
+          "d",
+          "` 7000"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 56,
+      "question": "Which one of the following shows the best percent -\nage?",
+      "options": [
+        [
+          "a",
+          "384\n540"
+        ],
+        [
+          "b",
+          "425"
+        ],
+        [
+          "c",
+          "570\n700"
+        ],
+        [
+          "d",
+          "480"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 57,
+      "question": "In a class of 65 students and 4 teachers, each\nstudent got sweets that are 20% of the total number\nof students and each teacher got sweets that are 40%\nof the total number of students. How many sweets\nare there? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "104"
+        ],
+        [
+          "b",
+          "845"
+        ],
+        [
+          "c",
+          "949"
+        ],
+        [
+          "d",
+          "897"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 58,
+      "question": "A student scores 55% marks in 8 papers of 100 marks\neach. He scores 15% of his total marks in English.\nHow much does he score in English?\n(Bank Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "44"
+        ],
+        [
+          "b",
+          "45"
+        ],
+        [
+          "c",
+          "66"
+        ],
+        [
+          "d",
+          "77"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 59,
+      "question": "A, B, C and D have ` 40, 50, 60 and 70 respectively\nwhen they go to visit a fair. A spends ` 18, B spends\n` 21, C spends ` 24 and D spends ` 27. Who has\ndone the highest expenditure proportionate to his\nresources?",
+      "options": [
+        [
+          "a",
+          "A"
+        ],
+        [
+          "b",
+          "B"
+        ],
+        [
+          "c",
+          "C"
+        ],
+        [
+          "d",
+          "D"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 60,
+      "question": "A country follows a progressive taxation system\nunder which the income tax rate applicable varies\nfor different slabs of income. Total tax is computed\nby calculating the tax for each slab and adding them\nup. The rates applicable are as follows:\n(M.A.T., 2005, 2006)\nAnnual Income Slab\n(in `)Tax Rate Applicable\n0 – 50,000 0%\n50,001 – 60,000 10%\n60,001 – 1,50,000 20%\n> 1,50,000 30%\nIf my annual income is ` 1,70,000, then what is the\ntax payable by me?",
+      "options": [
+        [
+          "a",
+          "` 17000"
+        ],
+        [
+          "b",
+          "` 25000"
+        ],
+        [
+          "c",
+          "` 34000"
+        ],
+        [
+          "d",
+          "` 51000\n 61. 40% of 60% of 3th5 of a number is 504. What is \n25% of 2th5 of that number? (NABARD, 2009)"
+        ],
+        [
+          "a",
+          "175"
+        ],
+        [
+          "b",
+          "180"
+        ],
+        [
+          "c",
+          "350"
+        ],
+        [
+          "d",
+          "360"
+        ],
+        [
+          "e",
+          "None of these\n 62. 125% of 3060 – 85% of? = 408 (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "3890"
+        ],
+        [
+          "b",
+          "3940"
+        ],
+        [
+          "c",
+          "4015"
+        ],
+        [
+          "d",
+          "4020"
+        ],
+        [
+          "e",
+          "None of these\n 63. 40% of 265 + 35% of 180 = 50% of? (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "84.5"
+        ],
+        [
+          "b",
+          "169"
+        ],
+        [
+          "c",
+          "253.5"
+        ],
+        [
+          "d",
+          "338"
+        ],
+        [
+          "e",
+          "None of these\n 64. ? % of 450 + 46% of 285 = 257.1 (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "21"
+        ],
+        [
+          "b",
+          "28"
+        ],
+        [
+          "c",
+          "32"
+        ],
+        [
+          "d",
+          "34"
+        ],
+        [
+          "e",
+          "None of these\n 65. 36% of 365 +? % of 56.2 = 156.69 (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "35"
+        ],
+        [
+          "c",
+          "40"
+        ],
+        [
+          "d",
+          "45"
+        ],
+        [
+          "e",
+          "None of these\n 66. 35568 ÷? % of 650 = 456"
+        ],
+        [
+          "a",
+          "12"
+        ],
+        [
+          "b",
+          "14"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "18"
+        ],
+        [
+          "e",
+          "None of these\n 67. 23% of 8040 + 42% of 545 =? % of 3000\n(Bank P.O., 2006)"
+        ],
+        [
+          "a",
+          "56.17"
+        ],
+        [
+          "b",
+          "63.54"
+        ],
+        [
+          "c",
+          "69.27"
+        ],
+        [
+          "d",
+          "71.04"
+        ],
+        [
+          "e",
+          "None of these\n 68. 3.2% of 500 × 2.4% of? = 288        (S.B.I.P.O., 2008)"
+        ],
+        [
+          "a",
+          "600"
+        ],
+        [
+          "b",
+          "650"
+        ],
+        [
+          "c",
+          "700"
+        ],
+        [
+          "d",
+          "750\n 69. 85% of 485.5 = 50% of?  (Bank P.O., 2006)"
+        ],
+        [
+          "a",
+          "675.75"
+        ],
+        [
+          "b",
+          "735.65"
+        ],
+        [
+          "c",
+          "825.35"
+        ],
+        [
+          "d",
+          "915.5"
+        ],
+        [
+          "e",
+          "None of these 70. 40% of 4.5 +? % of 2\n3 = 20% of 10"
+        ],
+        [
+          "a",
+          "20"
+        ],
+        [
+          "b",
+          "25"
+        ],
+        [
+          "c",
+          "30"
+        ],
+        [
+          "d",
+          "35"
+        ],
+        [
+          "e",
+          "None of these\n 71. 30% of 28% of 480 is the same as"
+        ],
+        [
+          "a",
+          "15% of 56% of 240"
+        ],
+        [
+          "b",
+          "60% of 28% of 240"
+        ],
+        [
+          "c",
+          "60% of 56% of 240"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 72,
+      "question": "What is 25% of 25% equal to?",
+      "options": [
+        [
+          "a",
+          "0.00625"
+        ],
+        [
+          "b",
+          "0.0625"
+        ],
+        [
+          "c",
+          "0.625"
+        ],
+        [
+          "d",
+          "6.25"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 73,
+      "question": "What percent is 3% of 5%?",
+      "options": [
+        [
+          "a",
+          "15%"
+        ],
+        [
+          "b",
+          "30%"
+        ],
+        [
+          "c",
+          "50%"
+        ],
+        [
+          "d",
+          "60%\n 74. 64% of a number is 2592. What is 88% of that \nnumber?    (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "3202"
+        ],
+        [
+          "b",
+          "3458"
+        ],
+        [
+          "c",
+          "3564"
+        ],
+        [
+          "d",
+          "3826"
+        ],
+        [
+          "e",
+          "None of these\n 75. 42% of a number is 892.5. What is 73% of that \nnumber?   (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "1466.25"
+        ],
+        [
+          "b",
+          "1508.75"
+        ],
+        [
+          "c",
+          "1551.25"
+        ],
+        [
+          "d",
+          "1636.25"
+        ],
+        [
+          "e",
+          "None of these\n 76. 15% of 45% of a number is 105.3. What is 24% of \nthat number?  (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "374.4"
+        ],
+        [
+          "b",
+          "375"
+        ],
+        [
+          "c",
+          "385.5"
+        ],
+        [
+          "d",
+          "390"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 77,
+      "question": "If 0.03 is X % of 0.3, then the value of X is\n(I.A.M., 2007)",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "30"
+        ],
+        [
+          "d",
+          "Cannot be determined\n 78. 40% of 60% of 32% of an amount is ` 432. What is \nthe amount?  (Bank Recruitment, 2007)"
+        ],
+        [
+          "a",
+          "` 5000"
+        ],
+        [
+          "b",
+          "` 5600"
+        ],
+        [
+          "c",
+          "` 6400"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 79,
+      "question": "Find the greatest possible number for which 30%\nof that number is less than 100.",
+      "options": [
+        [
+          "a",
+          "325"
+        ],
+        [
+          "b",
+          "328"
+        ],
+        [
+          "c",
+          "331"
+        ],
+        [
+          "d",
+          "333"
+        ],
+        [
+          "e",
+          "335"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 80,
+      "question": "If ` 2800 is 2\n7 percent of the value of a house, the\nworth of the house (in `) is",
+      "options": [
+        [
+          "a",
+          "8,00,000"
+        ],
+        [
+          "b",
+          "9,80,000"
+        ],
+        [
+          "c",
+          "10,00,000"
+        ],
+        [
+          "d",
+          "12,00,000\n322 QUANTITATIVE APTITUDE\n 81. 15% of? % of 582 = 17.46"
+        ],
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 82,
+      "question": "In a year, a man manages to sell only 65% of the\nchicken he owns. How many chicken should the\nman own to sell 47775 chicken in a year?\n(M.B.A., 2005)",
+      "options": [
+        [
+          "a",
+          "55000"
+        ],
+        [
+          "b",
+          "68500"
+        ],
+        [
+          "c",
+          "73000"
+        ],
+        [
+          "d",
+          "82500"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 83,
+      "question": "If 35% of a number is 175, then what percent of 175\nis that number?",
+      "options": [
+        [
+          "a",
+          "35%"
+        ],
+        [
+          "b",
+          "65%"
+        ],
+        [
+          "c",
+          "280%"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 84,
+      "question": "If an electricity bill is paid before due date, one\ngets a reduction of 4% on the amount of the bill.\nBy paying the bill before due date a person got a\nreduction of ` 13. The amount of his electricity bill\nwas (S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "` 125"
+        ],
+        [
+          "b",
+          "` 225"
+        ],
+        [
+          "c",
+          "` 325"
+        ],
+        [
+          "d",
+          "` 425"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 85,
+      "question": "In an examination X secures 58% marks and Y\nsecures 105 marks less than X. If the maximum\nmarks were 700, then what percent of marks did Y\nsecure?",
+      "options": [
+        [
+          "a",
+          "42 percent"
+        ],
+        [
+          "b",
+          "43 percent"
+        ],
+        [
+          "c",
+          "52 percent"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 86,
+      "question": "Ms. Pooja invests 13% of her monthly salary, i.e.\n` 8554 in Mediclaim Policies. Later she invests 23%\nof her monthly salary on Child Education Policies ;\nalso she invests another 8% of her monthly salary\non Mutual Funds. What is the total annual amount\ninvested by Ms. Pooja? (S.B.I.P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "` 28952"
+        ],
+        [
+          "b",
+          "` 43428"
+        ],
+        [
+          "c",
+          "` 173712"
+        ],
+        [
+          "d",
+          "` 347424"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 87,
+      "question": "Nupur invests ` 89856, which is 26% of her annual\nincome, in mutual funds. What is her monthly\nincome? (Bank Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "` 23980.50"
+        ],
+        [
+          "b",
+          "` 28800"
+        ],
+        [
+          "c",
+          "` 28990"
+        ],
+        [
+          "d",
+          "` 33606.25"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 88,
+      "question": "David and his wife each receives an 8 percent annual\nrise. If David receives a raise of ` 800 and his wife\nreceives a raise of ` 840, what is the difference\nbetween their annual incomes after their raises?\n(Campus Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "` 40"
+        ],
+        [
+          "b",
+          "` 460"
+        ],
+        [
+          "c",
+          "` 500"
+        ],
+        [
+          "d",
+          "` 540"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 89,
+      "question": "If the average of a number, its 75% and its 25% is\n240, then the number is (P.C.S., 2006)",
+      "options": [
+        [
+          "a",
+          "280"
+        ],
+        [
+          "b",
+          "320"
+        ],
+        [
+          "c",
+          "360"
+        ],
+        [
+          "d",
+          "400"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 90,
+      "question": "A company bought a total of 60 computers and 20\nprinters to modernise billing operations. If the price\nof each computer was three times the price of each\nprinter, what percent of the total cost of the purchase\nwas the total cost of the printers?",
+      "options": [
+        [
+          "a",
+          "10%"
+        ],
+        [
+          "b",
+          "11%"
+        ],
+        [
+          "c",
+          "15%"
+        ],
+        [
+          "d",
+          "20%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 91,
+      "question": "An individual pays 30% income tax. On this tax\nhe has to pay a surcharge of 10%. Thus the net tax\nrate, he has to pay, is",
+      "options": [
+        [
+          "a",
+          "27%"
+        ],
+        [
+          "b",
+          "33%"
+        ],
+        [
+          "c",
+          "40%"
+        ],
+        [
+          "d",
+          "45%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 92,
+      "question": "Anand has drawn an angle of measure 45° 27 ′\nwhen he was asked to draw an angle of 45°. The\npercentage error in his drawing is",
+      "options": [
+        [
+          "a",
+          "0.5"
+        ],
+        [
+          "b",
+          "1.0"
+        ],
+        [
+          "c",
+          "1.5"
+        ],
+        [
+          "d",
+          "2.0"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 93,
+      "question": "The value of which of the following fractions is less\nthan twenty percent? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "5\n6"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "25"
+        ],
+        [
+          "d",
+          "14"
+        ],
+        [
+          "e",
+          "2"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 94,
+      "question": "The difference between 54% of a number and 26%\nof the same number is 22526. What is 66% of that\nnumber? (Bank Recruitment, 2009)",
+      "options": [
+        [
+          "a",
+          "48372"
+        ],
+        [
+          "b",
+          "49124"
+        ],
+        [
+          "c",
+          "51218"
+        ],
+        [
+          "d",
+          "53097"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 95,
+      "question": "The difference between 38% of a number and 24%\nof the same number is ` 135.10. What is 40% of that\nnumber? (M.A.T., 2009)",
+      "options": [
+        [
+          "a",
+          "370"
+        ],
+        [
+          "b",
+          "378"
+        ],
+        [
+          "c",
+          "386"
+        ],
+        [
+          "d",
+          "394\n 96. 76% of the students in a school are boys. If the \nnumber of girls is 204, then the total number of \nstudents is   (R.R.B., 2010)"
+        ],
+        [
+          "a",
+          "760"
+        ],
+        [
+          "b",
+          "800"
+        ],
+        [
+          "c",
+          "850"
+        ],
+        [
+          "d",
+          "900"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 97,
+      "question": "In an examination, 65% of the total examinees passed.\nIf the number of failures is 420, the total number of\nexaminees is",
+      "options": [
+        [
+          "a",
+          "1000"
+        ],
+        [
+          "b",
+          "1200"
+        ],
+        [
+          "c",
+          "1500"
+        ],
+        [
+          "d",
+          "1625"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 98,
+      "question": "There are 340 vacancies for a particular post in an\norganisation. Experience shows that 15% of the\ncandidates interviewed get rejected. How many\ncandidates should be interviewed to fill all the\nvacancies?",
+      "options": [
+        [
+          "a",
+          "226"
+        ],
+        [
+          "b",
+          "391"
+        ],
+        [
+          "c",
+          "400"
+        ],
+        [
+          "d",
+          "420"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 99,
+      "question": "Rajan got 76 percent marks and Sonia got 480 marks\nin a test. The maximum marks of the test is equal\nto the marks obtained by Rajan and Sonia together.\nHow many marks did Rajan score in the test?\n(Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "1450"
+        ],
+        [
+          "b",
+          "1520"
+        ],
+        [
+          "c",
+          "1540"
+        ],
+        [
+          "d",
+          "2000"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 100,
+      "question": "If a bucket is 80% full, then it contains 2 litres more\nwater than when it is 266 %3 full. What is the\ncapacity of the bucket? (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "10 litres"
+        ],
+        [
+          "b",
+          "15 litres"
+        ],
+        [
+          "c",
+          "216 litres3"
+        ],
+        [
+          "d",
+          "20 litres"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 101,
+      "question": "Vinay decided to donate 5% of his salary. On the\nday of donation he changed his mind and donated\n` 1687.50, which was 75% of what he had decided\nearlier. How much is Vinay's salary?\n(Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "` 33750"
+        ],
+        [
+          "b",
+          "` 37500"
+        ],
+        [
+          "c",
+          "` 45000"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 102,
+      "question": "One-fourth of sixty percent of a number is equal\nto two-fifths of twenty percent of another number.\nWhat is the respective ratio of the first number to\nthe second number? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "4: 7"
+        ],
+        [
+          "b",
+          "5: 9"
+        ],
+        [
+          "c",
+          "8: 13"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 103,
+      "question": "The sum of two numbers is 2490. If 6.5% of one\nnumber is equal to 8.5% of the other, the greater\nnumber is (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "1079"
+        ],
+        [
+          "b",
+          "1250"
+        ],
+        [
+          "c",
+          "1380"
+        ],
+        [
+          "d",
+          "1411"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 104,
+      "question": "The number of students who opted for IT courses\ndecreased by 23%. If the number is 1540 now, then\nthe original number of students opting for IT courses\nwas",
+      "options": [
+        [
+          "a",
+          "1600"
+        ],
+        [
+          "b",
+          "1800"
+        ],
+        [
+          "c",
+          "2000"
+        ],
+        [
+          "d",
+          "2200 105. If the monthly salary of an employee is increased \nby 22 %,3 he gets ` 72 more. His monthly salary \n(in `) is"
+        ],
+        [
+          "a",
+          "2000"
+        ],
+        [
+          "b",
+          "2700"
+        ],
+        [
+          "c",
+          "3600"
+        ],
+        [
+          "d",
+          "7200"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 106,
+      "question": "A store raised the price of an item by exactly 10\npercent. Which of the following could not be the\nresulting price of the item?",
+      "options": [
+        [
+          "a",
+          "` 5.50"
+        ],
+        [
+          "b",
+          "` 7.60"
+        ],
+        [
+          "c",
+          "` 11.00"
+        ],
+        [
+          "d",
+          "` 12.10"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 107,
+      "question": "A number increased by 137 %2 gives 33. The number\nis (Hotel Management, 2005)",
+      "options": [
+        [
+          "a",
+          "22"
+        ],
+        [
+          "b",
+          "24"
+        ],
+        [
+          "c",
+          "25"
+        ],
+        [
+          "d",
+          "27"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 108,
+      "question": "Three-fourths of a number is equal to 60% of an -\nother number and the difference between these\ntwo numbers is 20. What is the sum of these two\nnumbers?",
+      "options": [
+        [
+          "a",
+          "170"
+        ],
+        [
+          "b",
+          "180"
+        ],
+        [
+          "c",
+          "220"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 109,
+      "question": "The number which exceeds 16% of it by 42 is",
+      "options": [
+        [
+          "a",
+          "50"
+        ],
+        [
+          "b",
+          "52"
+        ],
+        [
+          "c",
+          "58"
+        ],
+        [
+          "d",
+          "60"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 110,
+      "question": "What percentage of numbers from 1 to 70 have\nsquares that end in the digit 1?",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "14"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "21"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 111,
+      "question": "By how much percent is four-fifths of 70 lesser than\nfive-sevenths of 112? (G.B.O., 2007)",
+      "options": [
+        [
+          "a",
+          "24%"
+        ],
+        [
+          "b",
+          "30%"
+        ],
+        [
+          "c",
+          "36%"
+        ],
+        [
+          "d",
+          "42%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 112,
+      "question": "If a number x is 10% less than another number y\nand y is 10% more than 125, then x is equal to",
+      "options": [
+        [
+          "a",
+          "123.75"
+        ],
+        [
+          "b",
+          "140.55"
+        ],
+        [
+          "c",
+          "143"
+        ],
+        [
+          "d",
+          "150"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 113,
+      "question": "If 75% of a number is added to 75, then the result\nis the number itself. The number is (P.C.S., 2008)",
+      "options": [
+        [
+          "a",
+          "50"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "300"
+        ],
+        [
+          "d",
+          "400"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 114,
+      "question": "When 125 is subtracted from a number, it reduces\nto its 37.5 percent. What is 25 percent of that\nnumber? (Bank P.O., 2011)",
+      "options": [
+        [
+          "a",
+          "50"
+        ],
+        [
+          "b",
+          "75"
+        ],
+        [
+          "c",
+          "125"
+        ],
+        [
+          "d",
+          "175"
+        ],
+        [
+          "e",
+          "None of these\n324 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 115,
+      "question": "Which of the following multipliers will cause a\nnumber to be increased by 29.7%?",
+      "options": [
+        [
+          "a",
+          "1.297"
+        ],
+        [
+          "b",
+          "12.97"
+        ],
+        [
+          "c",
+          "129.7"
+        ],
+        [
+          "d",
+          "1297"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 116,
+      "question": "The sum of two numbers is 28\n25 of the first number.\nThe second number is what percent of the first?",
+      "options": [
+        [
+          "a",
+          "12%"
+        ],
+        [
+          "b",
+          "14%"
+        ],
+        [
+          "c",
+          "16%"
+        ],
+        [
+          "d",
+          "18%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 117,
+      "question": "A number reduced by 25% becomes 225. What\npercent should it be increased so that it becomes\n390? (R.R.B., 2010)",
+      "options": [
+        [
+          "a",
+          "25%"
+        ],
+        [
+          "b",
+          "30%"
+        ],
+        [
+          "c",
+          "35%"
+        ],
+        [
+          "d",
+          "45%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 118,
+      "question": "If 25% of a number is subtracted from a second\nnumber, the second number reduces to its five-sixths.\nWhat is the ratio of the first number to the second\nnumber?",
+      "options": [
+        [
+          "a",
+          "1: 3"
+        ],
+        [
+          "b",
+          "2: 3"
+        ],
+        [
+          "c",
+          "3: 2"
+        ],
+        [
+          "d",
+          "Data inadequate"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 119,
+      "question": "The difference of two numbers is 20% of the larger\nnumber. If the smaller number is 20, then the larger\nnumber is: (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "45"
+        ],
+        [
+          "c",
+          "50"
+        ],
+        [
+          "d",
+          "80"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 120,
+      "question": "When any number is divided by 12, then dividend\nbecomes 1th4 of the other number. By how much\npercent first number is greater than the second\nnumber?",
+      "options": [
+        [
+          "a",
+          "150"
+        ],
+        [
+          "b",
+          "200"
+        ],
+        [
+          "c",
+          "300"
+        ],
+        [
+          "d",
+          "Data inadequate"
+        ]
+      ],
+      "answer": "b"
+    }
+  ],
+  "total_examples_parsed": 47,
+  "total_questions_parsed": 298,
+  "total_answered": 298
+}

@@ -1,0 +1,1355 @@
+{
+  "num": 30,
+  "title": "Permutations and Combinations",
+  "section": "Arithmetical Ability",
+  "theory": "84130 Permutations and Combinations\nIMPORTANT FACTS AND FORMULAE\nI. Factorial n: Let n be a positive integer. Then, factorial n is denoted by !, n or n defined as ( – 1) ( – 2) ( – 3) ..... 4 3 2 1. n nn n n= ⋅⋅⋅\nEx. (i) 4 (4 3 2 1) 24.= ××× = ( ii) 5( 54321 )1 2 .= ×××× = 0\nNote: We define, 0 1.=\nII. (i) Permutations: The different arrangements of a given number of things by taking some or all at a time are\ncalled permutations.\nEx.1. All permutations or arrangements made with the letters a, b, c by taking two at a time are ( ab, ba, ac,\nca, bc, cb ).\nEx.2. All permutations made with the letters a, b, c by taking 3 at a time are ( abc, acb, bac, bca, cab, cba ).\n( ii) Number of Permutations of n things, taking r at a time is given by:\nn\nrnP =nn–1 n–2 n– r+1 = .n–r( ) ( ) ..... ( )\nEx. (i) 8P2 = (8 × 7) = 56. (ii) 7P3 = (7 × 6 × 5) = 210.\n( iii) Number of all permutations of n things, taking all at a time is n.\n( iv) If there are n objects of which p1 are alike of one kind; p2 are alike of another kind; p3 are alike of\nthird kind and so on and pr are alike of rth kind such that ( p1 + p2 + ...+ pr) = n, then number of\npermutations =\n123 .....rn\nppp p⋅⋅⋅⋅\nIII. (i) Combinations: Each of the different groups or selections which can be formed by taking some or all at a time,\nis called a combination.\nEx. 1. Out of three boys A, B, C we want to select two.\nThe possible selections are (AB, BC, CA ).\nNote that AB and BA represent the same combination.\nEx. 2. The only combination of three letters A, B, C taken all at a time is ABC.\nEx. 3. Various groups of two out of 4 persons A, B, C, D are AB, AC, AD, BC, BD, CD.\nImportant Note: AB and BA are two different permutations.\nBut, they represent the same combination.\n( ii) Number of all combinations of n things, taken r at a time, is\n()( )( 1) ( 2) ..... to factorsn\nrnn n r nCr rnr−−==\n−\n( iii) nCn = 1 and nC0 = 1 (iv) nCr = nC(n – r)\nEx. (i) 8\n387656.321C××==×× (ii) 16 16 16\n13 (16 13) 316 15 14560.321CC C−××= == =××\n842 QUANTITATIVE APTITUDE",
+  "formulas": [
+    "I. Factorial n: Let n be a positive integer. Then, factorial n is denoted by !, n or n defined as ( – 1) ( – 2) ( – 3) ..... 4 3 2 1. n nn n n= ⋅⋅⋅",
+    "Note: We define, 0 1.=",
+    "rnP =nn–1 n–2 n– r+1 = .n–r( ) ( ) ..... ( )",
+    "third kind and so on and pr are alike of rth kind such that ( p1 + p2 + ...+ pr) = n, then number of",
+    "permutations =",
+    "rnn n r nCr rnr−−==",
+    "( iii) nCn = 1 and nC0 = 1 (iv) nCr = nC(n – r)",
+    "387656.321C××==×× (ii) 16 16 16",
+    "13 (16 13) 316 15 14560.321CC C−××= == =××"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Evaluate : 50.48",
+      "solution": "50 49 48 50(50 49) 2450.48 48××= =×="
+    },
+    {
+      "num": 2,
+      "question": "Evaluate : (i) 5P5 ( ii) 50P3",
+      "solution": "(i) 5\n5 5 (5 4 3 2 1) 120. P= = ×××× =\n( ii) ()50\n350 49 48 47 50 50\n(50 3) 47 47P×××= ==− = (50 × 49 × 48) = 117600."
+    },
+    {
+      "num": 3,
+      "question": "Evaluate : (i) 10C3 ( ii) 100C98 ( iii) 60C60",
+      "solution": "(i) 10\n310 9 8 10 9 8120.3 321C×× ××===××\n( ii) 100 100 100\n98 (100 98) 2(100 99)4950.(2 1)CC C−×= == =×\n( iii) 60C60 = 1 [Q nCn = 1]"
+    },
+    {
+      "num": 4,
+      "question": "In how many different ways can the letters of the word ‘FIGHT’ be arranged? (Bank P.O., 2008)",
+      "solution": "The given word contains 5 different letters.\nRequired number of ways = 5P5 = 5 (5 4 3 2 1) 120.= ×××× ="
+    },
+    {
+      "num": 5,
+      "question": "In how many different ways can the letters of the word ‘PRESENT’ be arranged? (Bank P.O., 2006)",
+      "solution": "The word ‘PRESENT’ contains 7 letters, namely 2E and all other 5 are different.\n∴ Required number of ways = () 76543 2 72520.22×××××=="
+    },
+    {
+      "num": 6,
+      "question": "How many arrangements can be made out of the letters of the word ‘ENGINEERING’?",
+      "solution": "The word ‘ENGINEERING’ contains 11 letters, namely 3E, 3N, 2G, 2I and 1R.\n∴ Required number of ways = ()()()()()11\n33221\n= 1 11 0987654321\n66221× ×××××××××\n××××\n= (11 × 10 × 7 × 6 × 5 × 4 × 3) = 277200."
+    },
+    {
+      "num": 7,
+      "question": "In how many different ways can the letters of the word ‘DESIGN’ be arranged so that the vowels are at\nthe two ends? (Bank P.O., 2009)",
+      "solution": "The given word ‘DESIGN’ contains 4 consonants and 2 vowels.\nAt the two ends the two vowels can be arranged in 2 ways.\nRemaining 4 letters can be arranged in 4= (4 × 3 × 2 × 1) = 24 ways.\nTotal number of ways = (24 × 2) = 48.\n∴ Required number of ways = 48."
+    },
+    {
+      "num": 8,
+      "question": "In how many different ways can the letters of the word ‘DAUGHTER’ be arranged so that the vowels\nalways come together?",
+      "solution": "The given word contains 8 different letters.\nWhen the vowels AUE are taken together, we may treat them as 1 letter.\nThen, the letters to be arranged are DGHTR (AUE)\nThe vowels can be arranged in 6P6 = 6 = 720 ways.\nThe vowels AUE may be arranged in 3= 6 ways.\nRequired number of ways = (720 × 6) = 4320 ways."
+    },
+    {
+      "num": 9,
+      "question": "In how many different ways can the letters of the word ‘DIRECTOR’ be arranged so that the vowels are\nalways together?",
+      "solution": "In the given word, we treat the vowels IEO as 1 letter.\nThus, we have DRCTR (IEO).\nThis group has 6 letters in which R occurs 2 times and other are all different.\nNumber of ways of arranging these letters = ( 654321 ) 6360.22×××××==\nNow, 3 vowels can be arranged among themselves in 36=ways.\n∴ Required number of ways = (360 × 6) = 2160."
+    },
+    {
+      "num": 10,
+      "question": "In how many different ways can the letters of the word ‘DIGEST’ be arranged so that the vowels are never\ntogether? (Bank P.O., 2004)",
+      "solution": "In the given word DIGEST, we take the vowels IE as one letter.\nThen, we can write it as DGST (IE).\nThis word has 5 letters which can be arranged among themselves in\n5 = (5 × 4 × 3 × 2 × 1) = 120 ways.\nThe letters of IE can be arranged in 2 ways.\n∴ Number of ways of arranging the letters of given word with vowels together\n= (120 × 2) = 240 ways.\nNumber of ways of arranging all the letters of the given word\n= 6 = (6 × 5 × 4 × 3 × 2 × 1) = 720 ways.\n∴ Number of ways of arrangements so that the vowels are never together\n= (720 – 240) = 480."
+    },
+    {
+      "num": 11,
+      "question": "In how many different ways can the letters of the word ‘DETAIL’ be arranged so that the vowels occupy\nonly the odd positions? (Bank P.O., 2002)",
+      "solution": "There are 6 letters in the given word, out of which there are 3 consonants and 3 vowels.\nLet us mark these positions as (1) (2) (3) (4) (5) (6).\nNow, 3 vowels can be placed at any of 3 places, marked 1, 3, 5.\nNumber of these arrangements = 3P3 = 3 6.=\nAlso, 3 consonants can be placed at the remaining 3 places.\nNumber of these arrangements = 3P3 = 3 6.=\nTotal number of ways = (6 × 6) = 36."
+    },
+    {
+      "num": 12,
+      "question": "In how many ways can a cricket eleven be chosen out of 14 players?",
+      "solution": "Required number of ways = 14C11 = 14C(14–11) = 14C3 = 14 13 12\n321××\n×× = 364."
+    },
+    {
+      "num": 13,
+      "question": "In how many ways, a committee of 6 members be selected from 7 men and 5 ladies, consisting of 4 men and\n2 ladies?",
+      "solution": "We have to select (4 men out of 7) and (2 ladies out of 5).\n∴ Required number of ways = 7C4 × 5C2 = 7C3 × 5C2 = 765 54350.321 21×× ××=×× ×"
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "(75P2 – 75C2) =?",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "75"
+        ],
+        [
+          "c",
+          "150"
+        ],
+        [
+          "d",
+          "2775"
+        ],
+        [
+          "e",
+          "5550 2. In how many different ways can the letters of the \nword DISPLAY be arranged?          (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "720"
+        ],
+        [
+          "b",
+          "1440"
+        ],
+        [
+          "c",
+          "2520"
+        ],
+        [
+          "d",
+          "5040"
+        ],
+        [
+          "e",
+          "None of these\n844 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 3,
+      "question": "In how many different ways can the letters of the\nword SMART be arranged? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "180"
+        ],
+        [
+          "d",
+          "200"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 4,
+      "question": "In how many different ways can the letters of the\nword FORMULATE be arranged? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "8100"
+        ],
+        [
+          "b",
+          "40320"
+        ],
+        [
+          "c",
+          "153420"
+        ],
+        [
+          "d",
+          "362880"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 5,
+      "question": "In how many different ways can the letters of the\nword GAMBLE be arranged? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "25"
+        ],
+        [
+          "c",
+          "60"
+        ],
+        [
+          "d",
+          "125"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 6,
+      "question": "In how many different ways can the letters of the\nword RIDDLED be arranged? (Bank P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "840"
+        ],
+        [
+          "b",
+          "1680"
+        ],
+        [
+          "c",
+          "2520"
+        ],
+        [
+          "d",
+          "5040"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 7,
+      "question": "In how many different ways can the letters of the\nword CREATE be arranged? (Bank P.O., 2011)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "36"
+        ],
+        [
+          "c",
+          "360"
+        ],
+        [
+          "d",
+          "720"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 8,
+      "question": "In how many different ways can the letters of the\nword TOTAL be arranged? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "45"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "72"
+        ],
+        [
+          "d",
+          "120"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 9,
+      "question": "In how many different ways can the letters of the\nword OFFICES be arranged? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "2520"
+        ],
+        [
+          "b",
+          "5040"
+        ],
+        [
+          "c",
+          "1850"
+        ],
+        [
+          "d",
+          "1680"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 10,
+      "question": "In how many different ways can the letters of the\nword BANANA be arranged?",
+      "options": [
+        [
+          "a",
+          "60"
+        ],
+        [
+          "b",
+          "120"
+        ],
+        [
+          "c",
+          "360"
+        ],
+        [
+          "d",
+          "720"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 11,
+      "question": "In how many different ways can the letters of the\nword WEDDING be arranged? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "2500"
+        ],
+        [
+          "b",
+          "2520"
+        ],
+        [
+          "c",
+          "5000"
+        ],
+        [
+          "d",
+          "5040"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 12,
+      "question": "In how many different ways can the letters of the\nword INCREASE be arranged? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "40320"
+        ],
+        [
+          "b",
+          "10080"
+        ],
+        [
+          "c",
+          "20160"
+        ],
+        [
+          "d",
+          "64"
+        ],
+        [
+          "e",
+          "None of these 13. In how many different ways can the letters of the \nword ABSENTEE be arranged? (Bank P.O., 2006)"
+        ],
+        [
+          "a",
+          "512"
+        ],
+        [
+          "b",
+          "6720"
+        ],
+        [
+          "c",
+          "9740"
+        ],
+        [
+          "d",
+          "40320"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 14,
+      "question": "In how many different ways can the letters of the\nword AWARE be arranged? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "40"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "120"
+        ],
+        [
+          "d",
+          "150"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 15,
+      "question": "In how many different ways can the letters of the\nword DAILY be arranged? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "48"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "120"
+        ],
+        [
+          "d",
+          "160"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 16,
+      "question": "In how many different ways can the letters of the\nword RUMOUR be arranged?",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "90"
+        ],
+        [
+          "c",
+          "180"
+        ],
+        [
+          "d",
+          "720"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 17,
+      "question": "In how many different ways can the letters of the\nword OPERATE be arranged? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "360"
+        ],
+        [
+          "b",
+          "720"
+        ],
+        [
+          "c",
+          "5040"
+        ],
+        [
+          "d",
+          "2520"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 18,
+      "question": "In how many different ways can the letters of the\nword PUNCTUAL be arranged? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "64"
+        ],
+        [
+          "b",
+          "960"
+        ],
+        [
+          "c",
+          "20160"
+        ],
+        [
+          "d",
+          "40320"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 19,
+      "question": "In how many different ways can the letters of the\nword CREAM be arranged? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "120"
+        ],
+        [
+          "c",
+          "260"
+        ],
+        [
+          "d",
+          "480"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 20,
+      "question": "Out of 5 men and 3 women, a committee of three\nmembers is to be formed so that it has 1 woman\nand 2 men. In how many different ways can it be\ndone? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "20"
+        ],
+        [
+          "c",
+          "23"
+        ],
+        [
+          "d",
+          "30"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 21,
+      "question": "Out of 5 women and 4 men, a committee of three\nmembers is to be formed in such a way that at least\none member is a woman. In how many different\nways can it be done? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "76"
+        ],
+        [
+          "b",
+          "80"
+        ],
+        [
+          "c",
+          "84"
+        ],
+        [
+          "d",
+          "96"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 22,
+      "question": "A committee of 5 members is to be formed out of\n3 trainees, 4 professors and 6 research associates. In\nhow many different ways can this be done, if the\ncommittee should have 4 professors and 1 research\nassociate or all 3 trainees and 2 professors?\n(S.B.I. P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "12"
+        ],
+        [
+          "b",
+          "13"
+        ],
+        [
+          "c",
+          "24"
+        ],
+        [
+          "d",
+          "52"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 23,
+      "question": "A committee of 5 members is to be formed out of\n3 trainees, 4 professors and 6 research associates.\nIn how many different ways can this be done if the\ncommittee should have 2 trainees and 3 research\nassociates? (S.B.I. P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "45"
+        ],
+        [
+          "c",
+          "60"
+        ],
+        [
+          "d",
+          "9"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 24,
+      "question": "In how many ways can a committee of 4 people be\nchosen out of 8 people? (Bank P.O., 2007)",
+      "options": [
+        [
+          "a",
+          "32"
+        ],
+        [
+          "b",
+          "70"
+        ],
+        [
+          "c",
+          "110"
+        ],
+        [
+          "d",
+          "126"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 25,
+      "question": "A committee of 5 members is to be formed by\nselecting out of 4 men and 5 women. In how many\ndifferent ways the committee can be formed if it\nshould have 2 men and 3 women? (Bank P.O., 2005)",
+      "options": [
+        [
+          "a",
+          "16"
+        ],
+        [
+          "b",
+          "36"
+        ],
+        [
+          "c",
+          "45"
+        ],
+        [
+          "d",
+          "60"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 26,
+      "question": "A committee of 5 members is to be formed by\nselecting out of 4 men and 5 women. In how many\ndifferent ways the committee can be formed if it\nshould have at least 1 man? (Bank P.O., 2011)",
+      "options": [
+        [
+          "a",
+          "115"
+        ],
+        [
+          "b",
+          "120"
+        ],
+        [
+          "c",
+          "125"
+        ],
+        [
+          "d",
+          "140"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 27,
+      "question": "In how many ways a committee consisting of 5 men\nand 6 women can be formed from 8 men and 10\nwomen? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "266"
+        ],
+        [
+          "b",
+          "5040"
+        ],
+        [
+          "c",
+          "11760"
+        ],
+        [
+          "d",
+          "86400"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 28,
+      "question": "A select group of 4 is to be formed from 8 men and\n6 women in such a way that the group must have\nat least 1 woman. In how many different ways can\nit be done? (Bank P.O., 2005)",
+      "options": [
+        [
+          "a",
+          "364"
+        ],
+        [
+          "b",
+          "728"
+        ],
+        [
+          "c",
+          "931"
+        ],
+        [
+          "d",
+          "1001"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 29,
+      "question": "From a group of 7 men and 6 women, 5 persons are\nto be selected to form a committee so that at least 3\nmen are there on the committee. In how many ways\ncan it be done?",
+      "options": [
+        [
+          "a",
+          "564"
+        ],
+        [
+          "b",
+          "645"
+        ],
+        [
+          "c",
+          "735"
+        ],
+        [
+          "d",
+          "756"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 30,
+      "question": "A box contains 2 white, 3 black and 4 red balls. In\nhow many ways can 3 balls be drawn from the box,\nif at least 1 black ball is to be included in the draw?",
+      "options": [
+        [
+          "a",
+          "32"
+        ],
+        [
+          "b",
+          "48"
+        ],
+        [
+          "c",
+          "64"
+        ],
+        [
+          "d",
+          "96"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 31,
+      "question": "In how many ways can a group of 5 men and 2\nwomen be made out of a total of 7 men and 3\nwomen?",
+      "options": [
+        [
+          "a",
+          "45"
+        ],
+        [
+          "b",
+          "63"
+        ],
+        [
+          "c",
+          "90"
+        ],
+        [
+          "d",
+          "126"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 32,
+      "question": "In how many different ways can the letters of the\nword ENGINEERING be arranged?",
+      "options": [
+        [
+          "a",
+          "277200"
+        ],
+        [
+          "b",
+          "92400"
+        ],
+        [
+          "c",
+          "69300"
+        ],
+        [
+          "d",
+          "23100"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 33,
+      "question": "In how many different ways can the letters of the\nword ALLAHABAD be arranged?",
+      "options": [
+        [
+          "a",
+          "3780"
+        ],
+        [
+          "b",
+          "1890"
+        ],
+        [
+          "c",
+          "7560"
+        ],
+        [
+          "d",
+          "2520"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 34,
+      "question": "In how many different ways can the letters of the\nword JUDGE be arranged in such a way that the\nvowels always come together?",
+      "options": [
+        [
+          "a",
+          "48"
+        ],
+        [
+          "b",
+          "120"
+        ],
+        [
+          "c",
+          "124"
+        ],
+        [
+          "d",
+          "160"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 35,
+      "question": "In how many different ways can the letters of the\nword AUCTION be arranged in such a way that the\nvowels always come together? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "48"
+        ],
+        [
+          "c",
+          "144"
+        ],
+        [
+          "d",
+          "576"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 36,
+      "question": "In how many different ways can the letters of the\nword SOFTWARE be arranged in such a way that\nthe vowels always come together? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "120"
+        ],
+        [
+          "b",
+          "360"
+        ],
+        [
+          "c",
+          "1440"
+        ],
+        [
+          "d",
+          "13440"
+        ],
+        [
+          "e",
+          "4320"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 37,
+      "question": "In how many different ways can the letters of the\nword OPTICAL be arranged in such a way that the\nvowels always come together?",
+      "options": [
+        [
+          "a",
+          "120"
+        ],
+        [
+          "b",
+          "720"
+        ],
+        [
+          "c",
+          "2160"
+        ],
+        [
+          "d",
+          "4320"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 38,
+      "question": "In how many different ways can the letters of the\nword BANKING be arranged in such a way that\nthe vowels always come together? (Bank P.O., 2009)\n846 QUANTITATIVE APTITUDE",
+      "options": [
+        [
+          "a",
+          "120"
+        ],
+        [
+          "b",
+          "240"
+        ],
+        [
+          "c",
+          "360"
+        ],
+        [
+          "d",
+          "540"
+        ],
+        [
+          "e",
+          "720"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 39,
+      "question": "In how many different ways can the letters of the\nword CAPITAL be arranged so that the vowels\nalways come together? (Bank P.O. 2012)",
+      "options": [
+        [
+          "a",
+          "120"
+        ],
+        [
+          "b",
+          "360"
+        ],
+        [
+          "c",
+          "720"
+        ],
+        [
+          "d",
+          "840"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 40,
+      "question": "In how many ways can the letters of the word\nMATHEMATICS be arranged so that all the vowels\nalways come together?",
+      "options": [
+        [
+          "a",
+          "10080"
+        ],
+        [
+          "b",
+          "120960"
+        ],
+        [
+          "c",
+          "4989600"
+        ],
+        [
+          "d",
+          "20160"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 41,
+      "question": "In how many different ways can the letters of the\nword CORPORATION be arranged so that the\nvowels always come together? (Bank P.O. 2011)",
+      "options": [
+        [
+          "a",
+          "810"
+        ],
+        [
+          "b",
+          "1440"
+        ],
+        [
+          "c",
+          "2880"
+        ],
+        [
+          "d",
+          "50400"
+        ],
+        [
+          "e",
+          "5760"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 42,
+      "question": "In how many different ways can the letters of the\nword MACHINE be arranged so that the vowels\nmay occupy only the odd positions?",
+      "options": [
+        [
+          "a",
+          "210"
+        ],
+        [
+          "b",
+          "576"
+        ],
+        [
+          "c",
+          "144"
+        ],
+        [
+          "d",
+          "1728"
+        ],
+        [
+          "e",
+          "3456"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 43,
+      "question": "In how many different ways can the letters of the\nword EXTRA be arranged so that the vowels are\nnever together?",
+      "options": [
+        [
+          "a",
+          "120"
+        ],
+        [
+          "b",
+          "48"
+        ],
+        [
+          "c",
+          "72"
+        ],
+        [
+          "d",
+          "168"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 44,
+      "question": "In an examination there are three multiple choice\nquestions and each question has 4 choices. The\nnumber of ways in which a student can fail to get\nall answers correct is [MAT, 2012]",
+      "options": [
+        [
+          "a",
+          "11"
+        ],
+        [
+          "b",
+          "27"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "63"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 45,
+      "question": "There are six teachers. Out of them two are primary\nteachers and two are secondary teachers. They are to\nstand in a row, so as the primary teachers, middle\nteachers and secondary teachers are always in a set.\nThe number of ways in which they can do So, is\n[MAT, 2011]",
+      "options": [
+        [
+          "a",
+          "52"
+        ],
+        [
+          "b",
+          "48"
+        ],
+        [
+          "c",
+          "34"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 46,
+      "question": "In how many different ways can the letters of the\nword ‘BAKERY’ be arranged?\n[SBI— Bank Clerical Exam, 2012]",
+      "options": [
+        [
+          "a",
+          "2,400"
+        ],
+        [
+          "b",
+          "2,005"
+        ],
+        [
+          "c",
+          "720"
+        ],
+        [
+          "d",
+          "5,040"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 47,
+      "question": "In how many different ways can the letters of the\nword ‘TRANSPIRATION’ be arranged so that the\nvowels always come together?\n[DMRC—Train Operator/Station Controller Exam, 2016]",
+      "options": [
+        [
+          "a",
+          "2429500"
+        ],
+        [
+          "b",
+          "1360800"
+        ],
+        [
+          "c",
+          "1627800"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 48,
+      "question": "In how many ways can the letters of the word ‘MO -\nMENT’ be arranged?\n[UPSSSC—Lower Subordinate (Pre.) Exam, 2016]",
+      "options": [
+        [
+          "a",
+          "360"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "720"
+        ],
+        [
+          "d",
+          "120 \n  ANSWERS"
+        ]
+      ],
+      "answer": "a"
+    }
+  ],
+  "total_examples_parsed": 13,
+  "total_questions_parsed": 46,
+  "total_answered": 46
+}

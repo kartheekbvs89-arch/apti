@@ -1,0 +1,1593 @@
+IMPORTANT FACTS AND FORMULAE
+ I. =×5km/h m/s.18r aa   II. =×18m/s km/hr.5aa
+ III. Time taken by a train of length l metres to pass a pole or a standing man or a signal post is equal to the 
+time taken by the train to cover l metres.
+ IV. Time taken by a train of length l metres to pass a stationary object of length b metres is the time taken 
+by the train to cover ( l + b) metres.
+ V. Suppose two trains or two bodies are moving in the same direction at u m / s and v m / s, where u > v, 
+then their relative speed = ( u – v) m / s.
+ VI. Suppose two trains or two bodies are moving in opposite directions at u m / s and v m / s, then their 
+relative speed = ( u + v) m / s.
+ VII. If two trains of length a metres and b metres are moving in opposite directions at u m / s and v m / s, then 
+time taken by the trains to cross each other = ()sec.()ab
+uv+
++
+ VIII. If two trains of length a metres and b metres are moving in the same direction at u m / s and v m / s, then 
+the time taken by the faster train to cross the slower train = ()sec.()ab
+uv+
+−
+ IX. If two trains (or bodies) start at the same time from points A and B towards each other and after crossing 
+they take a and b sec in reaching B and A respectively, then (A’s speed ) : (B’s speed ) = ( : ).ba
+SOLVED EXAMPLES
+ Ex. 1. A 100-m long train is running at the speed of 30 km / hr. Find the time taken by it to pass a man standing 
+near the railway line.
+ Sol. Speed of the train =   ×=    5 2530 m/sec m/sec.18 3
+  Distance moved in passing the standing man = 100 m.
+  Required time taken = 100 3100 sec 12 sec.25 25
+3=× = 
+ Ex. 2. A train is moving at a speed of 132 km / hr. If the length of the train is 110-m, how long will it take to 
+cross a railway platform 165-m long ?
+ Sol. Speed of train = 5 110132 m/sec m/sec.18 3  ×=     
+  Distance covered in passing the platform = (110 + 165) m = 275 m.
+  \ Time taken = 3 15 1275 sec sec 7 sec.110 2 2× == 
+ Ex. 3.  A 160-m long train crosses a 160-m long platform in 16 seconds. Find the speed of the train. (R.R.B., 2009)
+ Sol.  Distance covered in passing the platform = (160 + 160) m = 320 m.
+61220 Problems on Trains
+PROBLEMS ON TRAINS  613
+  \ Speed of train = 320m/sec = 20 m/sec16 = 1820 km/hr = 72 km/hr.5×
+ Ex. 4.  A person standing on a railway platform noticed that a train took 21 seconds to completely pass through the 
+platform which was 84 m long and it took 9 seconds in passing him. Find the speed of the train in km/hr.
+     (C.P.O., 2006)
+ Sol.  Let the length of the train be x metres.
+  Then, the train covers x metres in 9 seconds and ( x + 84) metres in 21 seconds.
+  So, length of the train = 63 m.
+    Speed of the train =     ×=         63 18 126m/sec = 7m/sec = 7 km/hr km/hr9 55 = 25.2 km/hr.
+ Ex. 5.  A train travelling with constant speed crosses a 90 m long platform in 12 seconds and a 120 m long platform 
+in 15 seconds. Find the length of the train and its speed. (P.C.S., 2009)
+ Sol.  Let the length of the train be x metres.
+  Then, 90 12015 ( 90) 12 ( 120)12 15xxxx++= ⇔ += +
+  ⇔ 15x + 1350 = 12 x + 1440 
+  ⇔ 3x = 90 ⇔ x = 30. 
+  Speed of the train =+ 30 90
+12m/sec = 10 m/sec =×18105 km/hr = 36 km/hr.
+  Hence, lenght of train = 30 m, speed of train = 36 km/hr.
+ Ex. 6. A 150-m long train is running with a speed of 68 kmph. In what time will it pass a man who is running 
+at 8 kmph in the same direction in which the train is going?  
+ Sol. Speed of the train relative to man = (68 – 8) kmph 
+    =   ×=    5 5060 m/sec m/sec.18 3
+  Time taken by the train to cross the man
+    = Time taken by it to cover 150 m at 50 3m/sec 150 sec 9 sec.3 50  =× =     
+ Ex. 7. A 220-m long train is running with a speed of 59 kmph. In what time will it pass a man who is running 
+at 7 kmph in the direction opposite to that in which the train is going?
+ Sol. Speed of the train relative to man = (59 + 7) kmph
+    = 5 5566 m/sec m/sec.18 3  ×=    
+  Time taken by the train to cross the man
+    = Time taken by it to cover 220 m at 55 3m/sec 220 sec 12 sec.3 55  =× =     
+ Ex. 8.  Two trains 240 metres and 270 metres in length are running towards each other on parallel lines, one at the 
+rate of 60 kmph and another at 48 kmph. How much time will they take to cross each other? 
+(S.B.I.P.O., 2009)
+ Sol.  Relative speed of the two trains
+   = (60 + 48) kmph
+   = 5108 kmph = 108 m/sec = 30 m/sec.18× 
+  Time taken by the trains to pass each other
+   = Time taken to cover (240 + 270) m at 30 m/sec = 510sec = 17 sec.3 
+614 QUANTITATIVE APTITUDE
+Ex. 9  A 300-m long train passed a man walking along the line in the same direction at the rate of 3 km/hr in  
+33 seconds. Find the speed of the train in km/hr. (S.S.C., 2010)
+ Sol.  Speed of the train relative to man = 300 100m/s = m/sec33 11   
+     =   ×   100 18 360km/hr = km/hr.11 5 11
+  Let the speed of the train be x km/hr. Then, relative speed = ( x – 3) km/hr.
+  \ x – 3 = 360 360 393 83 35 .11 11 11 11x⇔ =+ ==
+  Hence, speed of train = 835 km/hr.11
+ Ex. 10. Two trains 100 metres and 120 metres long are running in the same direction with speeds of 72 km/hr and 
+54 km/hr. In how much time will the first train cross the second?
+ Sol. Relative speed of the trains = (72 – 54)km/hr = 18 km/hr = 518 m/sec 5 m/sec.18×=
+  Time taken by the trains to pass each other
+    = Time taken to cover (100 + 120) m at 5 m/sec = 220sec 44 sec.5= 
+ Ex. 11.  A 100 m long train, takes 175 seconds to cross a man walking at the rate of 5 km/hr in the direction opposite 
+to that of the train. What is the speed of the train? (Section Officers', 2005)
+ Sol.  Let the speed of the train be x km/hr.
+  Speed of the train relative to man = ( x + 5) km/hr = +×5( 5)18x  
+  \ 100 36
+5 5( 5)18x=
++× ⇔ 10x + 50 = 500 ⇔ 10x = 450 ⇔ x = 45.
+  Hence, speed of the train = 45 km/hr.
+ Ex. 12.  A train 100 m long travelling at 60 km/hr passes another train, twice as fast as this train and travelling 
+in opposite direction, in 10 seconds. Find the length of the seocnd train. (S.S.C., 2008)
+ Sol.  Relative speed = (60 + 120) km/hr = 5180 m/sec18×  = 50 m/sec.
+  Let the length of the second train be x metres.
+  Then, 100
+10x+ = 50 ⇒ x + 100 = 500 ⇒ x = 400.
+  Hence, length of second train = 400 m.
+ Ex. 13. A train running at 54 kmph takes 20 seconds to pass a platform. Next it takes 12 seconds to pass a man 
+walking at 6 kmph in the same direction in which the train is going. Find the length of the train and the 
+length of the platform.
+ Sol. Let the length of train be x metres and the length of platform be y metres.
+  Speed of the train relative to man = (54 – 6) kmph = 48 kmph
+     = 5 4048 m/sec m/sec.18 3×=
+  In passing a man, the train covers its own length with relative speed.
+	 	\  Length of train = (Relative speed × Time) = 4012 m 160 m.3×= 
+  Also, speed of the train = ×55418 m/sec = 15 m/sec.
+	 	\  15xy+ = 20 ⇔ x + y = 300 ⇔ y = (300 – 160) m = 140 m.
+PROBLEMS ON TRAINS  615
+ Ex. 14.  A moving train, 66 metres long, overtakes another train 88 metres long, moving in the same direction, in 
+0.168 minutes. If the second train is moving at 30 km per hour, at what speed is the first train moving?   
+   (C.P.O., 2003)
+ Sol.	Let	the	speed	of	the	first	train	be	x km/hr.
+  Then, sum of lengths of trains = (66 + 88) m = 154 m.
+  Relative speed of two trains = ( x – 30) kmph = 5( – 30) m/sec.18x×
+  \ ×= ×⇔ = =
+×154 18 1540.168 60 5 ( – 30) 2755 10.08( – 30)18x
+x ⇔ x – 30 = 55 ⇔ x = 85.
+	 	Hence,	 speed	of	the	first	train	=	85	km/hr.
+ Ex. 15. A man sitting in a train which is travelling at 50 kmph observes that a goods train, travelling in opposite 
+direction, takes 9 seconds to pass him. If the goods train is 280 m long, find its speed.
+ Sol. Relative speed = 280 280 18m/sec = kmph = 112 kmph.9 95  ×     
+	 	\  Speed of goods train = (112 – 50) kmph = 62 kmph.
+EXERCISE 
+(OBJECTIVE TYPE QUESTIONS)
+Directions:  Mark (3) against the correct answer :
+ 1. A train moves with a speed of 108 kmph. Its speed 
+in metres per second is 
+  ( a) 10.8 m/sec. (b) 18 m/sec.
+  ( c) 30 m/sec. (d) 38.8 m/sec.
+ 2. A speed of 14 metres per second is the same as 
+  ( a) 28 km / hr (b) 46.6 km / hr
+  ( c) 50.4 km / hr (d) 70 km / hr
+ 3. A man sitting in a train is counting the pillars of 
+electricity. The distance between two pillars is 60 
+metres, and the speed of the train is 42 km/hr. In 
+5 hours, how many pillars will he count?
+    (R.R.B., 2009)
+  (a) 3501 (b) 3600
+  ( c) 3800 (d) None of these
+ 4. In what time will a train 100 metres long cross an 
+electric pole, if its speed be144 km / hr?  
+(a) 2.5 seconds (b) 4.25 seconds
+  ( c) 5 seconds (d) 12.5 seconds
+ 5. A train 280 m long, running with a speed of 63 
+km / hr will pass a tree in: 
+  ( a) 15 sec (b) 16 sec
+  ( c) 18 sec (d) 20 sec
+ 6. A 100 m long train is going at a speed of 60  
+km/hr. It will cross a 140 m long railway bridge 
+in  (G.I.C., 2009)
+  (a) 3.6 sec (b) 7.2 sec
+  ( c) 14.4 sec (d) 21.6 sec 7. A 120 metre long train is running at a speed of 90 km/
+hr. It will cross a railway platform 230 m long in
+    (S.S.C., 2005)
+  (a) 44 seconds5 ( b) 7 seconds
+  ( c) 19 seconds5 ( d) 14 seconds
+ 8. A train travelling at a speed of 75 mph enters a 
+tunnel 132 miles long. The train is 1
+4 mile long. 
+How long does it take for the train to pass through 
+the tunnel from the moment the front enters to the 
+moment the rear emerges ?
+  ( a) 2.5 min (b) 3 min  
+(c) 3.2 min (d) 3.5 min
+ 9. A train running at the speed of 60 km / hr crosses a 
+pole in 9 seconds. What is the length of the train?  
+(a) 120 metres (b) 180 metres
+  ( c) 324 metres
+  ( d) Cannot be determined (e) None of these
+ 10. A train 132 m long passes a telegraph pole in 6 
+seconds. Find the speed of the train.
+  ( a) 70 km / hr (b) 72 km / hr
+  ( c) 79.2 km / hr (d) 80 km / hr
+ 11. A train covers a distance of 12 km in 10 minutes. 
+If it takes 6 seconds to pass a telegraph post, then 
+the length of the train is  
+  ( a) 90 m (b) 100 m
+  ( c) 120 m (d) 140 m
+616 QUANTITATIVE APTITUDE
+ 12. A train 240 m long passed a pole in 24 seconds. How 
+long will it take to pass a platform 650 m long?  
+(a) 65 sec (b) 89 sec
+  ( c) 100 sec (d) 150 sec
+ 13. A 50-metre long train passes over a bridge at the 
+speed of 30 km per hour. If it takes 36 seconds to 
+cross the brige, what is the length of the bridge?   
+  (P.C.S., 2009)
+  (a) 200 metres  (b) 250 metres
+  ( c) 300 metres (d) 350 metres
+ 14. A train takes 5 minutes to cross a telegraphic post. 
+Then the time taken by another train whose length is 
+just	double	of	the	first	train	and	moving	with	same	
+speed to cross a platform of its own length is 
+    (Hotel Management, 2007)
+  (a) 10 minutes (b) 15 minutes]
+  ( c) 20 minutes (d) Data inadequate
+ 15. The length of the bridge, which a train 130 metres 
+long and travelling at 45 km / hr can cross in 30 
+seconds, is   
+  ( a) 200 m (b) 225 m
+  ( c) 245 m (d) 250 m
+ 16. A train 800 metres long is running at a speed of 78 
+km/hr. If it crosses a tunnel in 1 minute, then the 
+length of the tunnel (in metres) is :
+  ( a) 130 (b) 360
+  ( c) 500 (d) 540
+ 17. A train running at the speed of 60 kmph crosses 
+a 200 m long platform in 27 seconds. What is the 
+length of the train?   (Bank Recruitment, 2009)
+  (a) 200 metres (b) 240 metres
+  ( c) 250 metres (d) 450 metres
+  ( e) None of these
+ 18. A train running at a speed of 90 km/hr crosses a 
+platform double its length in 36 seconds. What is 
+the length of the platform in metres?
+    (Bank Recruitment, 2007)
+  (a) 200  (b) 300
+  ( c) 450 
+  ( d) Cannot be determined  (e) None of these
+ 19. A train of length 150 metres takes 40.5 seconds to 
+cross a tunnel of length 300 metres. What is the 
+speed of the train in km/hr?
+  ( a) 13.33 (b) 26.67
+  ( c) 40 (d) 66.67
+ 20. A 280-metre long train crosses a platform thrice its 
+length in 50 seconds. What is the speed of the train 
+in km/hr?   (M.B.A.–C.E.T., 2008)
+  (a) 60.48 (b) 64.86
+  ( c) 80.64 (d) 82.38
+  ( e) None of these 21. A train passes a station platform in 36 seconds and 
+a man standing on the platform in 20 seconds. If the 
+speed of the train is 54 km / hr, what is the length 
+of the platform ?  (M.A.T., 2008)
+  ( a) 225 m (b) 240 m
+  ( c) 230 m (d) 235 m
+ 22. Train A crosses a stationary train B in 50 seconds 
+and a pole in 20 seconds with the same speed. The 
+length of the train A is 240 metres. What is the 
+length of the stationary train B? (Bank. P.O., 2010)
+  (a) 260 metres (b) 300 metres
+  ( c) 360 metres 
+  ( d) Cannot be determined  (e) None of these
+ 23. A train speeds past a pole in 20 seconds and speeds 
+past a platform 100 metres in length in 30 seconds. 
+What is the length of the train?  (Bank P.O., 2010)
+  (a) 100 m (b) 150 m
+  ( c) 180 m (d) 200 m
+  ( e) None of these
+ 24. A train crosses a platform 100 m long in 60 seconds 
+at a speed of 45 km/hr. The time taken by the train 
+to cross an electric pole is:
+  (a) 8 sec (b) 52 sec
+  ( c) 1 minute (d) Data inadequate
+ 25. A train, 150 m long, takes 30 seconds to cross a 
+bridge 500 m long. How much time will the train 
+take to cross a platform 370 m long?  (S.S.C., 2007)
+  (a) 18 sec (b) 24 sec
+  ( c) 30 sec (d) 36 sec
+ 26. A train passes a platform 90 m long in 30 seconds 
+and a man standing on the platform in 15 seconds. 
+The speed of the train is  (C.P.O., 2007)
+  (a) 12.4 km/hr (b) 14.6 km/hr  
+(c) 18.4 km/hr (d) 21.6 km/hr
+ 27. A train running at a certain speed takes 20 seconds 
+to cross a signal post and 50 seconds to cross a 
+bridge. Which of the following statements is correct 
+about the length of the bridge?
+  (a) 1.5 times the length of the train
+  ( b) 2.5 times the length of the train
+  ( c) 30 metres more than the length of the train
+  ( d) Cannot be determined
+ 28. A train travelling with a constant speed crosses a 
+96-metre long platform in 12 seconds and another 
+141-metre long platform in 15 seconds. The length 
+of the train and its speed are  (R.R.B., 2006)
+  (a) 84 metres and 54 km/hr
+  ( b) 64 metres and 44 km/hr
+  ( c) 64 metres and 54 km/hr
+  ( d) 84 metres and 60 km/hr
+PROBLEMS ON TRAINS  617
+ 29. The time taken by a train 180 m long, travelling at 
+42 kmph, in passing a person walking in the same 
+direction at 6 kmph, will be  (S.S.C., 2005)
+  (a) 18 sec (b) 21 sec
+  ( c) 24 sec (d) 25 sec
+ 30. A train with 90 km/hr crosses a bridge in 36 sec -
+onds. Another train 100 metres shorter crosses the 
+same bridge at 45 km/hr. What is the time taken 
+by the second train to cross the bridge?  (M.A.T., 2006)
+  (a) 61 seconds (b) 62 seconds
+  ( c) 63 seconds (d) 64 seconds
+ 31. A jogger running at 9 kmph alongside a railway 
+track is 240 metres ahead of the engine of a 120 
+metre long train running at 45 kmph in the same 
+direction. In how much time will the train pass the 
+jogger?  
+  ( a) 3.6 sec (b) 18 sec
+  ( c) 36 sec (d) 72 sec
+ 32. A train 110 metres long is running with a speed of 
+60 kmph. In what time will it pass a man who is 
+running at 6 kmph in the direction opposite to that 
+in which the train is going? (M.A.T., 2002)
+  ( a) 5 sec (b) 6 sec
+  ( c) 7 sec (d) 10 sec
+ 33. Two trains 200 metres and 150 metres long are 
+running on parallel rails in the same direction at 
+speeds of 40 km/hr and 45 km/hr respectively. 
+Time taken by the faster train to cross the slowed 
+train will be    (P.C.S., 2009)
+  ( a) 72 seconds (b) 132 seconds
+  ( c) 192 seconds (d) 252 seconds
+ 34. Two trains A and B start running together from the 
+same point in the same direction, at the speeds of 
+60 kmph and 72 kmph respectively. If the length 
+of each of the trains is 240 metres, how long will 
+it take for train B to cross train A?  (Bank P.O., 2005)
+  (a) 1 min 12 secs (b) 1 min 24 secs
+  ( c) 2 min 12 secs (d) 2 min 24 secs
+ 35. Two trains are moving in opposite directions @ 60 
+km / hr and 90 km / hr. Their lengths are 1.10 km 
+and 0.9 km respectively. The time taken by the 
+slower train to cross the faster train in seconds is 
+    (M.B.A., 2002)
+  ( a) 36 (b) 45
+  ( c) 48 (d) 49
+ 36. Two trains of lengths 120 m and 90 m are running 
+with speeds of 80 km/hr and 55 km/hr respectively 
+towards each other on parallel lines. If they are  
+90 m apart, after how many seconds they will cross 
+each other?  (Hotel Management, 2010)
+  (a) 5.6 sec. (b) 7.2 sec.
+  ( c) 8 sec. (d) 9 sec. 37. Two trains are coming from opposite directions with 
+speeds of 75 km/hr and 100 km/hr on two parallel 
+tracks. At some moment the distance between them 
+is 100 km. After T hours, distance between them is 
+again 100 km. T is equal to  (I.A.M., 2007)
+  (a) 1 hr (b) 11 hr7
+  ( c) 11 hr2 ( d) 2 hrs
+ 38. A train 125 m long passes a man, running at 5 kmph 
+in the same direction in which the train is going, in 
+10 seconds. The speed of the train is:
+    (A.A.O. Exam., 2003 )
+  ( a) 45 km / hr (b) 50 km / hr
+  ( c) 54 km / hr (d) 55 km / hr
+ 39. A train 400 m long overtook a man walking along 
+the line in the same direction as the train, at the rate 
+of 5 kmph and passed him in 40 seconds. The train 
+reached the station in 20 minutes after passing the 
+man. In what time did the man reach the station?
+  (a) 2 hr 24 min (b) 2 hr 30 min 40 sec
+  ( c) 2 hr 36 min 48 sec (d) 2 hr 48 min 48 sec
+ 40. A train, 240 m long, crosses a man walking along 
+the line in opposite direction at the rate of 3 kmph 
+in 10 seconds. The speed of the train is  (S.S.C., 2010)
+  (a) 63 kmph (b) 75 kmph
+  ( c) 83.4 kmph (d) 86.4 kmph
+ 41. A train 75 m long overtook a person who was 
+walking at the rate of 6 km/hr in the same direction 
+and passed him in 172 seconds. Subsequently, it 
+overtook a second person and passed him in 364 
+seconds. At what rate was the second person 
+travelling?   (M.A.T., 2008)
+  (a) 1 km/hr (b) 2 km/hr
+  ( c) 4 km/hr (d) 5 km/hr
+ 42. If a train takes 1.75 sec to cross a telegraphic post 
+and 1.5 sec to overtake a cyclist racing along a road 
+parallel to the track @ 10 metres per second, then 
+the length of the train is  
+  (a) 105 m (b) 115 m
+  ( c) 125 m (d) 135 m
+ 43. Two trains of equal length are running on 
+parallel lines in the same direction at  
+46 km / hr and 36 km / hr. The faster train passes 
+the slower train in 36 seconds. The length of each 
+train is   (M.A.T., 2003)
+  ( a) 50 m (b) 72 m
+  ( c) 80 m (d) 82 m
+618 QUANTITATIVE APTITUDE
+ 44. A 270 m long train running at the speed of 120 kmph 
+crosses another train running in opposite direction 
+at the speed of 80 kmph in 9 seconds. What is the 
+length of the other train?   (a) 230 m 
+(b) 240 m
+  ( c) 260 m (d) 320 m
+  ( e) None of these
+ 45. Two trains are running in opposite directions with 
+the same speed. If the length of each train is 120 
+metres and they cross each other in 12 seconds, then 
+the speed of each train (in km / hr) is  (S.S.C., 2003)
+  ( a) 10 (b) 18
+  ( c) 36 (d) 72
+ 46. A 180-metre long train crosses another 270-metre 
+long train running in the opposite direction in 10.8 
+seconds.	If	the	speed	of	the	first	train	is	60	kmph,	
+what is the speed of the second train in kmph?   
+  (Bank P.O., 2010)
+  (a) 80 (b) 90
+  ( c) 150
+  ( d) Cannot be determined
+  ( e) None of these
+ 47. Two trains of equal lengths take 10 seconds and 
+15 seconds respectively to cross a telegraph post. If 
+the length of each train be 120 metres, in what time 
+(in seconds) will they cross each other travelling in 
+opposite direction?  (S.S.C., 2004)
+  ( a) 10 (b) 12
+  ( c) 15 (d) 20
+ 48. A train 108 m long moving at a speed of 50 km / hr 
+crosses a train 112 m long coming from opposite  
+direction in 6 seconds. The speed of the second train is
+    (M.A.T., 2005, SNAP, 2010)  
+  ( a) 48 km/hr (b) 54 km/hr
+  ( c) 66 km/hr (d) 82 km/hr
+ 49. A train B speeding with 120 kmph crosses another 
+train C running in the same direction, in 2 minutes. 
+If the lengths of the trains B and C be 100 m and 
+200 m respectively, what is the speed (in kmph) of 
+the train C?   (L.I.C.A.A.O., 2007)
+  (a) 111 km (b) 123 km
+  ( c) 127 km (d) 129 km
+ 50. One local and another express train were proceeding 
+in the same direction on parallel tracks at 29 km/
+hr and 65 km/hr respectively. The driver of the 
+farmer noticed that it took exactly 16 seconds for 
+the faster train to pass by him. What is the length 
+of the faster train?
+  (a) 60 m (b) 120 m
+  ( c) 160 m (d) 240 m 51. Two trains travel in opposite directions at 36 kmph 
+and 45 kmph and a man sitting in slower train 
+passes the faster train in 8 seconds. The length of 
+the faster train is :
+  ( a) 80 m (b) 100 m
+  ( c) 120 m (d) 180 m
+ 52. A train overtakes two persons who are walking in 
+the same direction in which the train is going, at 
+the rate of 2 kmph and 4 kmph and passes them 
+completely in 9 and 10 seconds respectively. The 
+length of the train is :
+  ( a) 45 m (b) 50 m
+  ( c) 54 m (d) 72 m
+ 53. A train overtakes two persons walking along a 
+railway	track.	The	first	one	walks	at	4.5	km	/	hr.	
+The other one walks at 5.4 km / hr. The train needs 
+8.4 and 8.5 seconds respectively to overtake them. 
+What is the speed of the train if both the persons 
+are walking in the same direction as the train?
+  ( a) 66 km / hr (b) 72 km / hr
+  ( c) 78 km / hr (d) 81 km / hr
+ 54. Two men are running in the same direction with 
+speeds of 6 km per hour and 17 km2 per respec -
+tively. A train running in the same direction crosses 
+them in 5 sec and 152 sec respectively. The length 
+and the speed of the train are respectively.  
+  (a) 22.92 m (approximately) and 22 km per hour
+  ( b) 22 m (approximately) and 22.5  km per hour
+  ( c) 22.90 m (approximately) and 20.5 km per hour
+  ( d) 22.92 m (approximately) and 22.5 km per hour
+ 55. What is the speed of a train if it overtakes two 
+persons who are walking in the same direction 
+at the rate of a m/s and ( a + 1) m/s and passes 
+them completely in b seconds and ( b + 1) seconds 
+respectively?  (C.D.S., 2004)
+  (a) (a + b) m/s (b) (a + b + 1) m/s
+  ( c) (2a + 1) m/s (d) (2 1)m/s2a+
+ 56. Two trains, each 100 m long, moving in opposite 
+directions, cross each other in 8 seconds. If one is 
+moving twice as fast the other, then the speed of 
+the faster train is :
+  ( a) 30 km / hr (b) 45 km / hr
+  ( c) 60 km / hr (d) 75 km / hr
+ 57. A 150 m long train crosses a milestone in 15 seconds 
+and a train of same length coming from the opposite 
+direction in 12 seconds. The speed of the othe train 
+is   (R.R.B., 2006)
+  (a) 36 kmph (b) 45 kmph
+  ( c) 50 kmph (d) 54 kmph
+PROBLEMS ON TRAINS  619
+ 58. A train moving at 15 m/sec takes 20 seconds to pass 
+a cyclist moving in the same direction as that of the 
+train. How much time will the train need to pass the 
+cyclist, if the cyclist moves in a direction opposite to 
+that of the train and if the speed of the cyclist is 5 m/
+sec and the length of the cycle is 1 m?
+  (a) 9.95 sec (b) 10 sec
+  ( c) 10.05 sec (d) 12 sec
+ 59. A	man	standing	on	a	platform	finds	that	a	train	
+takes 3 seconds to pass him and another train of the 
+same length moving in the opposite direction takes  
+4 seconds. The time taken by the trains to pass each 
+other will be   (C.P.O., 2006)
+  (a) 32 seconds7 ( b) 33 seconds7
+  ( c) 34 seconds7 ( d) 35 seconds7
+  60. A train travelling at 48 kmph completely crosses 
+another train having half its length and travelling 
+in opposite direction at 42 kmph, in 12 seconds. It 
+also passes a railway platform in 45 seconds. The 
+length of the platform is
+  ( a) 400 m (b) 450 m
+  ( c) 560 m (d) 600 m
+ 61. Two trains running in opposite directions 
+cross a man standing on the platform in  
+27 seconds and 17 seconds respectively and they 
+cross each other in 23 seconds. The ratio of their 
+speeds is :
+  ( a) 1 : 3 (b) 3 : 2
+  ( c) 3 : 4 (d) None of these
+ 62. Two trains, 130 and 110 metres long, are going in 
+the same direction. The faster train takes one minute 
+to pass the other completely. If they are moving in 
+opposite directions, they pass each other completely 
+in 3 seconds. Find the speed of the faster train.   
+  (M.A.T., 2008)
+  (a) 38 m/sec (b) 42 m/sec
+  ( c) 46 m/sec (d) 50 m/sec
+ 63. Two identical trains A and B running in opposite 
+directions at same speed take 2 minutes to cross 
+each other completely. The number of bogies of A 
+are increased from 12 to 16. How much more time 
+would they now require to cross each other?
+             (SNAP, 2007)  
+  (a) 20 sec (b) 40 sec
+  ( c) 50 sec (d) 60 sec
+ 64. Two stations A and B are 110 km apart on a straight 
+line. One train starts from A at 7 a.m. and travels 
+towards B at 20 kmph. Another train starts from B 
+at 8 a.m. and travels towards A at a speed of 25 
+kmph. At what time will they meet?  ( a) 9 a.m. (b) 10 a.m.
+  ( c) 10.30 a.m. (d) 11 a.m.
+ 65. A train X starts from Meerut at 4 p.m. and reaches 
+Ghaziabad at 5 p.m. while another train Y starts 
+from Ghaziabad at 4 p.m. and reaches Meerut at 
+5.30 p.m. The two trains will cross each other at 
+  ( a) 4.36 p.m. (b) 4.42 p.m.
+  ( c) 4.48 p.m. (d) 4.50 p.m.
+ 66. The Ghaziabad-Hapur-Meerut EMU and the Meerut-
+Hapur-Ghaziabad EMU start at the same time from 
+Ghaziabad and Meerut and proceed towards each 
+other at 16 km/hr and 21 km/hr respectively. When 
+they meet, it is found that one train has travelled 
+60 km more than the other. The distance between 
+two stations is   (I.I.F.T., 2007)
+  (a) 440 km (b) 444 km
+  ( c) 445 km (d) 450 km
+ 67. Two trains, one from Howrah to Patna and the other 
+from Patna to Howrah, start simultaneously. After 
+they meet, the trains reach their destinations after  
+9 hours and 16 hours respectively. The ratio of their 
+speeds is : 
+  ( a) 2 : 3 (b) 4 : 3
+  ( c) 6 : 7 (d) 9 : 16
+ 68. Two trains start simultaneously (with uniform 
+speeds) from two stations 270 km apart, each to the 
+opposite station; they reach their destinations in 164 
+hours and 4 hours after they meet. The rate at which 
+the slower train travels is  (ATMA, 2005)
+  (a) 16 km/hr. (b) 24 km/hr.
+  ( c) 25 km/hr. (d) 30 km/hr.
+ 69. A train which is moving at an average speed of 
+40km/h reaches its destination on time. When its 
+average speed reduces to 35 km/h, then it reaches its 
+destination 15 minutes late. The distance  travelled 
+by the train, is  [CLAT Exam, 2016]
+(a)  70km (b)  80km
+(c)  40km (d) 30km 
+ 70. A train takes 9 sec to cross a pole: If the speed of 
+the train is 48 kmph, then length of the train is
+    [Indian Railway Group ‘D’ 
+Exam, 2014]
+(a) 150 m (b) 120 m
+(c) 90 m (d) 80 m
+ 71. Two trains start at the same time form A and B  
+and proceed toward each other at the speed of  
+75 km/hr and 50 km/hr respectively. when both 
+meet at a point in between, one train was found to 
+have travelled 175 km more than the other. Find 
+the distance between A and B.
+  [SSC—CHSL (10+2) Exam, 2015]
+620 QUANTITATIVE APTITUDE
+(a) 875 km (b) 785 km
+(c) 758 km (d) 857 km
+ 72. A train passes two bridges of lengths 500 m and 
+250 m in 100 seconds and 60 seconds respectively. 
+The length of the train is [SSC—CHSL (10+2) Exam, 2015]
+(a) 152 m (b) 125 m
+(c) 250 m (d) 120 m
+ 73. Train A passes a lamp post in 9 seconds and 700 
+meter long platform in 30 seconds. How much time 
+will the same train take to cross a platform which 
+is 800 meters long? (in seconds)
+[United India Insurance Co. Ltd. (UIICL) 
+Assistant (Online) Exam, 2015](a) 32 (b) 31
+(c) 33 (d) 30
+ 74. Train A travelling at 63 kmph can cross a platform 
+199.5 m long in 21 seconds. How much time would 
+train A take to completely cross (from the moment 
+they meet) train B, 157m long and travelling at 
+54 kmph in opposite direction which train A is 
+travelling? (in seconds)
+[IBPS—RRB Office Assistant (Online) Exam, 2015]
+(a) 16 (b) 18
+(c) 12 (d) 10
+  ANSWERS
+ 1. (c) 2. (c) 3. (a) 4. (a) 5. (b) 6. (c) 7. (d) 8. (b) 9. (e) 10. (c)
+ 11. (c) 12. (b) 13. (b) 14. (c) 15. (c) 16. (c) 17. (c) 18. (e) 19. (c) 20. (c)
+ 21. (b) 22. (c) 23. (d) 24. (b) 25. (b) 26. (d) 27. (a) 28. (a) 29. (a) 30. (d)
+ 31. (c) 32. (b) 33. (d) 34. (d) 35. (c) 36. (c) 37. (b) 38. (b) 39. (d) 40. (c)
+ 41. (b) 42. (a) 43. (a) 44. (a) 45. (c) 46. (b) 47. (b) 48. (d) 49. (d) 50. (c)
+ 51. (d) 52. (b) 53. (d) 54. (d) 55. (b) 56. (c) 57. (d) 58. (b) 59. (b) 60. (a)
+  61. (b) 62. (b) 63. (a) 64. (b) 65. (a) 66. (b) 67. (b) 68. (b) 69. (a) 70. (b)
+ 71. (a) 72. (b) 73. (c) 74. (d)
+SOLUTIONS
+ 1. 108 kmph = 5108 m / sec 30 m / sec.18×= 
+ 2. 14 m/s sec = 1814 km / hr 50.4 km/hr.5×=
+ 3. Distance covered by the train in 5 hours
+     = (42 × 5) km = 210 km = 210000 m.
+  \ Number of pillars counted by the man
+     = 2100001 (3500 1) 3501.60+ = += 
+ 4. Speed = 5144 m/sec 40 m/sec.18×= 
+  Time taken = 100sec 2.5 sec.40= 
+ 5. Speed = 5 3563 m/sec m/sec.18 2×=
+  Time taken = 2280 sec 16 sec.35×= 
+ 6. Speed = ×5 5060 m/sec = m/sec.18 3
+  Total distance covered = (100 + 140) m = 240 m.
+  \ Required time = 3 72240 sec = sec = 14.4 sec.50 5× 
+ 7. Speed = 5 ×90 m/sec = 25 m/sec.18  
+  Total distance covered = (120 + 230) m = 350 m.  \ Required time = 350sec = 14 sec.25
+ 8. Total distance covered = 7 1 15miles miles.24 4+=
+  \ Time taken = =×15 1hrs hrs4 75 20
+     =× =160 min. 3 min.20
+ 9. Speed = 5 5060 m/sec m/sec.18 3  ×=    
+  Length of the train = (Speed × Time) = 509 m 150 m.3×= 
+ 10. Speed = 132 18m/sec 22 km/hr 79.2 km/hr.65  =× =     
+ 11. Speed = 12 560 km/hr 72 m/sec 20 m/sec.10 18 × =× =   
+  Length of the train = (Speed × Time)
+    = (20 × 6) m = 120 m.
+ 12. Speed = 240m/sec 10 m/sec.24= 
+  \ Required time = 240 650sec 89 sec.10+ = 
+ 13. Speed = 5 2530 m/sec = m/sec.18 3  ×    
+PROBLEMS ON TRAINS  621
+  Time = 36 sec.
+  Let the length of the bridge be x metres.
+  Then, 50 25
+36 3x+=  ⇔ 3 (50 + x) = 900
+  ⇔ 50 + x = 300 ⇔ x = 250 m.
+ 14. Let the length of the train be x metres.
+  Time taken to cover x metres = 5 min
+     = (5 × 60) sec = 300 sec.
+  Speed of the train = m/sec.300x
+  Length of the second train = (2 x) metres.
+  Length of the platform = (2 x) metres.
+  \ Required time = 2 2 4 300sec = sec
+300xx x
+x x+×     
+     = 1200 sec = 1200min = 20 min.60
+ 15. Speed = 5 2545 m/sec m/sec; Time 30 sec.18 2  ×= =    
+  Let the length of bridge be x metres.
+  Then, 130 25
+30 2x+=  
+  ⇔ 2 (130 + x) = 750
+	 	⇔  x = 245 m.
+ 16. Speed = 5 6578 m/sec m/sec.18 3  ×=    
+  Time = 1 minute = 60 sec. 
+  Let the length of the tunnel be x metres.
+  Then, 800 65
+60 3x+=
+  ⇔ 3 (800 + x) = 3900
+  ⇔ x = 500.
+ 17. Speed = 5 5060 m/sec = m/sec.18 3  ×    
+  Time = 27 sec.
+  Let the length of the train be x metres.
+  Then, 200 50 50200 27 45027 3 3xx+ = ⇔+ = × = 
+  ⇔ x = 250.
+ 18. Let the length of the train be x metres. Then, length of 
+the platform = (2 x) metres.
+  Speed of the train = 590 m/sec = 25 m/sec.18×
+  \ 2
+25xx+ = 36 ⇔ 3x = 900 ⇔ x = 300.
+  Hence, length of platform = 2 x = (2 × 300) m = 600 m.
+ 19. Speed = + 
+150 300m/sec40.5
+   =× =450 18km/hr 40 km/hr.40.5 5 20. Length of train = 280 m. Length of platform
+   = (3 × 280) m = 840 m.
+  \ Speed of train = 280 840 1120m/sec = m/sec50 50+ 
+   = 1120 18km/hr= 80.64 km/hr.50 5× 
+ 21. Speed = 554 m/sec 15 m/ sec.18×=  
+  Length of the train = (15 × 20) m = 300 m.
+  Let the length of the platform be x metres.
+  Then, 3001536x+=  ⇔ x + 300 = 540 ⇔ x = 240 m.
+ 22. Speed of train A = 240m/sec20 = 12 m/sec.
+  Let the length of train B be x metres. Then, 240
+12x+ = 50 
+⇔ 240 + x = 600
+  ⇔ x = 360 m.
+ 23. Let the length of the train be x metres and its speed be 
+y m/sec. Then, 20 .20xxyy= ⇒=
+  \ 100
+30 20x x +=  ⇔		30x = 20 x + 2000
+  ⇔ 10x = 2000 ⇔ x = 200 m.
+ 24. Speed = 5 2545 m/sec m / sec.18 2  ×=    
+  Let the length of the train be x metres. Then, 100
+25
+2x+
+  
+= 60 or x = 650 m.
+  \ Time taken by the train to cross an electric pole
+   = 2650 sec 52 sec.25×= 
+ 25. Speed of the train = 150 500 65m/sec = m/sec.30 3+      
+  \ Required time = 150 370 3sec = 520 sec65 65
+3+  ×   
+   = 24 sec.
+ 26. Let the length of the train be x metres and its speed be 
+y m/sec.
+  Then, x
+y = 15 ⇒ x = 15 y. Now, 90
+30x+ = y
+  ⇔ 15 y + 90 = 30 y ⇔ 15y = 90 ⇔ y = 6.
+  \ Speed = 6 m/sec = 186 km/hr5× = 21.6 km/hr.
+ 27. Let the lengths of the train and the bridge be x metres 
+and y metres respectively.
+  Let the speed of the train be z m/sec.
+  Then, 20x = z  ...( i)
+622 QUANTITATIVE APTITUDE
+  and 50xy+ = z  ...(ii)
+  From ( i) and ( ii), we have: 20 50xy x +=
+  ⇔ 50x = 20 x + 20 y
+  ⇔ 30x = 20 y
+  ⇔ y = 31.5 .2x =
+ 28. Let the length of the train be x metres.
+  \ 96 141
+12 15xx++=
+  ⇔ 15 ( x + 96) = 12 ( x + 141)
+  ⇔ 3x = 1692 – 1440 = 252
+  ⇔ x = 84 m.
+  Speed of the train = 96 84 96m/sec = m/sec12 12x++      
+    = 15 m/sec
+    = 1815 km/hr = 54 km/hr.5×
+ 29. Speed of train relative to man = (42 – 6) kmph = 36 kmph 
+    = 536 m/sec = 10 m/sec.18×
+  \ Time taken to pass the man = 180sec = 18 sec.10
+ 30. Let the lengths of the train and the bridge be x metres 
+and y metres respectively.
+	 	Speed	 of	the	first	train	=	90	km/hr	=	590 m/sec18×
+    = 25 m/sec.
+  Speed of the second train = 45 km/hr
+    = 5 2545 m/sec = m/sec.18 2×
+  Then, 36xy+ = 25 ⇔ x + y = 900 ...(i)
+  \ Required time = ++  
+        ( – 100) ( ) – 100sec =25 25
+22x y xy
+   × 2sec = 800 sec25 = 64 sec.
+ 31. Speed of train relative to jogger = (45 – 9) km / hr = 36 
+km / hr = 536 m/sec 10 m/sec.18×=
+  Distance to be covered = (240 + 120) m = 360 m.
+  \ Time taken = 360sec 36 sec.10= 
+ 32. Speed of train relative to man = (60 + 6) km / hr = 66 
+km / hr  = 5 5566 m/sec m/sec.18 3  ×=    
+  \ Time taken to pass the man = 3110 sec 6 sec.55×=  33. Relative speed = (45 – 40) km/hr = 5 km/hr
+    = 5 255 m/sec = m/sec.18 18  ×    
+  Total distance covered = Sum of lengths of trains = (200 
++ 150) m = 350 m.
+  \ Time taken = 18350 sec = 252 sec.25×   
+ 34. Relative speed = (72 – 60) km/hr = 12 km/hr
+    = 5 1012 m/sec = m/sec.18 3  ×    
+  Total distance covered = Sum of lengths of trains = (240 
++ 240) m = 480 m.
+  \ Time taken = 3480 sec10×   = 144 sec = 2 min 24 sec.
+ 35. Relative speed = (60 + 90) km/hr
+    = 5 125150 m/sec m/sec.18 3  ×=     
+  Distance covered = (1.10 + 0.9) km = 2 km = 2000 m.
+  Required time = 32000 sec 48 sec.125×= 
+ 36. Relative speed = (80 + 55) km/hr = 135 km/hr
+    = 5 75135 m/sec = m/sec.18 2  ×   
+  Distance covered = (120 + 90 + 90) m = 300 m.
+  Required time = 2300 sec 8 sec.75×= 
+ 37. Relative speed = (75 + 100) km/hr = 175 km/hr.
+  Time taken to cover 175 km at relative speed = 1 hr.
+  \	T = Time taken to cover 200 km
+    = 1 81200 hr hr 1 hr175 7 7× ==   
+ 38. Speed of the train relative to man
+    = 125 25m/sec m/sec10 2  =     
+    = 25 18km/hr 45 km/hr.25×= 
+  Let the speed of the train be x kmph. Then, relative speed 
+    = (x – 5) kmph.
+  \ x – 5 = 45 or x = 50 kmph.
+ 39. Speed of the train relative to man 
+  = 400m/sec = 10 m/sec40=1810 km/hr = 36 km/hr.5×
+  Let the speed of the train be x kmph. Then, relative speed 
+= (x – 5) kmph.
+  \ x – 5 = 36 or x = 41 kmph.
+  Distance covered by the station in 20 min
+    = 20 4141 km = km.60 3×
+PROBLEMS ON TRAINS  623
+  Distance to be covered by the man to reach the station
+    = 41 400 41 2 211km = km km.3 1000 3 5 15  + +=     
+  \ Required time = 211 160 min15 5×× 
+    = 844 4min = 168 min55 = 2 hr 48 min 48 sec.
+ 40. Speed of the train relative to man = 240m/sec10 = 24 
+m/sec =18 43224 km/hr = km/hr.55×
+  Let the speed of the train be x kmph. Then, relative speed 
+= (x + 3) kmph.
+  \ x + 3 = 432 432 417– 3 83.4 kmph.5 55x⇔= = =
+ 41. Speed	of	the	train	relative	to	first	man	
+    = 75m/sec = 10 m/sec7.5
+    = 1810 km/hr = 36 km/hr.5×
+  Let the speed of the train be x km/hr. Then, relative speed 
+= (x – 6) km/hr.
+  \ x – 6 = 36 ⇔ x = 42 km/hr.
+  Speed of the train relative to second man 
+    = 75 4m/sec = 75 m/sec3 2764  × 
+    = 100 100 18m/sec = km9 95  ×     = 40 km/hr.
+  Let the speed of the second man be y kmph. Then, rela -
+tive speed = (42 – y) kmph.
+  \ 42 – y = 40 ⇔	y = 2 km/hr.
+ 42. Let the length of the train be x metres and its speed be 
+y m/sec.
+  Then, 1.75x
+y=
+  ⇔ x = 1.75 y.  ...(i)
+  Since the train takes less time to pass a moving object than 
+a stationary object, it means that the cyclist is moving in 
+a direction opposite to that of the train.
+  \ 10x
+y+ = 1.5
+  ⇔ x = 1.5 y + 15
+  ⇔ 1.75 y = 1.5 y + 15
+  ⇔	0.25 y = 15 ⇔	y = 1560.0.25=  
+  Length of the train = 1.75 y = (1.75 × 60) m = 105 m.
+ 43. Let the length of each train be x metres.
+  Then, distance covered = 2x metres.
+  Relative speed = (46 – 36) km / hr    = 5 2510 m/sec m/sec.18 9  ×=      
+\ 2 25
+36 9x=  ⇔ 2x = 100 ⇔ x = 50.
+ 44. Relative speed = (120 + 80) km / hr
+    = 5 500200 m/sec m/sec.18 9  ×=     
+  Let the length of the other train be x metres.
+  Then, 270 500
+99x+=
+  ⇔ x + 270 = 500 ⇔ x = 230.
+ 45. Let the speed of each train be x m/sec. Then, relative 
+speed of the two trains = 2 x m/sec.
+  So, 2 x = (120 120)2 20 10.12xx+⇔ = ⇔=
+  \ Speed of each train = 10 m/sec
+    = 1810 km/hr = 36 km/hr.5×
+ 46. Let the speed of the second train be x m/sec.
+	 	Speed	 of	the	first	train	=	60	kmph
+    = 5 5060 m/sec. = m/sec.18 3  ×    
+  Relative speed of the two trains = 50m/sec.3x+
+  \ +++= ⇔ =180 270 3 50 50 4500
+3 10.8 3 108xx
+  ⇔+= ×= 45003 50 3 125108x
+  ⇔ 3x = 75 ⇔ x = 25.
+  Hence, speed of second train = 25 m/sec
+    = 1825 kmph = 90 kmph.5×
+ 47. Speed	of	the	first	train	=	120m/sec = 12 m/sec.10
+  Speed of the second train = 120m/sec 8 m/sec.15=   
+  Relative speed = (12 + 8) m / sec = 20 m / sec.
+  \ Required time = (120 120)sec 12 sec.20+=
+ 48. Let the speed of the second train be x km/hr.
+  Relative speed = ( x + 50) km/hr
+    = 250 5 5( 50) m/sec m/sec.18 18xx+  +× =   
+  Distance covered = (108 + 112) = 220 m.
+  \ 220
+250 5
+18x+ 
+ = 6 ⇔ 250 + 5 x = 660 ⇔ x = 82 km/hr. 
+ 49. Relative speed of the trains  
+   = 100 200 5m/sec = m/sec.2 60 2+   ×  
+624 QUANTITATIVE APTITUDE
+  Speed of train B = 120 kmph
+     = 5 100120 m/sec = m/sec.18 3  ×     
+  Let the speed of second train be x m/sec.
+  Then, 100 5 5 100 215– m/sec.32 23 6xx  =⇔= + =     
+  \ Speed of second train = 215 18kmph = 129 mph.65× 
+ 50. Relative speed = (65 – 29) km/hr = 36 km/hr
+    = 536 m/sec = 10 m/sec.18×
+  Length of faster train = (10 × 16) m = 160 m.
+ 51. Relative speed = (36 + 45) km/hr
+    = 5 4581 m/sec m/sec.18 2  ×=    
+  Length of train = 458 m 180 m.2×= 
+ 52. 2 kmph = ×=552 m/sec m/sec18 9
+  =10and 4 kmph m/sec.9
+  Let the length of the train be x metres and its speed be 
+y m/sec.
+  Then, 9 and 10.
+5 10
+99xx
+yy==
+  −−    
+  \ 9y – 5 = x and 10 (9 y – 10) ⇒ 9y – x = 9x = 5
+  and 90 y – 9x = 100.
+  On solving, we get: x = 50.
+  \ Length of the train is 50 m.
+ 53. 4.5 km/hr = 554.5 m/sec m/sec 1.25 m/sec, and18 4× == 
+  5.4 km/hr = 535.4 m/sec m/sec 1.5 m/sec.18 2× == 
+  Let the speed of the train be x m/sec.
+  Then, ( x – 1.25) × 8.4 = ( x – 1.5) × 8.5 
+  ⇔	8.4 x – 10.5 = 8.5 x – 12.75
+  ⇔	0.1 x = 2.25 ⇔	x = 22.5.
+  \ Speed of the train = 1822.5 km/hr 81 km/hr.5×= 
+ 54. Let the length of the train be x metres and its speed by 
+m/sec.
+	 	Speed 	of	first	man	=	6	km/hr	=	556 m/sec = m/sec.18 3×
+  Speed of second man
+    = 1 15 5 257 km/hr = m/sec = m/sec.2 2 18 12  ×   
+   Then, 115 and5 25 2––3 12xx
+yy==      ⇔	 x = 25 11 2755 – and = –3 2 24y xy  
+  ⇔ 25 11 2755– –3 2 24yy =
+  ⇔  275 25 75 25 25–.2 24 3 24 8 4yy = ==⇔ =
+  \ x = 375 100 25 25 125 25 2755.4 3 4 3 12 12−×== −= =  
+  Hence, length of train = 275m 22.916 m.12= 
+  Speed of train =   ×   25 25 18m/sec = km/hr4 45
+     45= km/hr2
+     = 22.5 km/hr.
+ 55. Let the length of the train be x metres and its speed be 
+y m/s.
+  Then, and– – ( 1)xxbya y a=+ = (b + 1)
+  ⇔ x = b (y – a) and x = (b + 1) ( y – a – 1)
+  ⇔ b (y – a) = ( b + 1) ( y – a – 1)
+  ⇔ by – ba = by – ba – b + y – a – 1
+  ⇔ y = (a + b + 1).
+ 56. Let the speed of the slower train be x m/sec.
+  Then, speed of the faster train = 2 x m/sec.
+  Relative speed = ( x + 2x) m/sec = 3 x m/sec.
+  \ (100 100) 253 24 200 .83xx x+= ⇔ = ⇔=
+  So, speed of the faster train
+    = 50 50 18m/sec km/hr = 60 km/hr.3 35=×
+ 57. Speed	of	first	train	=	150m/sec 10 m/sec.15= 
+  Let the speed of second train be x m/sec.
+  Relative speed = (10 + x) m/sec.
+  \ 3001210 x=+ ⇔ 300 = 120 + 12 x
+  ⇔ 12x = 180
+  ⇔ x = 18015 m/sec.12=
+  Hence, speed of other train = 1815 kmph5×  = 54 kmph.
+ 58. Let the length of the train be x metres.
+  Then, distance covered in passing the cyclist = ( x + 1) m.
+  \ x + 1 = (15 – 5) × 20 = 200 ⇔ x = 199 m. 
+  So, required time = ( 1) 200sec = sec  = 10 sec.15 5 20x+  +  
+ 59. Let the length of each train be x metres.
+	 	Then,	 speed	of	first	train	=	 m/sec.3x  Speed of second 
+PROBLEMS ON TRAINS  625
+train = m/sec.4x
+  \ Required time = 2sec = sec7
+3 4 12xx x
+xx x+  
+    +     
+     = 12 24 32 sec = sec = 3 sec.777×
+ 60. Let	the	length	of	the	first	train	be	x metres.
+  Then, the length of second train is metres.2x
+
+  Relative speed = (48 + 42) kmph
+     = 590 m/sec 25 m/sec.18×=
+  \ 3 212 or 300 or 200.25 2xxxx+
+= ==
+  \	Length	of	first	train	=	200	m.
+  Let the length of platform be y metres.
+	 	Speed	 of	the	first	train	=	5 4048 m/sec m/sec.18 3×=
+  \ 3(200 )40y+×  = 45
+  ⇔ 600 + 3 y = 1800 ⇔ y = 400 m. 
+ 61. Let the speed of the two trains be x m/sec and y m/sec 
+respectively.	 Then,	length	of	the	first	train	=	27x metres, 
+and length of the second train = 17 y metres.
+  \ 27 17xy
+xy+
++ = 23
+  ⇔ 27x + 17 y = 23 x + 23 y
+  ⇔ 4x = 6y ⇔	3.2x
+y=
+ 62. Let the speeds of the faster and slower trains be x m/sec 
+and y m/sec respectively.
+  Then, 24060–xy=  ⇔ x – y = 4    ...(i)
+   And, 2403xy=+ ⇔ x + y = 80   ...(ii)
+  Adding ( i) and ( ii), we get: 2 x = 84 or x
+    = 42. Putting x = 42 in ( i), we get: y = 38.
+  Hence, speed of faster train = 42 m/sec.
+ 63. Let the length of each train be x metres and let the speed 
+of each of them by y m/sec.
+  Then, 2120 1202xxyy= ⇔=  ...( i)
+  New length of train A = 16 4m = m.12 3xx    
+  \ Time taken by trains to cross each other
+   = 4
+77 7 3sec 120 sec2 66 6xxxx
+y yy+ = =×= ×    = 140 sec.  Hence, difference in times taken
+   = (140 – 120) sec = 20 sec.
+ 64. Suppose they meet x hours after 7 a.m.
+  Distance covered by A in x hours = 20x km.
+  Distance covered by B in ( x – 1) hours = 25 ( x – 1) km.
+  \ 20 x + 25 ( x – 1) = 110  ⇔  45x = 135  ⇔  x = 3.
+  So, they meet at 10 a.m.
+ 65. Suppose, the distance between Meerut and Ghaziabad is 
+x km.
+  Time taken by X to cover x km = 1 hour.
+  Time taken by Y to cover x km = 3hours.2
+  \ Speed of X = x kmph, Speed of Y = 2kmph.3x
+
+  Let them meet y hours after 4 p.m. Then,
+  + =⇔ += 221133xyxy x y
+  ⇔= × = 33hours = 60 min 36 min.55y
+  So, the two trains meet at 4.36 p.m.
+ 66. At the time of meeting, let the distance travelled by the 
+first	train	be	x km.
+  Then, distance travelled by the second train is ( x + 60) 
+km.
+  \ 60
+16 21x x +=  ⇒ 21x = 16 x + 960 
+  ⇒ 5x = 960 ⇒	x = 192.
+  Hence, distance between two stations = (192 + 192 + 60) 
+km = 444 km.
+ 67. Let us name the trains as A and B. Then,
+  (A's speed) : (B's speed) = : 16 : 9 4 : 3.ba ==
+ 68. Ratio of speeds = 1 25 54: 6 4: 2: 4:5 .4 42= ==
+  Let the speeds of the two trains be 4 x and 5 x km/hr 
+respectively.
+  Then, time taken by trains to meet each other
+    = 270 270 30hr = hr hr.45 9xx x x   =    +    
+  Time taken by slower train to travel 270 km = 270hr.4x
+  \ 270 30 1 270 30 25 150 256–4 44 4 4 4xx xx x=+ ⇒ =⇒ =
+  ⇒ 100x = 600 ⇒ x = 6.
+  Hence, speed of slower train = 4 x = 24 km/hr.
+ 69. Average speed of train = 40 km/h
+  Reach at its destination at on time 
+  New average speed of train = 35 km/h
+626 QUANTITATIVE APTITUDE
+  Time = 15 minutes = 15
+60hours
+  Then distance travelled = 40 35 15
+40 35 60××−
+    = 40 35 15705 60××= km.
+ 70. Time taken by train to cross a pole = 9 sec.
+  Distance covered in crossing a pole = length of train 
+  Speed of train = 48 km/h
+    48 5m/sec18×=
+    =40m/sec3
+  \ Length of train = speed × time = 4093×
+    = 120 m 
+ 71.  Let the trains meet after t hours.
+  Speed of train A = 75 km/hr
+  Speed of train B = 50 km/hr
+  Distance covered by train A = 75 × t = 75 t
+  Distance covered by train B = 50 × t = 50 t
+  Distance = Speed × Time 
+  According to the question,
+  75 t – 50 t = 175
+	 	⇒  25t = 175
+	 	⇒  175725t== hours
+  \ Distance between A and B 
+    = 75t + 50 t = 125 t
+    = 125 × 7 = 875 km.
+ 72.  Let the length of train x m 
+  Speed of train = ( ) Length of train + length of bridge
+Time taken in crossing
+  According to information we get
+	 	⇒  500 250
+100 60xx++=
+	 	⇒  60 ( x + 500) = 100 ( x + 250)
+      3 ( x + 500) = 5 ( x + 250)
+	 	⇒	 5 1250 3 1500xx+ =+  
+	 	⇒  5 3 1500 1250xx−= −
+	 	⇒	 2 250x=
+	 	⇒  2501252x== m
+ 73.  Let the length of train be x m.
+  When a train crosses a light post in 9 second the distance 
+covered = length of train 
+	 	⇒  speed of train = 9x  Distance covered in crossing a 700 meter platform in 30 
+seconds = Length of platform + length of train 
+  speed of train = +700
+9x
+           700
+9 30xx +==  DistanceSpeedTime=
+	 	⇒  700
+3 10xx +=
+	 	⇒  10 3 2100xx=+
+	 	⇒  10 3 2100xx−=
+	 	⇒  7 2100x=
+	 	⇒  21003007x== m
+  When the length of the  platform be 800 m, then time ‘T’ 
+be taken by train to cross 800 m long platform
+  800
+9Txx +=
+	 	⇒  Tx = 9x + 7200
+	 	⇒  300T = 2700 + 7200
+	 	⇒  300T = 9900
+	 	⇒  T = 990033300= seconds 
+  74. Speed of train A = 63 kmph = 63 5
+18×m/sec.
+    = 17.5 m/sec
+  Speed of train B = 54 kmph
+    = 54 5
+18×m/sec = 15 m/sec
+  If the length of train A be x meter, then 
+  Speed of train A
+    = Length of train + length of platform
+Time taken in crossing
+	 	⇒  199.517.5 =21x+
+	 	⇒  17.5 21 199.5 x × =+
+	 	⇒  367.5 199.5 x=+
+	 	⇒  =−367.5 199.5x
+	 	⇒  168 meters
+  Relative speed = (Speed of train A + speed of train B)
+    = (17.5 + 15) m/sec.
+    = 32.5 m/sec.
+  \ Required time
+    = length of trains A + Length of train B
+Relative speed
+    168 157=32.5+ seconds
+    = 3251032.5= seconds.
+PROBLEMS ON TRAINS  627
+ 1. A train running at a certain speed crosses a  
+stationary engine in 20 seconds. To find out 
+the speed of the train, which of the following  
+information is necessary?
+  ( a) Only the length of the train
+  ( b) Only the length of the engine
+  ( c) Either the length of the train or the length of 
+the engine
+  ( d) Both the length of the train and the length of 
+the engine
+ 2. A train running at a certain speed crosses another 
+train running in the opposite direction in 4.8 seconds. 
+To	find	out	the	speed	of	the	first	train,	which	of	the	
+following information P and Q	is	sufficient?
+  P	:	The	length	of	the	first	train
+  Q : The length of the second train
+  ( a) Only P	is	sufficient
+  ( b)	Only	Q	is	sufficient
+  ( c) Either P or Q	is	sufficient
+  ( d) Both P and Q are needed
+  ( e) Both P and Q	are	not	sufficient
+Directions ( Questions 3–16 ) : Each of the questions 
+given below consists of a statement and / or a question 
+and two statements numbered I and II given below 
+it. You have to decide whether the data provided in 
+the statement(s) is /are sufficient to answer the given  
+question. Read both the statements and
+Give answer (a) if the data in Statement I alone are sufficient 
+to answer the question, while the data in Statement II alone are 
+not sufficient to answer the question;
+Give answer (b) if the data in Statement II alone are 
+sufficient to answer the question, while the data in Statement 
+I alone are not sufficient to answer the question;
+Give answer (c) if the data either in Statement I or in 
+Statement II alone are sufficient to answer the question;
+Give answer (d) if the data even in both Statements I and 
+II together are not sufficient to answer the question;
+Give answer (e) if the data in both Statements I and II 
+together are necessary to answer the question.
+ 3. A train crosses a signal post in x seconds. What is 
+the length of the train?  (NABARD, 2002)
+ I. The train crosses a platform of 100 metres in y 
+seconds.
+ II. The train is running at the speed of 80 
+km / hr.  
+ 4. What was the speed of the running train?
+    (Bank P.O., 2000)
+ I. Length of the train was 120 metres.
+ II. The train crossed the other stationary train whose 
+length was 180 m in 4 seconds. 5. What is the speed of a running train which takes 9 
+seconds to cross a signal post?
+ I. The length of the train is 90 metres.
+ II. The train takes 27 seconds to cross a platform 
+of 180 metres. 
+ 6. What is the speed of the running train?
+    (Bank P.O., 2006)
+ I. The length of the train is 180 metres.
+ II. The train crosses another stationary train of 120 
+metres length in 60 seconds.
+ 7. What is the length of a running train?
+ I. The train crosses a man in 9 seconds.
+ II. The train crosses a 240 metre long platform in 
+24 seconds.
+ 8. What is the speed of the train? (Bank P.O., 2003)
+ I. 280 metres long train crosses a signal pole in 18 
+seconds.
+ II. 280 metres long train crosses a platform in 45 
+seconds.
+ 9. What was the speed of a running train X?
+ I. The relative speed of train X and another train 
+Y running in opposite direction is 160 kmph.
+ II. The train Y crosses a signal post in 9 seconds.
+ 10. What was the length of a running train crossing 
+another 180 metre long train running in the opposite 
+direction?
+ I. The relative speed of the two trains was 150 
+kmph.
+ II. The trains took 9 seconds to cross each other.
+ 11. A train crosses another train running in the opposite 
+direction in x seconds. What is the speed of the train?
+    (S.B.I.P.O., 2003)
+ I. Both the trains have the same length and are 
+running at the same speed.
+ II. One train crosses a pole in 5 seconds.
+ 12. A train crosses another train running in the same 
+direction in one minute. What is the speed of the 
+faster train?   (R.B.I., 2003)
+ I. The speed of the slower train is 80 kmph.
+ II. The sum of the lengths of both the trains is 300 
+m.
+ 13. What is the speed of a running train?
+ I. The train crosses a signal post in 6 seconds.
+ II. The train crosses another train running in the 
+opposite direction in 15 seconds.
+ 14. What is the relative speed of two trains with respect 
+to each other?  (JMET, 2007)EXERCISE 
+(DATA SUFFICIENCY TYPE QUESTIONS)
+628 QUANTITATIVE APTITUDE
+ I.	The	speed	of	the	first	train	is	120%	more	than	
+the speed of the second train.
+ II. The speed of the second train is 80 km/hr.
+ 15. A train crosses a pole in 10 seconds. What is the 
+length of the train?  (Bank P.O., 2003)
+ I. The train crosses another train running in 
+opposite direction with a speed of 80 km / hr 
+in 22 seconds. 
+ II. The speed of the train is 108 km / hr.
+ 16. What is the speed of the train whose length is 210 
+metres?   (Bank P.O., 2003)
+ I. The train crosses another train of 300 metres 
+length running in opposite direction in 10 
+seconds.
+ II. The train crosses another train running in the 
+same direction at the speed of 60 km / hr in 30 
+seconds.
+Directions ( Questions 17 to 23 ) : Each of the questions 
+given below consists of a question followed by three 
+statements. You have to study the question and the 
+statements and decide which of the statement (s) is / are 
+necessary to answer the question.
+ 17. What is the speed of the train? (S.B.I.P.O., 2002)
+ I. The train crosses a tree in 13 seconds.
+ II. The train crosses a platform of length 250 metres 
+in 27 seconds.
+ III. The train crosses another train running in the 
+same direction in 32 seconds.
+  ( a) I and II only (b) II and III only
+  ( c) I and III only (d)Any two of the three 
+(e) None of these
+ 18. What is the speed of the train? (M.B.A., 2002)
+ I. The train crosses 300 metres long platform in 
+21 seconds.
+ II. The train crosses another stationary train of 
+equal length in 1192 seconds.
+ III. The train crosses a signal pole in 394 seconds.
+  ( a) I and II only
+  ( b) I and either II or III only
+  ( c) II and either I or III only
+  ( d) III and either I or II only
+  ( e) None of these
+ 19. What is the speed of the train? (Bank P.O., 2008)
+ I. The train crosses a signal pole in 18 seconds.
+ II.  The train crosses a platform of equal length in 
+36 seconds.
+ III. Length of the train is 330 metres.
+  ( a) I and II only (b) II and III only
+  ( c) I and III only
+  ( d) III and either I or II only
+  ( e) Any two of the three 20. What is the length of the train X?
+ I. Train X crosses a telegraph post in 20 seconds
+ II. Train X crosses a platform of length 800 m in 
+100 seconds.
+ III. Train X passes through a tunnel 400 m long in 
+60 seconds.
+  ( a) I and either II or III only
+  ( b) II and III only
+  ( c) II and either I or III only
+  ( d) III and either I or II only
+  ( e) Any two of the three
+ 21. What is the speed of the train?
+ I. The train passes a man walking at the rate of 3 
+kmph in 9 seconds.
+ II. The train passes a man walking at the rate of 6 
+kmph in 10 seconds.
+ I II. The train is moving in the same direction in 
+which the two men are moving.
+  ( a) I and III only (b) II and III only
+  ( c) I and II only (d) All I, II and III
+  ( e) Question cannot be answered even with infor -
+mation in all the three statements.
+ 22. What is the length of the train? (Bank P.O., 2004)
+ I. The train cosses a 280 m long platform in 18 
+sec.
+ II. The train crosses a man standing on the platform 
+in 10.5 sec.
+ III. Speed of the train is 96 kmph.
+  ( a) I and II only (b) I and III only
+  ( c) All I, II and III 
+  ( d) Any two of the three (e) None of these
+ 23. What is the speed of train? (Bank P.O. 2004)
+ I. The train crosses a signal post in 20 seconds.
+ II. The train crosses a 260 metre long platform in 
+33 seconds.
+ III. The train crosses another stationary train of same 
+length in 40 seconds.
+  ( a) Only I and II
+  ( b) Any two of the three
+  ( c) All I, II and III
+  ( d) II and either I or III
+  ( e) Even with all three statements answer cannot 
+be given.
+Directions ( Questions 24–26 ): Each of these questions 
+is followed by three statements. You have to study the 
+question and all the three statements given to decide 
+whether any information provided in the statement (s) is 
+redundant and can be dispensed with while answering 
+the given question.
+ 24. How much time will the train A take to cross an -
+other train B running in opposite direction?
+ I.  Train A crosses a signal pole in 6 seconds.
+ II. Ratio of the speeds of trains A and B is 3 : 2.
+PROBLEMS ON TRAINS  629
+ III. Length of the two trains together is 500 metres.
+  ( a) I only (b) II only
+  ( c) III only (d) I or II only
+  ( e) Question cannot be answered even with the 
+information in all the three statements.
+ 25. What is the length of a running train P crossing 
+another running train Q?
+ I.  These two trains take 18 seconds to cross each 
+other.
+ II. These trains are running in opposite directions.
+ III. The length of train Q is 180 metres.
+  ( a) I only (b) II only
+  ( c) III only
+  ( d) All I, II and III are required  ( e) Even with I, II and III, the answer cannot be 
+obtained.
+ 26. At what time will the train reach city X from city 
+Y?
+ I. The train crosses another train of equal length 
+of 200 metres and running in opposite direction 
+in 15 seconds.
+ II. The train leaves city Y at 7.15 a.m. for city X 
+situated at a distance of 558 km.
+ III. The 200 metre long train crosses a signal pole 
+in 10 seconds.
+  ( a) I only (b) II only
+  ( c) III only (d) I or III only
+  ( e) All I, II and III are required
+ANSWERS
+ 1. (d) 2. (e) 3. (c) 4. (e) 5. (a) 6. (e) 7. (e) 8. (a) 9. (d) 10. (e)
+ 11. (d) 12. (e) 13. (d) 14. (d) 15. (b) 16. (e) 17. (a) 18. (b) 19. (d) 20. (e)
+ 21. (d) 22. (d) 23. (d) 24. (e) 25. (e) 26. (a)  
+SOLUTIONS
+ 1. Time taken by the train to cross a stationary engine
+    = (Length of train Length of engine)
+(Speed of the train)+
+  ⇒ (Length of train Length of engine)20 (given)(Speed of the train)+=
+	 	Hence,	 to	find	the	speed	of	the	train,	the	length	of	the	
+train and the length of the engine both must be known.
+  \ The correct answer is ( d).
+ 2. Let two trains of lengths a and b metres be moving in 
+opposite directions at u m / s and v m / s.
+  Time taken by the trains to cross each other = ()sec.()ab
+uv+
++ 
+\ ab
+uv+
++ = 4.8.
+	 	In	order	to	find	 u, we must know a, b and v, i.e., length 
+of	first	train,	length	of	second	train	and	the	speed	of	the	
+second train.
+  Thus, P and Q	are	not	sufficient.	 \ The correct answer 
+is (e).
+ 3. Let the length of the train be l metres.
+  Time taken to cross a signal post
+    = Length of the train
+Speed of the train Speed.lx ⇒=  ...(i)
+  Time taken to cross the platform
+    = ( 100) 100
+Speed Speedlly++⇒=  ...( ii)
+  Thus, from ( i) and ( ii),	we	can	find	 l.  Also, II gives, speed = 5 20080 m/s m/s.18 9×=
+	 	Thus,	 the	data	in	I	or	II	alone	are	sufficient	to	answer	the	
+question.
+  \ The correct answer is ( c).
+ 4. Speed	of	the	first	train
+    = (sum of the lengths of the two trains)
+Time taken
+    = (120 180)m/s 75 m/s.4+=
+  So, both the statements are necessary to get the answer.
+  \ The correct answer is ( e).
+ 5. Speed of the train = Length of the train
+Time taken to cross the post
+     ==90m/s 10 m/s.9
+  Thus, I alone gives the answer.
+  Time taken to cross a platform
+    = (Length of train Length of platform)
+Speed of the train+
+  ⇒ Speed = ( 180).27l+
+  But, l is not given. So, speed cannot be obtained.
+  So, II alone does not give the answer. 
+  \ The correct answer is ( a).
+630 QUANTITATIVE APTITUDE
+ 6. Speed of the running train
+    = Sum of the lengths of two trains
+Time taken to cross stationary train
+     = (180 120)m/s = 5 m/s.60+
+  So, both the statements are necessary to get the answer.
+  \ The correct answer is ( e).
+ 7. Time taken by train to cross a man
+    = Length of trainSpeedSpeed of train 9l⇒=  ...( i)
+  Time taken by train to cross a platform
+    = (Length of train Length of platform)
+Speed of the train+ 
+  ⇒ Speed = 240
+24l+ ...( ii)
+  From ( i) and ( ii), we get 240.9 24ll +=
+  Thus, l can be obtained. So both I and II are necessary to 
+get the answer.
+  \ The correct answer is ( e).
+ 8. Speed = =
+=Length of the train 280m/sTime taken to cross the pole 18
+140m/s.9
+  \ I alone gives the answer.
+  ⇒ Speed = (280 )m/s.45p+
+  But, p = length of platform, is not given. 
+  \	II	is	not	sufficient	to	give	the	answer.
+  \ The correct answer is ( a).
+ 9. Let the two trains of length a metres and b metres be 
+moving in opposite directions at u m / s and v m / s. Then,
+  I gives, u + v = 160. II gives, v = .9b
+  From these equations, we cannot obtain u. 
+  \ The correct answer is ( d).
+ 10. Let the two trains of length a metres and b metres be 
+moving in opposite directions at u m / s and v m / s.
+  Time taken to cross each other = ()sec.()ab
+uv+
++
+  Now, b = 180, u + v = 5 125150 m/sec m/sec18 3×= 
+  ⇒ 9 = 180
+(125 / 3)a+ ⇒ a = (375 – 180) = 195 m.
+  Thus, both I and II are necessary to get the answer. 
+  \ The correct answer is ( e).
+ 11. Let the two trains of length a metres and b metres be 
+moving in opposite directions at u m / s and v m / s.
+  Time taken to cross each other
+    = () ()m/sec .() ()ab aa axuv uu u++⇒= =++ ...( i)  Time taken to cross the pole
+    = Length of the train5Speed of the trainaa
+uu=⇒=  ...( ii)
+  From ( i) and ( ii)	also,	we	cannot	find	 u. 
+  \ The correct answer is ( d).
+ 12. Let the speed of the faster train be x m/sec.
+  Speed of slower train = 80 kmph 
+    = 5 20080 m/sec = m/sec.18 9  ×    
+  Time taken by the trains to cross each other
+    = Sum of the lengths of trains 
+Relative speed
+  ⇒ 300
+200–9x = 60.
+  Thus, the value of x can be determined. So, both I and II 
+together give the answer.
+  \ The correct answer is ( e).
+ 13. Since the lengths of the trains are not given, it is not 
+possible to determine the speed of the train from both I 
+and II together.
+  \ The correct answer is ( d).
+ 14. Speed of second train = 80 km/hr.
+	 	Speed	 of	first	train	=	(80	+	120%	of	80)	km/hr	=	176	km/
+hr.
+	 	I	and	II	give	us	the	speeds	of	both	the	trains	but	to	find	
+the relative speed, we need to know whether the trains 
+are moving in same or opposite directions, which is not 
+given.
+  Thus, even both I and II together do not give the answer.
+  \ The correct answer is ( d).
+ 15. Time taken to cross a pole
+     = Length of train Length of train105 Speed of train10818⇒=× 
+  ⇒ Length of the train = 300 m.
+	 	Clearly,	 II	is	sufficient	to	get	the	answer.	Also,	I	is	not	
+sufficient	to	get	the	answer.
+  \ The correct answer is ( b).
+ 16. Time taken to cross the train, running in opposite  
+directions = 12()sec.()ll
+uv+
++
+  ⇒ 10 = (210 300)51.()uvuv+⇒ +=+
+  Time taken to cross the train, running in same direction 
+= 12()sec.()ll
+uv+
+−
+  ⇒ (210 300) 5030 17 m/sec.5 36018u
+u+ = ⇒= +  −×
+  Thus, u and v can be obtained.
+  \ Correct answer is ( e).
+PROBLEMS ON TRAINS  631
+ 17. Let the speed of the train be x metres / sec.
+  Time taken to cross a tree = Length of the train.Speed of the train  
+Time taken to cross a platform
+     = (Length of train + Length of platform)
+Speed of the train ...(ii)
+  I gives, 13 = 113 .lxx⇒=
+  II gives, 27
+     = ++⇒=250 13 25024lx
+xx
+  ⇒=125m/sec.7x
+  Thus I and II give the speed of the train.
+  \ The correct answer is ( a).
+ 18. Let the speed of the train be x m / sec.
+  Time taken to cross a platform
+    = (Length of train Length of platform)
+Speed of the train+
+  Time taken by the train to cross a stationary train
+    = (Sum of the lengths of the trains)
+Speed of moving train
+  Time taken to cross a signal pole = Length of train
+Speed of train
+  I gives, 21 = ( 300) 39 2 39; gives, ; gives, .24l ll
+x xx+== II III
+  Thus, (I and II) or (I and III) give x.
+  \ Correct answer is ( b).
+ 19. Let the speed of the train be x m / sec.
+  Time taken to cross a signal pole = Length of train.Speed of train
+  Time taken to cross a platform
+    = (Length of train Length of platform)
+Speed of the train+ 
+  Length of train = 330 m.
+  I and III give, 330 330 5518 m/s m/s.18 3xx= ⇒= =
+  II and III give, 2 330 660 5536 m/s m/s.36 3xx×= ⇒= =
+  \ Correct answer is ( d).
+ 20. Time taken to cross a pole
+    = ⇒=Length of train20Its speed speedl
+  ⇒=speed20l ...( i)
+  Time taken to cross a platform = ( 800)
+speedl+
+  ⇒ 100 = ( 800) ( 800)speedspeed 100ll++⇒=  ...( ii)  Time taken to pass through a tunnel = ( 400)
+60l+
+  ⇒ 60 = ( 400) ( 400)speedspeed 60ll++⇒=   ...(iii)
+  Equating any two out of three will give us l. 
+  \ Correct answer is ( e).
+ 21. Let the speed of the train be x m / sec.
+  III gives that the men are moving in the same direction.
+  I gives, time taken to pass a man
+     = 6sec.5 65318ll
+xx=−   −×
+  \ 6965l
+x=−  ⇒  54x – 6l = 45 
+  ⇒  18x – 2l = 15 ...(i)
+  II gives, time taken to pass another man
+      = 3sec sec.5 (3 5)618ll
+xx=− −×
+  \ 310 30 3 50(3 5)lxlx= ⇒ −=− ...( ii)
+  On solving ( i) and ( ii), we get : 55m/sec.6x=
+  Thus, all I, II, III are needed to get the answer. 
+  \ (d) is correct.
+ 22. Let the length of the train be x metres and its speed be 
+y m/sec.
+  From I, we have : 280x
+y+ = 18 ...( i)  From II, we have: 
+x
+y = 10.5   ...(ii)
+  From III, we have: y = 96 kmph
+     = 5 8096 m/sec = m/sec18 3× ...( iii)
+  Clearly, the value of x can be found by solving any two 
+equations out of ( i), (ii) and ( iii) simulaneously.
+  So, any two of the three give the answer.
+  \ The correct answer is ( d).
+ 23. Let the length of the train be x metres and its speed be 
+y m/sec.
+  From I, we have: x
+y = 20 ...(i)
+  From II, we have: y = 260
+33x+ ...( ii)
+  From III, we have: y = 2or 2040xx
+y=  ...( iii)
+  Thus, the value of y can be found by solving ( ii) with 
+either ( i) or ( iii) simultaneously.
+  \ II and either I or III together give the answer.
+  Hence, the correct answer is ( d).
+632 QUANTITATIVE APTITUDE
+ 24. II.   Let the speeds of A and B be 3 x m / sec and 2 x m / sec.
+  I.  Length of train A = (3x × 6) m = 18x metres.
+  III. Length of train B = (500 – 18 x) m.
+  Relative speed = (3x + 2x) m / sec = 5x m / sec.
+  Time taken A to cross B = Sum of their lengths 500sec.Relative speed 5 x=
+  Thus, even with the information in all the three statements, 
+question cannot be answered.
+  \ Correct answer is ( e).
+ 25. Let the length of train P be x metres.
+  II. These trains are running in opposite directions.
+  III. Length of train Q is 180 m.
+  I. Time taken by P to cross Q = + (180 )
+Relative speedx
+  +⇒=(180 )18 .Relative speedx  Thus, even with I, II and III, the answer cannot be  
+obtained.
+  \ Correct answer is ( e).
+ 26. III. gives, speed
+    = =200m/s 20 m/s10
+   =× =1820 km/hr 72 km/hr.5t
+  II. gives, time taken
+    = 558 31 3hrs hrs 7 hrs 7 hrs 45 min.72 4 4== = 
+  So, the train will reach city X at 3 p.m.
+  Hence, I is redundant. 
+  \ Correct answer is ( a).

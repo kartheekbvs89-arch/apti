@@ -1,0 +1,2541 @@
+{
+  "num": 9,
+  "title": "Surds and Indices",
+  "section": "Arithmetical Ability",
+  "theory": "IMPORTANT FACTS AND FORMULAE\nI. Laws of Indices :\n(i) am × an = am + n (ii) −=m\nmn\nnaa\na (iii) (am)n = amn\n(iv) (ab)n = anbn (v) n n\nnaa\nb b=  (vi) a0 = 1\nII. Surds: Let a be a rational number and n be a positive integer such that 1\nn naa= is irrational. Then , na is called\na surd of order n.\nIII. Laws of Surds:\n(i) 1\nn n aa= (ii) n nnab a b=× (iii) n\nn\nnaa\nb b=\n(iv) ()n naa= (v) mn mnaa= (vi) ()n mm naa=",
+  "formulas": [
+    "(i) am × an = am + n (ii) −=m",
+    "a (iii) (am)n = amn",
+    "(iv) (ab)n = anbn (v) n n",
+    "b b=  (vi) a0 = 1",
+    "n naa= is irrational. Then , na is called",
+    "n n aa= (ii) n nnab a b=× (iii) n",
+    "(iv) ()n naa= (v) mn mnaa= (vi) ()n mm naa="
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Simplify : (i) 2\n3(27) (ii) 4–5 (1024) (iii) 4–3 8\n125.",
+      "solution": "(i) 2 22332 3 33 (27) (3 ) 3 3 9.×= = ==\n( ii) ( 4) 4454 5 5 55\n411(1024) (4 ) 4 4 .256 4− × −−− = = = ==\n(iii) 4( 4) 43 3 44 4 333\n48 2 2 2 5 5 625.125 5 5 5 2 16 2−  −− ×−      = = = = ==           "
+    },
+    {
+      "num": 2,
+      "question": "What will come in place of both the question marks in the following question? (Bank Recruitment, 2010)\n3448(?)\n(?)=",
+      "solution": "Let 14\n448. x\nx= Then, 13 13\n44 44. 48 48 48. xx x x+=⇔ =⇔ ="
+    },
+    {
+      "num": 3,
+      "question": "Evaluate : (i) 3\n5 (.00032) (ii) (256)0.16 × (16)0.18.",
+      "solution": "(i) 3 3333 553 5 5 5555\n532 2 2 1 1 1(0.00032) .100000 10 5 5 125 10×         = = = = ==               ]\n2789 Surds and Indices\n(ii) (256)0.16 × (16)0.18 = {(16)2}0.16 × (16)0.18 = (16)(2 × 0.16) × (16)0.18\n= 1\n(0.32 0.18) 0.32 0.18 0.5 2 (16) (16) (16) (16) (16) 4.+× = = =="
+    },
+    {
+      "num": 4,
+      "question": "Solve : 98.6 × 83.9 × 724.4 × 93.9 × 88.6 = 72?. (L.I.C., 2005)",
+      "solution": "Let 98.6 × 83.9 × 724.4 × 93.9 × 88.6 = 72x.\nThen, 9(8.6 + 3.9) × 8(3.9 + 8.6) × 724.4 = 72x\n⇔ 912.5 × 812.5 × 724.4 = 72x ⇔ (9 × 8)12.5 × 724.4 = 72x\n⇔ 7212.5 × 724.4 = 72x ⇔ 72(12.5 + 4.4) = 72x ⇔ 7216.9 = 72x ⇔ x = 16.9."
+    },
+    {
+      "num": 5,
+      "question": "Solve : (0.064) × (0.4)7 = (0.4)? × (0.0256)2. (Bank P.O., 2010)",
+      "solution": "Let (0.064) × (0.4)7 = (0.4)x × (0.0256)2.\nThen, (0.4)3 × (0.4)7 = (0.4)x × [(0.4)4]2\n⇔ (0.4)(3 + 7) = (0.4)x × (0.4)8 ⇔ (0.4)10 = (0.4)x + 8 ⇔ x + 8 = 10 ⇔ x = 2."
+    },
+    {
+      "num": 6,
+      "question": "What is the quotient when (x– 1 – 1) is divided by (x – 1 )?",
+      "solution": "1111 (1 ) 11.1 1 ( 1)xx x\nx x xx x− −−−= = × =−−− −\nHence, the required quotient is 1\nx−."
+    },
+    {
+      "num": 7,
+      "question": "If 2x – 1 + 2x + 1 = 1280 , then find the value of x.",
+      "solution": "2x – 1 + 2x + 1 = 1280 ⇔ 2x – 1 (1 + 22) = 1280\n1 8 12802 256 2 1 8 9.5xxx−⇔ = = = ⇔ −= ⇔ =\nHence, x = 9."
+    },
+    {
+      "num": 8,
+      "question": "Find the value of 1\n34 11\n33 5 8 + 27 .",
+      "solution": " ××               = =+  ++                 11134 33 11 44 11 1 1 3333 33 33 3 3 52 3 5 8 27 5 (2 ) (3 )\n= 1 1 1143 34 1 4 4 44 {5 (2 3) } (5 5 ) (5 ) 5 5 5.×+ =× = = =="
+    },
+    {
+      "num": 9,
+      "question": "Find the value of { }33–22(16) + (16) .",
+      "solution": "( 3) 3 33 332 222 2 2 22 22 (16) (16) (4 ) (4 ) 4 4−  × ×  −−    \n+ =+ = +     \n= 3 33\n31 1 40974 4 4 64 .64 64 4− + =+ = + = "
+    },
+    {
+      "num": 10,
+      "question": "If 3y1= 0.008,5 then find the value of (0.25)y.",
+      "solution": "331 8 110.008 3 3 1.5 1000 125 5y\nyy = = = = ⇔ =⇔=   \n∴ (0.25) y = (0.25)1 = 0.25.\n280 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 11,
+      "question": "Simplify : 11\n1 1\n3 4(6.25) × (0.0144) + 1.\n(0.027) × (81) (S.S.C., 2005)",
+      "solution": "Given expression = { }{ }11\n1 1\n343 4(2.5) (0.12) 1\n{(0.3) } (3 )×+\n× = 112222\n113434(2.5) (0.12) 1\n(0.3) 3 ××  \n×××+\n×\n= 2.5 0.12 1 0.3 1 1.3 131.444 ... 1.4.0.3 3 0.9 0.9 9×+ += = == =×"
+    },
+    {
+      "num": 12,
+      "question": "Find the value of n\n2n + 1 5\nn-1 n. (243) 3.\n9 ×3",
+      "solution": "521 21 21 21 5 5 55\n1 1 11 2 22. (243) 3 (3 ) 3 3 3 3 3\n9 3 ( 3 ) 3 33 33n nn\nn n nn n\nn n nn n n nn× + + ++\n− − −−× ××== =\n× × ××\n= (2 1) (3 1)\n(3 1) (3 1) 2\n2 1 (3 1)333 3 9.\n33nn n\nnn\nnn n++ +\n+− −\n+− −= = =="
+    },
+    {
+      "num": 13,
+      "question": "Find the value of   \n  1 311\n4 424.2 –1 2 +2 +2 +1 (N.I.F.T., 2003)",
+      "solution": "Putting 14\n2, x= we get :\n1 311\n32 4 4242 1 2 2 2 1 ( 1) ( 1) x xxx  \n− + + + = − + ++   \n= (x – 1) [ x2 (x + 1) + ( x + 1)]\n= (x – 1) ( x + 1) ( x2 + 1) = ( x2 – 1) ( x2 + 1)\n= ()4 1 144 4 4 ( 1) 2 1 2 1 (2 1) 1.x× \n  −= − = − = −=   "
+    },
+    {
+      "num": 14,
+      "question": "Find the value of 2\n37 3\n366×6.",
+      "solution": "17 2 2 12 27377 33 3 3 33 3\n12 1 36663 36 6 6( 6 ) 66 66\n6 6(6 ) 6  ×    \n××× × ×== =\n= 7 21 2 2121 3 33 3 33 66 66 6 6 6 .  −+    × =×= =="
+    },
+    {
+      "num": 15,
+      "question": "If  \n  r x-s p x-qpq=,qp then find the value of x.",
+      "solution": "() r xs p xq r xs p xqpq pp\nqp qq− − − −−   = ⇔=      \n⇔ rx – s = – ( px – q) ⇔ rx – s = – px + q\n⇔ rx + px = q + s ⇔ x (p + r) = q + s\n⇔ x = .qs\npr+\n+"
+    },
+    {
+      "num": 16,
+      "question": "If x = ya, y = zb and z = xc, then find the value of abc.",
+      "solution": "z1 = xc = (ya)c [ x = ya]\n= y(ac) = (zb)ac [ y = zb]\n= zb(ac) = zabc\n∴ abc = 1."
+    },
+    {
+      "num": 17,
+      "question": "Simplify :   \n    22 22 22(a + b + ab) (b + c + bc) (c + a + ca)a bc\nb cax xx××.\nx xx",
+      "solution": "Given Expression 22 22 22() ( )() ( )() ( ) . .{} {} {}a b aba b b c bcb c c a cac ax xx− ++ − ++ − ++=\n22 22 22( )( ) ( )( ) ( )( ) ..a b aba b b c bcb c c a cac ax xx− ++ − ++ − ++=\n33 33 33 333333( )( )( ) ( ) 0 . . 1.ab bc ca abbccaxxx x x− − − −+−+−= = =="
+    },
+    {
+      "num": 18,
+      "question": "If 8x . 2y = 512 and 33x + 2y = 96, then what is the value of x and y? (M.A.T., 2004)",
+      "solution": "8x 2y = 512 ⇔ (23)x . 2y = 29 ⇔ 23x + y = 29 ⇔ 3x + y = 9 ...(i)\nAnd, 33x + 2y = 96 ⇔ 33x + 2y = (32)6 = 312 ⇔ 3x + 2y = 12 ...(ii)\nSubtracting ( i) from ( ii), we get: y = 3.\nPutting y = 3 in ( i), we get: 3 x = 6 or x = 2.\nHence, x = 2 and y = 3."
+    },
+    {
+      "num": 19,
+      "question": "Find the largest from among 3 46 , 2 and 4.",
+      "solution": "Given surds are of order 4, 2 and 3 respectively. Their L.C.M. is 12.\nChanging each to a surd of order 12, we get :\n()13 1 31 1\n3 4 43 4 12 12 12 6 6 6 6 (6 ) (216) .×== = = =\n()16 1 6 11\n6 26 2 12 12 12 2 2 2 2 (2 ) (64) .×== = = =\n()14 1 41 1\n4 3 34 3 12 12 12 4 4 4 4 (4 ) (256) .×== = = =\nClearly, 1 11\n12 12 12 (256) (216) (64) . >>\n∴ Largest one is 1\n3 12 (256) , 4. i.e."
+    },
+    {
+      "num": 20,
+      "question": "Find the square root of (3 + 5 ). (L.I.C.A.A.O., 2007)",
+      "solution": "5 5 1 513 5 32 24 2 2 22+ = + = ++ × = 225 1 5122 2 22 ++   \n= 251 51.22 22 + =+  "
+    },
+    {
+      "num": 21,
+      "question": "If x = 3+2 2, find the value of \n1x– .\nx",
+      "solution": "211 12 (3 2 2) 2\n(3 2 2)xxx x− =+ −= + + − +\n= (3 2 2) 1(3 2 2) 2\n(3 2 2) (3 2 2)−+ +×−\n+− = (3 2 2) (3 2 2) 2 4.+ + − −=\n∴ 12. x\nx−=\n282 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 22,
+      "question": "If 2x = 3y = 6–z, find the value of \n111++ .xyz",
+      "solution": "Let 2x = 3y = 6–z = k. Then, 1 11–\n2 , 3 and 6 .y xzkk k== =\nNow, 2 × 3 = 6 ⇔ 11 1 11 1\nxy y xz zkkk k k+− −×= ⇔ =\n⇔ 11 1 1110.xy z xyz+= −⇔++="
+    },
+    {
+      "num": 23,
+      "question": "Given t = 332 +4 +2 , determine the value of t3 – 6t2 + 6t – 2. (M.A.T., 2005)",
+      "solution": "t = 33 33242 242 t ++⇒ − =+ ⇒ (t – 2)3 = 3 33( 4 2) +\n⇒ t3 – 8 – 6 t (t – 2) = 4 + 2 + 3 33 38 ( 4 2) +\n⇒ t3 – 8 – 6 t2 + 12 t = 6 + 3 × 2 ( t – 2)\n⇒ t3 – 6t2 + 12 t – 8 = 6 + 6 t – 12 ⇒ t3 – 6t2 + 6t – 2 = 0."
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 3,
+      "question": "Which of the following are equal in value?\nI. 41 II. 14\nIII. 40 IV. 04",
+      "options": [
+        [
+          "a",
+          "I and II"
+        ],
+        [
+          "b",
+          "II and III"
+        ],
+        [
+          "c",
+          "III and IV"
+        ],
+        [
+          "d",
+          "I and IV"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 4,
+      "question": "If 289 = 1\n517 ,x\nthen x =? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "2\n5"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "32"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 5,
+      "question": "(81)4 ÷ (9)5 =? (Agriculture Officers', 2009)",
+      "options": [
+        [
+          "a",
+          "9"
+        ],
+        [
+          "b",
+          "81"
+        ],
+        [
+          "c",
+          "729"
+        ],
+        [
+          "d",
+          "6561"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 6,
+      "question": "The value of 24\n169 18\n3×\n is (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "3\n2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "16\n81"
+        ],
+        [
+          "d",
+          "32\n243 7. [43 × 54] ÷ 45 =? (Bank Recruitment, 2008)"
+        ],
+        [
+          "a",
+          "29.0825"
+        ],
+        [
+          "b",
+          "30.0925"
+        ],
+        [
+          "c",
+          "35.6015"
+        ],
+        [
+          "d",
+          "39.0625"
+        ],
+        [
+          "e",
+          "None of these\n 8. 93 × 62 ÷ 33 =? (L.I.C.A.D.O., 2007)"
+        ],
+        [
+          "a",
+          "948"
+        ],
+        [
+          "b",
+          "972"
+        ],
+        [
+          "c",
+          "984"
+        ],
+        [
+          "d",
+          "1012"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 9,
+      "question": "(19)12 × (19)8 ÷ (19)4 = (19)? (Bank Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "24"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 10,
+      "question": "(64)4 ÷ (8)5 =? (Agriculture Officer’s, 2008)",
+      "options": [
+        [
+          "a",
+          "(8)8"
+        ],
+        [
+          "b",
+          "(8)2"
+        ],
+        [
+          "c",
+          "(8)12"
+        ],
+        [
+          "d",
+          "(8)4"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 11,
+      "question": "(1000)12 ÷ (10)30 =? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "(1000)2"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "100"
+        ],
+        [
+          "d",
+          "(100)2"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 12,
+      "question": "(3)8 × (3)4 =? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "(27)3"
+        ],
+        [
+          "b",
+          "(27)5"
+        ],
+        [
+          "c",
+          "(729)2"
+        ],
+        [
+          "d",
+          "(729)3"
+        ],
+        [
+          "e",
+          "None of these\n 13. 343 49\n216 16 81×\n×× =? (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "5\n\n6"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "6\n\n6"
+        ],
+        [
+          "d",
+          "4"
+        ],
+        [
+          "e",
+          "None of these\n\n 14. 16 32\n9 27 81×\n×× =? (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "92\n3"
+        ],
+        [
+          "b",
+          "1123"
+        ],
+        [
+          "c",
+          "122\n3"
+        ],
+        [
+          "d",
+          "132\n3"
+        ],
+        [
+          "e",
+          "None of these\n 15. 93 × (81)2 ÷ (27)3 = (3)? (Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 16,
+      "question": "(6)4 ÷ (36)3 × 216 = 6(? – 5) (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "7"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 17,
+      "question": "(0.2)2, 1 1\n3 21, (0.01) , (0.008) .100 Of these, which one is\nthe greatest? (P.C.S., 2004)",
+      "options": [
+        [
+          "a",
+          "1\n3 (0.008)"
+        ],
+        [
+          "b",
+          "12\n(0.01)"
+        ],
+        [
+          "c",
+          "(0.2)2"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 18,
+      "question": "Which of the following expressions has the greatest\nvalue?",
+      "options": [
+        [
+          "a",
+          "[(2–1)0]2"
+        ],
+        [
+          "b",
+          "21\n0 2 (4 )− \n\n"
+        ],
+        [
+          "c",
+          "[(2–2)–1]2"
+        ],
+        [
+          "d",
+          "[(2–1)2]2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 19,
+      "question": "(10)24 × (10)– 21 =? (Bank Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "100"
+        ],
+        [
+          "d",
+          "1000"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 20,
+      "question": "The value of 54\n(256) is",
+      "options": [
+        [
+          "a",
+          "512"
+        ],
+        [
+          "b",
+          "984"
+        ],
+        [
+          "c",
+          "1024"
+        ],
+        [
+          "d",
+          "1032"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 21,
+      "question": "The value of 13\n( 8) is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 22,
+      "question": "The value of 45\n243− is",
+      "options": [
+        [
+          "a",
+          "4\n9"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "16\n81"
+        ],
+        [
+          "d",
+          "81\n16 23. The value of 23\n\n216−− is"
+        ],
+        [
+          "a",
+          "36"
+        ],
+        [
+          "b",
+          "– 36"
+        ],
+        [
+          "c",
+          "1\n36"
+        ],
+        [
+          "d",
+          "1\n36−"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 24,
+      "question": "The value of 23\n27−\nlies between (C.D.S., 2002)",
+      "options": [
+        [
+          "a",
+          "0 and 1"
+        ],
+        [
+          "b",
+          "1 and 2"
+        ],
+        [
+          "c",
+          "2 and 3"
+        ],
+        [
+          "d",
+          "3 and 4"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 25,
+      "question": "The value of 3 4 5622 2− is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "53\n2"
+        ],
+        [
+          "d",
+          "25\n 26. 22222 ? = (R.R.B., 2007)"
+        ],
+        [
+          "a",
+          "29\n312"
+        ],
+        [
+          "b",
+          "31"
+        ],
+        [
+          "c",
+          "9\n22"
+        ],
+        [
+          "d",
+          "11"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 27,
+      "question": "The value of 25\n(0.03125)−\nis (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "31.25\n 28. 12\n\n2− is equal to (Section Officer's, 2005)"
+        ],
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "22"
+        ],
+        [
+          "c",
+          "2−"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 29,
+      "question": "Simplified form of 55\n3 355x−\n−\n\n is (S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "1\nx"
+        ],
+        [
+          "b",
+          "x"
+        ],
+        [
+          "c",
+          "x– 5"
+        ],
+        [
+          "d",
+          "x5"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 30,
+      "question": "What will come in place of both the question marks\nin the following question? (Ban k Recruitment, 2010)\n13(?) 5\n(?)=",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "10 2"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "20"
+        ],
+        [
+          "e",
+          "210"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 31,
+      "question": "The value of 1\n0.25 45 (125)× is :",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "55"
+        ],
+        [
+          "d",
+          "25\n284 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 32,
+      "question": "The value of 2 31\n3 451 11\n(256) (216) (32)− −−++ is\n(M.B.A., 2003)",
+      "options": [
+        [
+          "a",
+          "102"
+        ],
+        [
+          "b",
+          "105"
+        ],
+        [
+          "c",
+          "107"
+        ],
+        [
+          "d",
+          "109"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 33,
+      "question": "(2.4 × 103) ÷ (8 × 10– 2) =?",
+      "options": [
+        [
+          "a",
+          "3 × 10 – 5"
+        ],
+        [
+          "b",
+          "3 × 104"
+        ],
+        [
+          "c",
+          "3 × 105"
+        ],
+        [
+          "d",
+          "30\n 34. 24\n33 11?216 27−−  ÷=     "
+        ],
+        [
+          "a",
+          "3\n4"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "4\n9"
+        ],
+        [
+          "d",
+          "1\n\n 35. 2 55\n7 77 (48) (16) (3) ?− −−\n× ×=  (P.C.S., 2008)"
+        ],
+        [
+          "a",
+          "1\n3"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "48"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 36,
+      "question": "If 10x = 1,2 then 10–8x =? (P.C.S., 2008)",
+      "options": [
+        [
+          "a",
+          "1\n256"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "80"
+        ],
+        [
+          "d",
+          "256"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 37,
+      "question": "If 3 6 2133 3,55 5x −− =    then x is equal to\n(S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "– 2"
+        ],
+        [
+          "b",
+          "– 1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "2\n 38. 49 × 49 × 49 × 49 = 7?"
+        ],
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "16"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 39,
+      "question": "The value of (8– 25 – 8– 26) is",
+      "options": [
+        [
+          "a",
+          "7 × 8– 25"
+        ],
+        [
+          "b",
+          "7 × 8– 26"
+        ],
+        [
+          "c",
+          "8 × 8– 26"
+        ],
+        [
+          "d",
+          "None of these\n 40. 4 1\n5 2 (64) ( 32)− −\n−−  =?"
+        ],
+        [
+          "a",
+          "1\n8"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "1\n16"
+        ],
+        [
+          "d",
+          "3"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 41,
+      "question": "If 13\n,xxab\nba−− =    then the value of x is\n(P.C.S., 2009)",
+      "options": [
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "7\n2 42. If 21\n312,\n8n\nn−\n−=  then the value of n is"
+        ],
+        [
+          "a",
+          "– 2"
+        ],
+        [
+          "b",
+          "0"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 43,
+      "question": "If 5a = 3125, then the value of 5(a – 3) is",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "125"
+        ],
+        [
+          "c",
+          "625"
+        ],
+        [
+          "d",
+          "1625"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 44,
+      "question": "If 3\n2 3 2 55 5 5 5 ,a−+×÷ = then the value of a is\n(M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 45,
+      "question": "If 2 64,n= then the value of n is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "12"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 46,
+      "question": "If 52( 3) 9 3 3 3,n×=× then the value of n is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 47,
+      "question": "If 53\n49 3 (27)27,\n3 (81)n××=\n× then the value of n is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 48,
+      "question": "If 198 2.,4 27 3xx −  =      then the value of x is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 49,
+      "question": "If 32 32,x= then x is equal to",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "3\n5"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 50,
+      "question": "If 11\n55 2 8 2,x×= then x is equal to",
+      "options": [
+        [
+          "a",
+          "1\n5"
+        ],
+        [
+          "b",
+          "1\n5−"
+        ],
+        [
+          "c",
+          "2\n5"
+        ],
+        [
+          "d",
+          "2\n5−"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 51,
+      "question": "If 5(x + 3) = 25(3x – 4), then the value of x is",
+      "options": [
+        [
+          "a",
+          "5\n11"
+        ],
+        [
+          "b",
+          "11"
+        ],
+        [
+          "c",
+          "11\n3"
+        ],
+        [
+          "d",
+          "13\n\n 52. 4\n32 2(2 )\n2(2 )n n\nn+\n+− when simplified is (M.B.A., 2011)"
+        ],
+        [
+          "a",
+          "1128n+−"
+        ],
+        [
+          "b",
+          "– 2n + 1"
+        ],
+        [
+          "c",
+          "1 – 2n"
+        ],
+        [
+          "d",
+          "7"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 53,
+      "question": "Simplify 44\n366399; aa  the result is (M.B.A. , 2011)",
+      "options": [
+        [
+          "a",
+          "a4"
+        ],
+        [
+          "b",
+          "a8"
+        ],
+        [
+          "c",
+          "a12"
+        ],
+        [
+          "d",
+          "a16"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 54,
+      "question": "(256)0.16 × (256)0.09 =? (S.S.C., 2004)",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "64"
+        ],
+        [
+          "d",
+          "256.25"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 55,
+      "question": "(0.04)– 1.5 =? (Bank P.O., 2003)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "125"
+        ],
+        [
+          "c",
+          "250"
+        ],
+        [
+          "d",
+          "625"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 56,
+      "question": "(17)3.5 × (17)? = 178 (Bank P.O., 2003)",
+      "options": [
+        [
+          "a",
+          "2.29"
+        ],
+        [
+          "b",
+          "2.75"
+        ],
+        [
+          "c",
+          "4.25"
+        ],
+        [
+          "d",
+          "4.5\n 57. 61.2 × 36? × 302.4 × 251.3 = 305 (Specialist Officers', 2006)"
+        ],
+        [
+          "a",
+          "0.1"
+        ],
+        [
+          "b",
+          "0.7"
+        ],
+        [
+          "c",
+          "1.4"
+        ],
+        [
+          "d",
+          "2.6"
+        ],
+        [
+          "e",
+          "None of these\n 58. 23.6 × 43.6 × 43.6 × (32)2.3 =(32)? (Specialist Officers', 2007)"
+        ],
+        [
+          "a",
+          "5.9"
+        ],
+        [
+          "b",
+          "7.7"
+        ],
+        [
+          "c",
+          "9.5"
+        ],
+        [
+          "d",
+          "13.1"
+        ],
+        [
+          "e",
+          "None of these\n 59. 33.5 × 212 × 422.5 ÷ 22.5 × 73.5 = 21? (Bank P.O., 2006)"
+        ],
+        [
+          "a",
+          "6.5"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "12.5"
+        ],
+        [
+          "e",
+          "None of these\n 60. 80.4 × 41.6 × 21.6 =? (Agriculture Officers', 2009)"
+        ],
+        [
+          "a",
+          "48"
+        ],
+        [
+          "b",
+          "52"
+        ],
+        [
+          "c",
+          "64"
+        ],
+        [
+          "d",
+          "76"
+        ],
+        [
+          "e",
+          "None of these\n 61. 87 × 26 ÷ 82.4 = 8? (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "6.6"
+        ],
+        [
+          "b",
+          "8.6"
+        ],
+        [
+          "c",
+          "9.6"
+        ],
+        [
+          "d",
+          "10.6"
+        ],
+        [
+          "e",
+          "None of these\n 62. 252.7 × 54.2 ÷ 55.4 = 25? (Bank Recruitment, 2010)"
+        ],
+        [
+          "a",
+          "1.6"
+        ],
+        [
+          "b",
+          "1.7"
+        ],
+        [
+          "c",
+          "3.2"
+        ],
+        [
+          "d",
+          "3.6"
+        ],
+        [
+          "e",
+          "None of these\n 63. 82.4 × 23.7 – (16)1.3 = 2? (Bank Recruitment, 2010)"
+        ],
+        [
+          "a",
+          "4.8"
+        ],
+        [
+          "b",
+          "5.7"
+        ],
+        [
+          "c",
+          "5.8"
+        ],
+        [
+          "d",
+          "7.1"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 64,
+      "question": "(0.04)2 ÷ (0.008) × (0.2)6 = (0.2)? (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "9"
+        ],
+        [
+          "e",
+          "None of these 65. (18)3.5 ÷ (27)3.5 × 63.5 = 2? (Bank P.O., 2003)"
+        ],
+        [
+          "a",
+          "3.5"
+        ],
+        [
+          "b",
+          "4.5"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "7"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 66,
+      "question": "(25)7.5 × (5)2.5 ÷ (125)1.5 = 5? (Bank P.O., 2003)",
+      "options": [
+        [
+          "a",
+          "8.5"
+        ],
+        [
+          "b",
+          "13"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "17.5"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 67,
+      "question": "The value of 0.13 0.07\n0.25 0.075 0.2(243) (243)\n(7) (49) (343)×\n×× is (C.B.I., 2003)",
+      "options": [
+        [
+          "a",
+          "3\n7"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "317"
+        ],
+        [
+          "d",
+          "227\n 68. 2\n33 3 (64 27 ) ?xa−−÷=  (R.R.B., 2006)"
+        ],
+        [
+          "a",
+          "9\n16ax"
+        ],
+        [
+          "b",
+          "9\n16ax"
+        ],
+        [
+          "c",
+          "229\n16xa"
+        ],
+        [
+          "d",
+          "22 3\n4xa−−"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 69,
+      "question": "If 2n + 4 – 2n + 2 = 3, then n is equal to",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "– 1"
+        ],
+        [
+          "d",
+          "– 2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 70,
+      "question": "If 2n – 1 + 2n + 1 = 320, then n is equal to",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "7"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 71,
+      "question": "If 3x – 3x – 1 = 18, then the value of xx is",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "27"
+        ],
+        [
+          "d",
+          "216\n 72. 4\n\n( 3)2 222\n22n n\nn+\n−\n+−×+\n× is equal to"
+        ],
+        [
+          "a",
+          "2n + 1"
+        ],
+        [
+          "b",
+          "928n −"
+        ],
+        [
+          "c",
+          "1128n+ −+"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 73,
+      "question": "The value of 34 1\n1 3228\n82xx\nxx++\n+++\n− is",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 74,
+      "question": "The value of 1\n22n n\nnn−\n++−\n+ is",
+      "options": [
+        [
+          "a",
+          "1\n36−"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "1\n13"
+        ],
+        [
+          "d",
+          "5\n\n286 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 75,
+      "question": "If x = 15 2 6 , then x\nx+− is (A.A.O. Exam, 2009)",
+      "options": [
+        [
+          "a",
+          "22"
+        ],
+        [
+          "b",
+          "23"
+        ],
+        [
+          "c",
+          "32+"
+        ],
+        [
+          "d",
+          "32−"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 76,
+      "question": "(4 7 ),+ expressed as a perfect square, is equal to\n(Section Officers', 2005)",
+      "options": [
+        [
+          "a",
+          "2(2 7)+"
+        ],
+        [
+          "b",
+          "271\n22+ "
+        ],
+        [
+          "c",
+          "2 1( 7 1)2+ "
+        ],
+        [
+          "d",
+          "2( 3 4) +\n 77. 8 2 15−  is equal to (C.P.O., 2007)"
+        ],
+        [
+          "a",
+          "35−"
+        ],
+        [
+          "b",
+          "53−"
+        ],
+        [
+          "c",
+          "53−"
+        ],
+        [
+          "d",
+          "53+\n 78. 6 4 3 16 8 3− +−  is equal to (A.A.O. Exam, 2010)"
+        ],
+        [
+          "a",
+          "13−"
+        ],
+        [
+          "b",
+          "31−"
+        ],
+        [
+          "c",
+          "2 (2 3)−"
+        ],
+        [
+          "d",
+          "2 (2 3)+"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 79,
+      "question": "The value of 12\n12 140 8 60 10 841−−\n−−+\nis (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 80,
+      "question": "The value of the expression\n4 15 4 15 12 4 5++ −− − is",
+      "options": [
+        [
+          "a",
+          "an irrational number"
+        ],
+        [
+          "b",
+          "a negative integer"
+        ],
+        [
+          "c",
+          "a natural number"
+        ],
+        [
+          "d",
+          "a non-integer rational number"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 81,
+      "question": "If N = 52 523 2 2,\n51++ −−−\n+ then the value\nof N is (A.A.O. Exam., 2009)",
+      "options": [
+        [
+          "a",
+          "22 1 −"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 83,
+      "question": "If m and n are whole numbers suchthat mn = 121,\nthen the value of ( m – 1)n + 1 is (S.S.C., 2001)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "121"
+        ],
+        [
+          "d",
+          "1000 84. Number of prime factors in 3 21\n5 55 (216) (2500) (300) ××  \nis"
+        ],
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 85,
+      "question": "Number of prime factors in 12 28 16\n12 116 (35) (15)\n(14) (21)××\n× is",
+      "options": [
+        [
+          "a",
+          "56"
+        ],
+        [
+          "b",
+          "66"
+        ],
+        [
+          "c",
+          "112"
+        ],
+        [
+          "d",
+          "None of these\n 86. 1 + (3 + 1) (32 + 1) (34 + 1) (38 + 1) (316 + 1)  \n(332 + 1) is equal to  (Section Officers', 2005)"
+        ],
+        [
+          "a",
+          "6431\n2−"
+        ],
+        [
+          "b",
+          "6431\n2+"
+        ],
+        [
+          "c",
+          "364 – 1"
+        ],
+        [
+          "d",
+          "364 + 1"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 87,
+      "question": "() ()11?\n11nm mnaa−−+=\n++ (M.B.A., 2003; NMAT, 2006)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "am + n"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 88,
+      "question": "If a + b + c = 0, then the value of\n2 22( ) .( ) .( )a bc b ca c ababcxxx− −− is equal to",
+      "options": [
+        [
+          "a",
+          "– 2"
+        ],
+        [
+          "b",
+          "– 1"
+        ],
+        [
+          "c",
+          "0"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 89,
+      "question": "() () () ()\n() ()11\n1?\n1ba ca ab cb\nbc acxx xx\nxx−− −−\n−−+\n++ ++\n+=\n++ (M.B.A., 2003)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "xa – b – c"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 90,
+      "question": "() () ()\n.. ?bca cab abcbca\ncabxxx\nxxx+− +− +−  =    \n(NMAT, 2005; L.I.C., 2003)",
+      "options": [
+        [
+          "a",
+          "xabc"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "xab + bc + ca"
+        ],
+        [
+          "d",
+          "xa + b + c"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 91,
+      "question": "() () ()\n.. ?ab bc caabc\nbcaxxx\nxxx+ ++  =     (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "xabc"
+        ],
+        [
+          "c",
+          "xa + b + c"
+        ],
+        [
+          "d",
+          "1\n 92. 111\n.. ?abcab bc ca\nbcaxxx\nxxx =  "
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "1\nabcx"
+        ],
+        [
+          "c",
+          "1\n()ab bc cax++"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 93,
+      "question": "The expression 11.\n11.ab\nabxxyy\nyyxx +−  \n +−   reduces to",
+      "options": [
+        [
+          "a",
+          "abx\ny−\n"
+        ],
+        [
+          "b",
+          "aby\nx−"
+        ],
+        [
+          "c",
+          "abx\ny+\n"
+        ],
+        [
+          "d",
+          "aby\nx+"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 94,
+      "question": "The value of ()()()111\n..bc ca ab ab bc ca\nca ab bcxxx+++ − −−\n−−− is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "a"
+        ],
+        [
+          "c",
+          "b"
+        ],
+        [
+          "d",
+          "c"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 95,
+      "question": "If 11 1\npq r xyz== and xyz = 1, then the value of\np + q + r would be (M.B.A. 2008)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "a rational number"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 96,
+      "question": "If ax = by = cz and b2 = ac, then y equals",
+      "options": [
+        [
+          "a",
+          "xz\nxz+"
+        ],
+        [
+          "b",
+          "2( )xz\nxz−"
+        ],
+        [
+          "c",
+          "2( )xz\nzx−"
+        ],
+        [
+          "d",
+          "2\n()xz\nxz+"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 97,
+      "question": "If ax = b, by = c and cz = a, then the value of xyz is\n(M.B.A., 2005; R.R.B., 2008)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\nabc"
+        ],
+        [
+          "d",
+          "abc"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 98,
+      "question": "If 2x = 4y = 8z and 1 1 1 24,246 7xyz++ = then the\nvalue of z is",
+      "options": [
+        [
+          "a",
+          "7\n16"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "7\n48"
+        ],
+        [
+          "d",
+          "7"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 99,
+      "question": "Suppose 4a = 5, 5b = 6, 6c = 7, 7d = 8, then the value\nof abcd is (A.A.O. Exam, 2009)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "52"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 100,
+      "question": "If abc = 1, then 11\n11?1\n1ab bc\nca−−\n−+++ ++=+ ++ \n(C.D.S. 2004)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\nab"
+        ],
+        [
+          "d",
+          "ab"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 101,
+      "question": "If a, b, c are real numbers, then the value of\n1 11.. is ab bc ca− −−",
+      "options": [
+        [
+          "a",
+          "abc"
+        ],
+        [
+          "b",
+          "abc"
+        ],
+        [
+          "c",
+          "1\nabc"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 102,
+      "question": "If 3(x – y) = 27 and 3(x + y) = 243, then x is equal to\n(R.R.B., 2003)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 103,
+      "question": "If xy = yx, then x\nyx\ny\n is equal to (M.C.A., 2005)",
+      "options": [
+        [
+          "a",
+          "y\nxx"
+        ],
+        [
+          "b",
+          "1x\nyx−"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "x\nyx"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 104,
+      "question": "If 4x + y = 1 and 4x - y = 4, then the values of x and\ny respectively are",
+      "options": [
+        [
+          "a",
+          "11and22−"
+        ],
+        [
+          "b",
+          "11and22−−"
+        ],
+        [
+          "c",
+          "11and22−"
+        ],
+        [
+          "d",
+          "11and22"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 105,
+      "question": "If 22x – 1 + 4x = 11\n22 2 2,xx−+\n+ then x equals",
+      "options": [
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3\n2"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 106,
+      "question": "If 32x – y = 3x + y = 27 , the value of y is (R.R.B., 2005)",
+      "options": [
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "3\n2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 107,
+      "question": "If 3x = 5y = 45z, then (C.D.S., 2002)",
+      "options": [
+        [
+          "a",
+          "211\nzyx=−"
+        ],
+        [
+          "b",
+          "211\nyxz=−"
+        ],
+        [
+          "c",
+          "211\nxzy=−"
+        ],
+        [
+          "d",
+          "x + y + z = 0"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 109,
+      "question": "What are the values of x and y that satisfy the\nequation 20.7x . 3–1.25 y = 86?27 (C.A.T., 2006)\n288 QUANTITATIVE APTITUDE",
+      "options": [
+        [
+          "a",
+          "x = 2.5, y = 6"
+        ],
+        [
+          "b",
+          "x = 3, y = 5"
+        ],
+        [
+          "c",
+          "x = 3, y = 4"
+        ],
+        [
+          "d",
+          "x = 5, y = 2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 111,
+      "question": "Which of the following is the greatest?\n(Section Officers', 2005)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "33"
+        ],
+        [
+          "c",
+          "44"
+        ],
+        [
+          "d",
+          "66"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 112,
+      "question": "The greatest of 3 6 42, 3, 4, 5 is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "34"
+        ],
+        [
+          "c",
+          "45"
+        ],
+        [
+          "d",
+          "63"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 113,
+      "question": "The largest number in the sequence 11 11\n3 241, 2 , 3 , 4 , ...,nn\nis (I.I.F.T., 2005)",
+      "options": [
+        [
+          "a",
+          "1\n22"
+        ],
+        [
+          "b",
+          "13"
+        ],
+        [
+          "c",
+          "15\n5"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 114,
+      "question": "If x = 5 2 6,+ then ( 1)x\nx− is equal to",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "22"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "23"
+        ]
+      ],
+      "answer": "b"
+    }
+  ],
+  "total_examples_parsed": 23,
+  "total_questions_parsed": 86,
+  "total_answered": 86
+}

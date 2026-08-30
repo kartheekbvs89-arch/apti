@@ -1,0 +1,1976 @@
+{
+  "num": 18,
+  "title": "Time and Distance",
+  "section": "Arithmetical Ability",
+  "theory": "18 Time and Distance\nIMPORTANT FACTS AND FORMULAE\nI. Distance DistanceSpeed , Time , Distance (Speed Time)Time Speed = = =×   \nII. 5km/hr m/sec18xx=×\nIII. 18m/sec = km/hr5xx×\nIV. If the ratio of the speeds of A and B is a : b, then the ratio of the times taken by them to cover the\nsame distance is 11: or : . baab\nV. Suppose a man covers a certain distance at x km / hr and an equal distance at y km / hr. Then, the\naverage speed during the whole journey is 2km/hr.xy\nxy\n+\nVI. Suppose two men are moving in the same direction at u m/s and v m/s respectively, where u > v,\nthen their relative speed = ( u – v) m/s.\nVII. Suppose two men are moving in opposite directions at u m/s and v m/s respectively, then their relative\nspeed = ( u + v) m/s.\nVIII. If two persons A and B start at the same time in opposite directions from two points and after passing\neach other they complete the journeys in a and b hours respectively, then\nA’s speed: B’s speed = :.ba\n562SOLVED EXAMPLES\nEx. 1. A train travels 82.6 km/hr. How many metres will it travel in 15 minutes? (E.S.I.C., 2006)\nSol. Distance travelled in 1 min = 82.6km.60\n\\ Distance travelled in 15 min. = 82.615 km60×  = 20.65 km = (20.65 × 1000) m\n= 20650 m.\nEx. 2. How many minutes does Aditya take to cover a distance of 400 m, if he runs at a speed of 20 km/hr?\nSol. Aditya’s speed = 20 km / hr = ×=5 5020 m/sec m/sec.18 9\n\\ Time taken to cover 400 m 9 12 1400 sec 72 sec 1 min 1 min.50 60 5=× = = =\nEx. 3. A cyclist covers a distance of 750 m in 2 min 30 sec. What is the speed in km / hr of the cyclist?\nSol. Speed 750 18m/sec 5 m/sec 5 km/hr 18 km/hr.150 5  = = =× =     \n[Q 2 min 30 sec = 150 sec]\nEx. 4. A man walked at a speed of 4 km/hr from point A to B and came back from point B to A at the speed of\n6 km/hr. What would be the ratio of the time taken by the man in walking from point A to B to that from\npoint B to A?\nSol. Ratio of speeds = 4 : 6 = 2 : 3.\n\\ Ratio of times taken = 11: 3:2 .23=\nEx. 5. A dog takes 4 leaps for every 5 leaps of a hare but 3 leaps of a dog are equal to 4 leaps of the hare. Compare\ntheir speeds. (M.B.A., 2007)\nSol. Let the distance covered in 1 leap of the dog be x and that covered in 1 leap of the hare be y.\nThen, 4 1634 4 .33xy x y x y= ⇒= ⇒ =\n\\ Ratio of speeds of dog and hare\n= Ratio of distances covered by them in the same time\n= 16 164 : 5 : 5 : 5 16 : 15.33xy yy = ==\nEx. 6. While covering a distance of 24 km , a man noticed that after walking for 1 hour and 40 minutes , the distance\ncovered by him was 5\n7 of the remaining distance. What was his speed in metres per second?\nSol. Let the speed be x km / hr.\nThen, distance covered in 1 hr. 40 min. i.e., 251 hrs km.33x=\nRemaining distance 524 km.3x =−\n\\ 355 52437xx =−  ⇔ 72 5 557 72 537 3x xxx−= ⇔ =−\n⇔ 12x = 72 ⇔ x = 6.\nHence, speed 5 526 km/hr 6 m/sec m/sec 1 m/sec.18 3 3= =× = = \nEx. 7. A trip to a destination is made in the following way : 900 km by train at an average speed of 60 km/hr,\n3000 km by plane at an average speed of 500 km/hr, 400 km by boat at an average speed of 25 km/hr, 15\nkm by taxi at an average speed of 45 km/hr. What is the average speed for the entire journey? (I.A.S., 2008)\nSol. Total distance travelled = (900 + 3000 + 400 + 15) km = 4315 km.\nTotal time taken = 900 3000 400 15hr60 500 25 45+ ++ \n= 1 1 11215 6 16 hr = 37 hr = hr.3 33++ +\n\\ Average speed for the whole journey\n= 3 654315 km/hr = 115 km/hr.112 112× \nEx. 8. Peter can cover a certain distance in 1 hr. 24 min. by covering two-third of the distance at 4 kmph and the\nrest at 5 kmph. Find the total distance.\nSol. Let the total distance be x km. Then,\n77 337 42 6.4 5 5 6 15 5xxxxxx + =⇔ + =⇔ = ⇔=\n\\ Total distance = 6 km.\n564 QUANTITATIVE APTITUDE\nEx. 9. One-third of a certain journey was covered at the speed of 20 km/hr, one-fourth at 30 km/hr and the rest\nat the speed of 50 km/hr. Find the average speed per hour for the whole journey. (A.A.O. Exam., 2009)\nSol. Let the total distance be x km. Then,\nDistance covered at 20 km/hr = km;3x Distance covered at 30 km/hr = km;4x\nDistance covered at 50 km/hr = 5– km = km.3 4 12xx xx +   \nTotal time taken = ( /3) ( /4) (5 /12)hrs20 30 50xx x++\n= 4hrs = hrs = hrs.60 120 120 120 30xx x x x++ \n\\ Average speed for the whole journey = 30km/hr xx× = 30 km/hr.\nEx. 10. A man travelled from the village to the post-office at the rate of 25 kmph and walked back at the rate of\n4 kmph. If the whole journey took 5 hours 48 minutes , find the distance of the post-office from the\nvillage.\nSol. Average speed 2 25 4 2 200km/hr km/hr km/hr.25 4 29xy\nxy   ××== =  ++  \nDistance travelled in 5 hours 48 minutes, i.e., 4 200 295 hrs km = 40 km.5 29 5=×\n\\ Distance of the post-office from the village = = 4020 km.2\nEx. 11. An aeroplane flies along the four sides of a square at the speeds of 100, 200, 300 and 400 km/hr. Find the\naverage speed of the plane around the field. (P.C.S., 2009)\nSol. Let each side of the square be x km and let the average speed of the plane around the field be y km/hr.\nThen, 100 200 300 400xxxx+++ = 4 25 4\n1200x xx\nyy⇔= ⇔ y = 1200 4192.25× = \n\\ Average speed = 192 km/hr.\nEx. 12. A fast train takes 3 hours less than a slow train for a journey of 600 km. If the speed of the slow train is\n10 km/hr less than that of the fast train, then find the speeds of the two trains. (M.A.T., 2006)\nSol. Let the speed of the fast train be x km/hr.\nThe, speed of the slow train = ( x – 10) km/hr.\n\\ 600 600–( – 10)xx = 3 ⇔ 600 x – 600 ( x – 10) = 3 x (x – 10)\n⇔ x2 – 10 x – 2000 = 0 ⇔ x2 – 50 x + 40 x – 2000 = 0\n⇔ x(x – 50) + 40 ( x – 50) = 0 ⇔ (x – 50) ( x + 40) = 0 ⇔ x = 50.\nHence, speed of fast train = 50 km/hr and speed of slow train = 40 km/hr.\nEx. 13. By walking at 3\n4 of his usual speed, a man reaches his office 20 minutes later than his usual time. Find\nthe usual time taken by him to reach his office. (S.S.C., 2010)\nSol. New speed = 3\n4 of usual speed.\n\\ New time taken = 4\n3 of usual time.\nSo, 4of the usual time – (usual time)3 = 20 min\n⇒ 1\n3 of the usual time = 20 min ⇒ Usual time = 60 min = 1 hr.\nEx. 14. A person reaches his destination 40 minutes late if his speed is 3 km/hr, and reaches 30 minutes before time\nif his speed is 4 km/hr. Find the distance of his destination from his starting point. (S.S.C., 2007)\nSol. Let the required distance be x km.\nDifference in the times taken at two speeds = 70 min = 7\n6 hr.\n\\ 7– 4 – 3 14 14.346xxxx x =⇔ = ⇔=\nHence, the required distance is 14 km.\nEx. 15. A carriage driving in a fog passed a man who was walking at the rate of 3 kmph in the same direction.\nHe could see the carriage for 4 minutes and it was visible to him upto a distance of 100 m. What was the\nspeed of the carriage?\nSol. Let the speed of the carriage be x kmph. Then, relative speed = ( x – 3) kmph.\nDistance covered in 4 min i.e., 1\n15 hr at relative speed = 1100 m km.10=\n\\ (x – 3) = 1 3 39 115 3 4 .10 2 2 2 2x × =⇔= +==\nHence, speed of the carriage = 142 kmph.\nEx. 16. A train after travelling 150 km meets with an accident and then proceeds at 3\n5 of its former speed and\narrives at its destination 8 hours late. Had the accident occurred 360 km further, it would have reached the\ndestination 4 hours late. What is the total distance travelled by the train? (M.A.T., 2007)\nSol. Let the original speed of the train be x km/hr.\nThen, 360 360 600 360 240– 4 – 4 4 60.3\n5xx xx xx=⇔ =⇔ =⇔=\n\nLet the total distance travelled by the train be y km.\nThen, ( – 150) ( – 150) 150 5–8 –83 60 60 2 36 60605yy yy + =⇔ + =×    ⇔ 2x = 1740 ⇔ x = 870.\nHence, required distance = 870 km.\nEx. 17. A ship 77 km from the shore, springs a leak which admits 124 tonnes of water in 152 minutes. 92 tonnes\nof water would sink it. But the pumps can throw out 12 tonnes of water per hour. Find the average rate of\nsailing so that the ship may just reach the shore as it begins to sink.\nSo\n...",
+  "formulas": [
+    "I. Distance DistanceSpeed , Time , Distance (Speed Time)Time Speed = = =×   ",
+    "II. 5km/hr m/sec18xx=×",
+    "III. 18m/sec = km/hr5xx×",
+    "then their relative speed = ( u – v) m/s.",
+    "speed = ( u + v) m/s.",
+    "A’s speed: B’s speed = :.ba",
+    "\\ Distance travelled in 15 min. = 82.615 km60×  = 20.65 km = (20.65 × 1000) m",
+    "= 20650 m.",
+    "\\ Time taken to cover 400 m 9 12 1400 sec 72 sec 1 min 1 min.50 60 5=× = = =",
+    "[Q 2 min 30 sec = 150 sec]",
+    "\\ Ratio of times taken = 11: 3:2 .23=",
+    "Then, 4 1634 4 .33xy x y x y= ⇒= ⇒ =",
+    "= Ratio of distances covered by them in the same time",
+    "= 16 164 : 5 : 5 : 5 16 : 15.33xy yy = ==",
+    "Then, distance covered in 1 hr. 40 min. i.e., 251 hrs km.33x=",
+    "Remaining distance 524 km.3x =−",
+    "\\ 355 52437xx =−  ⇔ 72 5 557 72 537 3x xxx−= ⇔ =−",
+    "⇔ 12x = 72 ⇔ x = 6.",
+    "Total time taken = 900 3000 400 15hr60 500 25 45+ ++ ",
+    "= 1 1 11215 6 16 hr = 37 hr = hr.3 33++ +",
+    "= 3 654315 km/hr = 115 km/hr.112 112× ",
+    "77 337 42 6.4 5 5 6 15 5xxxxxx + =⇔ + =⇔ = ⇔=",
+    "\\ Total distance = 6 km.",
+    "Distance covered at 20 km/hr = km;3x Distance covered at 30 km/hr = km;4x",
+    "Distance covered at 50 km/hr = 5– km = km.3 4 12xx xx +   ",
+    "Total time taken = ( /3) ( /4) (5 /12)hrs20 30 50xx x++",
+    "= 4hrs = hrs = hrs.60 120 120 120 30xx x x x++ ",
+    "\\ Average speed for the whole journey = 30km/hr xx× = 30 km/hr.",
+    "xy   ××== =  ++  ",
+    "Distance travelled in 5 hours 48 minutes, i.e., 4 200 295 hrs km = 40 km.5 29 5=×"
+  ],
+  "solved_examples": [],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "A speed of 30.6 km/hr is the same as (R.R.B., 2008)",
+      "options": [
+        [
+          "a",
+          "5.1 m/sec"
+        ],
+        [
+          "b",
+          "8.5 m/sec"
+        ],
+        [
+          "c",
+          "110.16 m/sec"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 2,
+      "question": "A man riding his bicycle covers 150 metres in 25\nseconds. What is his speed in km per hour?\n(S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "20"
+        ],
+        [
+          "b",
+          "21.6"
+        ],
+        [
+          "c",
+          "23"
+        ],
+        [
+          "d",
+          "25"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 3,
+      "question": "A bus covers a distance of 2924 km in 43 hours.\nWhat is the speed of the bus? (Bank Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "60 km/hr"
+        ],
+        [
+          "b",
+          "68 km/hr"
+        ],
+        [
+          "c",
+          "72 km/hr"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 4,
+      "question": "A is travelling at 72 km per hour on a highway while\nB is travelling at a speed of 25 metres per second.\nWhat is the difference in their speeds in metres per\nsecond? (Campus Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "11 m/sec2"
+        ],
+        [
+          "b",
+          "2 m/sec"
+        ],
+        [
+          "c",
+          "3 m/sec"
+        ],
+        [
+          "d",
+          "5 m/sec"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 5,
+      "question": "A motorist travelled between two towns, which are\n65 km apart, in 2 hours and 10 minutes. Find the\nspeed in metres per minute. (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "200"
+        ],
+        [
+          "b",
+          "500"
+        ],
+        [
+          "c",
+          "600"
+        ],
+        [
+          "d",
+          "700"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 6,
+      "question": "In track meets both 100 yards and 100 metres are\nused as distances. By how many metres is 100 metres\nlonger than 100 yards?",
+      "options": [
+        [
+          "a",
+          "0.0856 m"
+        ],
+        [
+          "b",
+          "0.856 m"
+        ],
+        [
+          "c",
+          "1 m"
+        ],
+        [
+          "d",
+          "8.56 m"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 7,
+      "question": "Which of the following trains is the fastest?",
+      "options": [
+        [
+          "a",
+          "25 m/sec"
+        ],
+        [
+          "b",
+          "1500 m/min"
+        ],
+        [
+          "c",
+          "90 km/hr"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 8,
+      "question": "A person crosses a 600 m long street in 5 minutes.\nWhat is his speed in km per hour?",
+      "options": [
+        [
+          "a",
+          "3.6"
+        ],
+        [
+          "b",
+          "7.2"
+        ],
+        [
+          "c",
+          "8.4"
+        ],
+        [
+          "d",
+          "10  9. A car covers a distance of 432 km at the speed of \n48 km/hr. In how many hours will the car cover \nthis distance?  (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "6 hours"
+        ],
+        [
+          "b",
+          "7 hours"
+        ],
+        [
+          "c",
+          "9 hours"
+        ],
+        [
+          "d",
+          "12 hours"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 10,
+      "question": "A man covered a distance of 180 km in 4 hours\non a bike. How much distance will be cover on a\nbicycle in 8 hours if he rides the bicycle at one-sixth\nthe speed of the bike? (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "54 km"
+        ],
+        [
+          "b",
+          "60 km"
+        ],
+        [
+          "c",
+          "72 km"
+        ],
+        [
+          "d",
+          "84 km"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 11,
+      "question": "The ratio of the speeds of a car, a train and a bus is\n5 : 9 : 4. The average speed of the car, the bus and\nthe train is 72 km/hr. What is the average speed of\nthe car and the train together? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "78 km/hr"
+        ],
+        [
+          "b",
+          "82 km/hr"
+        ],
+        [
+          "c",
+          "84 km/hr"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 12,
+      "question": "Car A travels at the speed of 65 km/hr and reaches\nits destination in 8 hours. Car B travels at the speed\nof 70 km/hr and reaches its destination in 4 hours.\nWhat is the ratio of the distance covered by car A\nand car B respectively? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "7 : 11"
+        ],
+        [
+          "b",
+          "13 : 7"
+        ],
+        [
+          "c",
+          "7 : 13"
+        ],
+        [
+          "d",
+          "11 : 7"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 13,
+      "question": "The average speed of a bus is one-third of the speed\nof a train. The train covers 1125 km in 15 hours. How\nmuch distance will the bus cover in 36 minutes?\n(Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "12 km"
+        ],
+        [
+          "b",
+          "18 km"
+        ],
+        [
+          "c",
+          "21 km"
+        ],
+        [
+          "d",
+          "75 km"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 14,
+      "question": "The mileage of a motorbike A and a motorbike B\nis 42 km per litre and 52 km per litre respectively.\nMotorbike A covered 294 km and motorbike B covered\n208 km. If the cost of 1 litre of petrol is ` 48, how\nmuch amount would be spent on petrol to cover\nthe total distance by both the motor bikes together?\n(Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "` 480"
+        ],
+        [
+          "b",
+          "` 528"
+        ],
+        [
+          "c",
+          "` 576"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 15,
+      "question": "A train leaves Delhi at 4.10 P.M. and reaches Aligarh\nat 7.25 P.M. The average speed of the train is 40\nkm/hr. What is the distance from Delhi to Aligarh?\n(R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "120 km"
+        ],
+        [
+          "b",
+          "130 km"
+        ],
+        [
+          "c",
+          "135 km"
+        ],
+        [
+          "d",
+          "140 km"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 16,
+      "question": "A is 10 miles west of B. C is 30 miles north of B. D\nis 20 miles east of C. What is the distance from A\nto D? (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "10 miles"
+        ],
+        [
+          "b",
+          "30 miles"
+        ],
+        [
+          "c",
+          "10 10 miles"
+        ],
+        [
+          "d",
+          "10 13 miles"
+        ],
+        [
+          "e",
+          "30 2  miles"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 17,
+      "question": "A plane flying north at 500 mph passes over a city\nat 12 noon. A plane flying east at the same altitude\npasses over the same city at 12 : 30 P.M. The plane\nis flying east at 400 mph. To the nearest hundred\nmiles, how far apart are the two planes at 2 P.M.?",
+      "options": [
+        [
+          "a",
+          "600 miles"
+        ],
+        [
+          "b",
+          "1000 miles"
+        ],
+        [
+          "c",
+          "1100 miles"
+        ],
+        [
+          "d",
+          "1200 miles"
+        ],
+        [
+          "e",
+          "1300 miles"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 18,
+      "question": "A train travels at the speed of 65 km/hr and halts\nat 8 junctions for a certain time. It covers a distance\nof 1300 km in 1 day (24 hours). How long does the\ntrain stop at each junction, if it halts for the same\nperiod of time at all the junctions? (Bank P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "20 minutes"
+        ],
+        [
+          "b",
+          "30 minutes"
+        ],
+        [
+          "c",
+          "40 minutes"
+        ],
+        [
+          "d",
+          "60 minutes"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 21,
+      "question": "Akash leaves home for school which is 12 km from\nhis house. After the school, he goes to his club which\nis 7 km from his school. If his house, school and club\nall fall in a line, then what is the minimum distance\nhe has to travel to get back home?",
+      "options": [
+        [
+          "a",
+          "5 km"
+        ],
+        [
+          "b",
+          "7 km"
+        ],
+        [
+          "c",
+          "12 km"
+        ],
+        [
+          "d",
+          "17 km"
+        ],
+        [
+          "e",
+          "19 km"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 22,
+      "question": "A train covers a distance of 1193 km3 in 144 hours\nwith one stoppage of 10 minutes, two of 5 minutes\nand one of 3 minutes on the way. The average speed\nof the train is",
+      "options": [
+        [
+          "a",
+          "48 km/hr"
+        ],
+        [
+          "b",
+          "50 km/hr"
+        ],
+        [
+          "c",
+          "55 km/hr"
+        ],
+        [
+          "d",
+          "60 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 23,
+      "question": "Deepa rides her bike at an average speed of 30\nkm/hr and reaches her destination in 6 hours.\nHema covers the same distance in 4 hours. If\nDeepa increases her average speed by 10 km/\nhr and Hema increases her average speed by\n5 km/hr, what would be the difference in their time\ntaken to reach the destination?",
+      "options": [
+        [
+          "a",
+          "40 minutes"
+        ],
+        [
+          "b",
+          "45 minutes"
+        ],
+        [
+          "c",
+          "54 minutes"
+        ],
+        [
+          "d",
+          "1 hour"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 24,
+      "question": "A monkey climbing up a pole ascends 6 metres and\nslips 3 metres in alternate minutes. If the pole is 60\nmetres high, how long will it take the monkey to\nreach the top? (Campus Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "31 min"
+        ],
+        [
+          "b",
+          "33 min"
+        ],
+        [
+          "c",
+          "35 min"
+        ],
+        [
+          "d",
+          "37 min"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 25,
+      "question": "An aeroplane flies twice as fast as a train which\ncovers 60 miles in 80 minutes. What distance will\nthe aeroplane cover in 20 minutes? (E.S.I.C., 2006)",
+      "options": [
+        [
+          "a",
+          "30 miles"
+        ],
+        [
+          "b",
+          "35 miles"
+        ],
+        [
+          "c",
+          "40 miles"
+        ],
+        [
+          "d",
+          "50 miles"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 26,
+      "question": "A boy is running at a speed of p kmph to cover a\ndistance of 1 km. But, due to the slippery ground,\nhis speed is reduced by q kmph ( p > q). If he takes\nr hours to cover the distance, then (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "1–pqr="
+        ],
+        [
+          "b",
+          "r = p – q"
+        ],
+        [
+          "c",
+          "1pqr=+"
+        ],
+        [
+          "d",
+          "r = p + q \n570 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 27,
+      "question": "Ravi can walk a certain distance in 40 days when\nhe rests 9 hours a day. How long will he take to\nwalk twice the distance, twice as fast and rest twice\nas long each day? (A.A.O. Exam, 2010)",
+      "options": [
+        [
+          "a",
+          "40 days"
+        ],
+        [
+          "b",
+          "50 days"
+        ],
+        [
+          "c",
+          "80 days"
+        ],
+        [
+          "d",
+          "100 days"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 28,
+      "question": "A car is driven at the speed of 100 km/hr and stops\nfor 10 minutes at the end of every 150 km. To cover\na distance of 1000 km, it will take",
+      "options": [
+        [
+          "a",
+          "9 hours"
+        ],
+        [
+          "b",
+          "10 hours"
+        ],
+        [
+          "c",
+          "11 hours"
+        ],
+        [
+          "d",
+          "12 hours"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 29,
+      "question": "A man takes 50 minutes to cover a certain distance\nat a speed of 6 km/hr. If he walks with a speed of\n10 km/hr, he covers the same distance in",
+      "options": [
+        [
+          "a",
+          "10 minutes"
+        ],
+        [
+          "b",
+          "20 minutes"
+        ],
+        [
+          "c",
+          "30 minutes"
+        ],
+        [
+          "d",
+          "40 minutes"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 30,
+      "question": "A truck covers a distance of 550 metres in 1 minute\nwhereas a bus covers a distance of 33 kms in 45\nminutes. The ratio of their speeds is",
+      "options": [
+        [
+          "a",
+          "3 : 4"
+        ],
+        [
+          "b",
+          "4 : 3"
+        ],
+        [
+          "c",
+          "3 : 5"
+        ],
+        [
+          "d",
+          "50 : 3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 31,
+      "question": "The ratio between the speeds of two trains is 7 : 8.\nIf the second train runs 400 kms in 4 hours, then\nthe speed of the first train is",
+      "options": [
+        [
+          "a",
+          "70 km/hr"
+        ],
+        [
+          "b",
+          "75 km/hr"
+        ],
+        [
+          "c",
+          "84 km/hr"
+        ],
+        [
+          "d",
+          "87.5 km/hr"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 32,
+      "question": "A train travels at an average of 50 miles per hour\nfor 122 hours and then trav els at a speed of 70 miles\nper hour for 112 hours. How far did the train travel\nin the entire 4 hours?",
+      "options": [
+        [
+          "a",
+          "120 miles"
+        ],
+        [
+          "b",
+          "150 miles"
+        ],
+        [
+          "c",
+          "200 miles"
+        ],
+        [
+          "d",
+          "230 miles"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 33,
+      "question": "A man in a train notices that he can count 21\ntelephone posts in one minute. If they are known to\nbe 50 metres apart, then at what speed is the train\ntravelling?",
+      "options": [
+        [
+          "a",
+          "55 km/hr"
+        ],
+        [
+          "b",
+          "57 km/hr"
+        ],
+        [
+          "c",
+          "60 km/hr"
+        ],
+        [
+          "d",
+          "63 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 34,
+      "question": "Sound is said to travel in air at about 1100 feet per\nsecond. A man hears the axe striking the tree, 11\nseconds after he sees it strike the tree. How far is\nthe man from the wood chopper? (M.B.A., 2002)",
+      "options": [
+        [
+          "a",
+          "2197 ft"
+        ],
+        [
+          "b",
+          "2420 ft"
+        ],
+        [
+          "c",
+          "2500 ft"
+        ],
+        [
+          "d",
+          "2629 ft"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 35,
+      "question": "An express train travelled at an average speed of\n100 km/hr, stopping for 3 minutes after every 75 km. How long did it take to reach its destination\n600 km from the starting point? (M.A.T., 2003)",
+      "options": [
+        [
+          "a",
+          "6 hrs 21 min"
+        ],
+        [
+          "b",
+          "6 hrs 24 min"
+        ],
+        [
+          "c",
+          "6 hrs 27 min"
+        ],
+        [
+          "d",
+          "6 hrs 30 min"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 36,
+      "question": "A certain distance is covered by a cyclist at a certain\nspeed. If a jogger covers half the distance in double\nthe time, the ratio of the speed of the jogger to that\nof the cyclist is :",
+      "options": [
+        [
+          "a",
+          "1 : 2"
+        ],
+        [
+          "b",
+          "2 : 1"
+        ],
+        [
+          "c",
+          "1 : 4"
+        ],
+        [
+          "d",
+          "4 : 1"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 37,
+      "question": "A motor car starts with the speed of 70 km/hr with\nits speed increasing every two hours by 10 kmph.\nIn how many hours will it cover 345 kms?",
+      "options": [
+        [
+          "a",
+          "12 hrs4"
+        ],
+        [
+          "b",
+          "4 hrs 5 min"
+        ],
+        [
+          "c",
+          "142 hrs"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 38,
+      "question": "A bus moving at a speed of 24 m/s begins to slow\nat a rate of 3 m/s each second. How far does it go\nbefore stopping? (N.D.A., 2007)",
+      "options": [
+        [
+          "a",
+          "48 m"
+        ],
+        [
+          "b",
+          "60 m"
+        ],
+        [
+          "c",
+          "72 m"
+        ],
+        [
+          "d",
+          "96 m"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 39,
+      "question": "A boy goes three equal distances, each of length x\nkm, with a speed of y km/hr, 3\n5y km/hr and\n2km/hr5y respectively. If the total time taken is\n1 hour, then x : y is equal to",
+      "options": [
+        [
+          "a",
+          "6 : 13"
+        ],
+        [
+          "b",
+          "6 : 23"
+        ],
+        [
+          "c",
+          "6 : 31"
+        ],
+        [
+          "d",
+          "6 : 37"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 40,
+      "question": "A long distance runner runs 9 laps of a 400 metres\ntrack everyday. His timings (in min) for four\nconsecutive days are 88, 96, 89 and 87 respectively.\nOn an average, how many metres/minute does the\nrunner cover? (M.A.T., 2008)",
+      "options": [
+        [
+          "a",
+          "17.78"
+        ],
+        [
+          "b",
+          "40"
+        ],
+        [
+          "c",
+          "90"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 41,
+      "question": "An express train travelled at an average speed of\n100 kmph, stopping for 3 minutes after 75 km. A\nlocal train travelled at a speed of 50 kmph, stopping\nfor 1 minute after every 25 km. If the trains began\ntravelling at the same time, how many kilometres did\nthe local train travel in the time it took the express\ntrain to travel 600 km? (M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "287.5 km"
+        ],
+        [
+          "b",
+          "307.5 km"
+        ],
+        [
+          "c",
+          "325 km"
+        ],
+        [
+          "d",
+          "396 km"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 42,
+      "question": "A car starts running with the initial speed of 40 kmph,\nwith its speed increasing every hour by 5 kmph.\nHow many hours will it take to cover a distance of\n385 km? (M.A.T., 2007)",
+      "options": [
+        [
+          "a",
+          "7 hours"
+        ],
+        [
+          "b",
+          "182 hours"
+        ],
+        [
+          "c",
+          "9 hours"
+        ],
+        [
+          "d",
+          "19 hours2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 43,
+      "question": "The speed of a car increases by 2 kms after every one\nhour. If the distance travelled in the first one hour\nwas 35 kms, what was the total distance travelled\nin 12 hours?",
+      "options": [
+        [
+          "a",
+          "456 kms"
+        ],
+        [
+          "b",
+          "482 kms"
+        ],
+        [
+          "c",
+          "552 kms"
+        ],
+        [
+          "d",
+          "556 kms"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 44,
+      "question": "A bus started its journey from Ramgarh and reached\nDevgarh in 44 minutes at its average speed of 50\nkm/hr. If the average speed of the bus is increased\nby 5 km/hr, how much time will it take to cover\nthe same distance? (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "31 min"
+        ],
+        [
+          "b",
+          "36 min"
+        ],
+        [
+          "c",
+          "38 min"
+        ],
+        [
+          "d",
+          "40 min"
+        ],
+        [
+          "e",
+          "49 min"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 45,
+      "question": "The speeds of three cars are in the ratio 2 : 3 : 4.\nThe ratio of the times taken by these cars to travel\nthe same distance is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "2 : 3 : 4"
+        ],
+        [
+          "b",
+          "4 : 3 : 2"
+        ],
+        [
+          "c",
+          "4 : 3 : 6"
+        ],
+        [
+          "d",
+          "6 : 4 : 3"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 46,
+      "question": "The speeds of A and B are in the ratio 3 : 4. A takes\n20 minutes more than B to reach a destination. In\nwhat time does A reach the destination? (S.S.C. , 2007)",
+      "options": [
+        [
+          "a",
+          "11 hours3"
+        ],
+        [
+          "b",
+          "21 hours3"
+        ],
+        [
+          "c",
+          "2 hours"
+        ],
+        [
+          "d",
+          "22 hours3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 47,
+      "question": "The speed of electric train is 25% more than that\nof steam engine train. What is the time taken by\nan electric train to cover a distance which a steam\nengine takes 4 hours 25 minutes to cover?\n(P.C.S., 2004)",
+      "options": [
+        [
+          "a",
+          "13 hr10"
+        ],
+        [
+          "b",
+          "11315 hr"
+        ],
+        [
+          "c",
+          "11312 hr"
+        ],
+        [
+          "d",
+          "83 hr15"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 50,
+      "question": "Anna left for city A from city B at 5.20 a.m. She\ntravelled at the speed of 80 km/hr for 2 hours\n15 minutes. After that the speed was reduced to\n60 km/hr. If the distance between two cities is 350\nkms, at what time did Anna reach city A?",
+      "options": [
+        [
+          "a",
+          "9.20 a.m."
+        ],
+        [
+          "b",
+          "9.25 a.m."
+        ],
+        [
+          "c",
+          "9.35 a.m."
+        ],
+        [
+          "d",
+          "10.05 a.m."
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 51,
+      "question": "An aeroplane covers a certain distance at a speed\nof 240 kmph in 5 hours. To cover the same distance\nin 213 hours, it must travel at a speed of",
+      "options": [
+        [
+          "a",
+          "300 kmph"
+        ],
+        [
+          "b",
+          "360 kmph"
+        ],
+        [
+          "c",
+          "600 kmph"
+        ],
+        [
+          "d",
+          "720 kmph"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 52,
+      "question": "A salesman travels a distance of 50 km in 2 hours\nand 30 minutes. How much faster, in kilometres per\nhour, on an average, must he travel to make such\na trip in 5\n6 hour less time? (Hotel Management, 2002)",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "20"
+        ],
+        [
+          "c",
+          "30"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 53,
+      "question": "A person has to cover a distance of 6 km in 45\nminutes. If he covers one-half of the distance in\ntwo-thirds of the total time; to cover the remaining\ndistance in the remaining time, his speed (in km/\nhr) must be",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "15"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 54,
+      "question": "A man performs 3\n5 of the total journey by rail, 7\nby bus and the remaining 6.5 km on foot. His total\njourney is",
+      "options": [
+        [
+          "a",
+          "65 km"
+        ],
+        [
+          "b",
+          "100 km"
+        ],
+        [
+          "c",
+          "120 km"
+        ],
+        [
+          "d",
+          "130 km"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 55,
+      "question": "A person wishes to reach his destination 90 km away\nin 3 hours but for the first half of the journey his\nspeed was 20 km/hr. His average speed for the rest\nof the journey should be (P.C.S., 2008)",
+      "options": [
+        [
+          "a",
+          "40 km/hr"
+        ],
+        [
+          "b",
+          "0.75 km/min"
+        ],
+        [
+          "c",
+          "1 km/min"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 56,
+      "question": "A train is scheduled to cover the distance between\ntwo stations 46 km apart in one hour. If it travels 25\nkm at a speed of 40 km/hr, find the speed for the\nremaining journey to complete it in the scheduled\ntime. (M.A.T., 2009)\n572 QUANTITATIVE APTITUDE",
+      "options": [
+        [
+          "a",
+          "36 km/hr"
+        ],
+        [
+          "b",
+          "46 km/hr"
+        ],
+        [
+          "c",
+          "56 km/hr"
+        ],
+        [
+          "d",
+          "66 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 57,
+      "question": "How long must a driver take to drive the final 70\nmiles of a trip if he wants to average 50 miles an\nhour for the entire trip and during the first part of\nthe trip he drove 50 miles in 112 hours?\n(M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "54 min"
+        ],
+        [
+          "b",
+          "1 hour"
+        ],
+        [
+          "c",
+          "66 min"
+        ],
+        [
+          "d",
+          "70 min"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 58,
+      "question": "A can complete a journey in 10 hours. He travels\nfirst half of the journey at the rate of 21 km/hr and\nsecond half at the rate of 24 km/hr. Find the total\njourney in km.",
+      "options": [
+        [
+          "a",
+          "220 km"
+        ],
+        [
+          "b",
+          "224 km"
+        ],
+        [
+          "c",
+          "230 km"
+        ],
+        [
+          "d",
+          "234 km"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 59,
+      "question": "A motorcyclist completes a certain journey in 5 hours.\nHe covers one-third distance at 60 km/hr and the\nrest at 80 km/hr. The length of the journey is",
+      "options": [
+        [
+          "a",
+          "180 km"
+        ],
+        [
+          "b",
+          "240 km"
+        ],
+        [
+          "c",
+          "300 km"
+        ],
+        [
+          "d",
+          "360 km"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 60,
+      "question": "A person travels equal distances with speeds of\n3 km/hr, 4 km/hr and 5 km/hr and takes a total\ntime of 47 minutes. The total distance (in km) is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 61,
+      "question": "A person travels 285 km in 6 hours in two stages.\nIn the first part of the journey, he travels by bus at\nthe speed of 40 km per hour. In the second part of\nthe journey, he travels by train at the speed of 55\nkm per hour. How much distance did he travel by\ntrain? (M.A.T., 2007)",
+      "options": [
+        [
+          "a",
+          "145 km"
+        ],
+        [
+          "b",
+          "165 km"
+        ],
+        [
+          "c",
+          "185 km"
+        ],
+        [
+          "d",
+          "205 km"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 62,
+      "question": "A is faster than B. A and B each walk 24 km. The\nsum of their speeds is 7 km/hr and the sum of times\ntaken by them is 14 hours. Then, A’s speed is equal\nto",
+      "options": [
+        [
+          "a",
+          "3 km/hr"
+        ],
+        [
+          "b",
+          "4 km/hr"
+        ],
+        [
+          "c",
+          "5 km/hr"
+        ],
+        [
+          "d",
+          "7 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 63,
+      "question": "A person travels from P to Q at a speed of 40 kmph\nand returns by increasing his speed by 50%. What\nis his average speed for both the trips? (M.B.A., 2003)",
+      "options": [
+        [
+          "a",
+          "36 kmph"
+        ],
+        [
+          "b",
+          "45 kmph"
+        ],
+        [
+          "c",
+          "48 kmph"
+        ],
+        [
+          "d",
+          "50 kmph"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 64,
+      "question": "An aeroplane flies from place A to place B at the\nspeed of 500 km/hr. On the return journey, its speed\nis 700 km/hr. The average speed of the aeroplane\nfor the entire journey is (P.C.S. 2009)",
+      "options": [
+        [
+          "a",
+          "2566 km/hr3"
+        ],
+        [
+          "b",
+          "15833 km/hr"
+        ],
+        [
+          "c",
+          "2583 km/hr3"
+        ],
+        [
+          "d",
+          "600 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 65,
+      "question": "A car covers a distance from Town I to Town II at\nthe speed of 56 km/hr and from Town II to Town\nI at the speed of 53 km/hr. What is the average\nspeed of the car? (Bank Recruitment, 2007)",
+      "options": [
+        [
+          "a",
+          "53.5 km/hr"
+        ],
+        [
+          "b",
+          "54 km/hr"
+        ],
+        [
+          "c",
+          "55 km/hr"
+        ],
+        [
+          "d",
+          "55.5 km/hr"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 66,
+      "question": "A man can walk uphill at the rate of 122 km/hr\nand downhill at the rate of 134km/hr. If the total\ntime required to walk a certain distance up the hill\nand return to the starting point was 4 hr 36 min,\nthen what was the distance walked up the hill by\nthe man? (C.D.S., 2005)",
+      "options": [
+        [
+          "a",
+          "4 km"
+        ],
+        [
+          "b",
+          "14 km2"
+        ],
+        [
+          "c",
+          "152 km"
+        ],
+        [
+          "d",
+          "16 km2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 67,
+      "question": "A man drives 150 km to the seashore in 3 hours 20\nmin. He returns from the shore to the starting point\nin 4 hours 10 min. Let r be the average rate for the\nentire trip. Then the average rate for the trip going\nexceeds r, in kilometres per hour, by (M.B.A., 2010)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "142"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 68,
+      "question": "The average speed of a train in the onward journey\nis 25% more than that in the return journey. The\ntrain halts for one hour on reaching the destination.\nThe total time taken for the complete to and fro\njourney is 17 hours, covering a distance of 800 km.\nThe speed of the train in the onward journey is",
+      "options": [
+        [
+          "a",
+          "45 km/hr"
+        ],
+        [
+          "b",
+          "47.5 km/hr"
+        ],
+        [
+          "c",
+          "52 km/hr"
+        ],
+        [
+          "d",
+          "56.25 km/hr"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 69,
+      "question": "I started on my bicycle at 7 a.m. to reach a certain\nplace. After going a certain distance, my bicycle went\nout of order. Consequently, I rested for 35 minutes\nand came back to my house walking all the way.\nI reached my house at 1 p.m. If my cycling speed\nis 10 kmph and my walking speed is 1 kmph, then\non my bicycle I covered a distance of",
+      "options": [
+        [
+          "a",
+          "614 km66"
+        ],
+        [
+          "b",
+          "413 km9"
+        ],
+        [
+          "c",
+          "314 km8"
+        ],
+        [
+          "d",
+          "1015 km21"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 70,
+      "question": "A, B and C are on a trip by a car. A drives during\nthe first hour at an average speed of 50 km/hr. B\ndrives during the next 2 hours at an average speed of\n48 km/hr. C drives for the next 3 hours at an average\nspeed of 52 km/hr. They reached their destination\nafter exactly 6 hours. Their mean speed was :",
+      "options": [
+        [
+          "a",
+          "50 km/hr"
+        ],
+        [
+          "b",
+          "150 km/hr3"
+        ],
+        [
+          "c",
+          "1513 km/hr"
+        ],
+        [
+          "d",
+          "52 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 71,
+      "question": "A car covers the first 39 kms of its journey in 45\nminutes and covers the remaining 25 km in 35\nminutes. What is the average speed of the car?\n(Bank P.O., 2007)",
+      "options": [
+        [
+          "a",
+          "40 km/hr"
+        ],
+        [
+          "b",
+          "48 km/hr"
+        ],
+        [
+          "c",
+          "49 km/hr"
+        ],
+        [
+          "d",
+          "64 km/hr"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 72,
+      "question": "A train travels at a speed of 30 km/hr for 12 minutes\nand at a speed of 45 km/hr for the next 8 minutes.\nThe average speed of the train for this journey is\n(S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "30 km/hr"
+        ],
+        [
+          "b",
+          "36 km/hr"
+        ],
+        [
+          "c",
+          "37.5 km/hr"
+        ],
+        [
+          "d",
+          "48 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 73,
+      "question": "A man on tour travels 160 km by car at 64 km/\nhr and another 160 km by bus at 80 km/hr. The\naverage speed for the whole journey is\n(L.I.C.A.D.O., 2008)",
+      "options": [
+        [
+          "a",
+          "35.55 km/hr"
+        ],
+        [
+          "b",
+          "36 km/hr"
+        ],
+        [
+          "c",
+          "71.11 km/hr"
+        ],
+        [
+          "d",
+          "71 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 74,
+      "question": "A boy rides his bicycle 10 km at an average speed\nof 12 km/hr and again travels 12 km at an average\nspeed of 10 km/hr. His average speed for the entire\ntrip is approximately (M.B.A., 2008)",
+      "options": [
+        [
+          "a",
+          "10.4 km/hr"
+        ],
+        [
+          "b",
+          "10.8 km/hr"
+        ],
+        [
+          "c",
+          "11 km/hr"
+        ],
+        [
+          "d",
+          "12.2 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 75,
+      "question": "A man travels 600 km by train at 80 km/hr, 800\nkm by ship at 40 km/hr, 500 km by aeroplane at\n400 km/hr and 100 km by car at 50 km/hr. What\nis the average speed for the entire distance?\n(Teachers’ Exam., 2009)",
+      "options": [
+        [
+          "a",
+          "60 km/hr"
+        ],
+        [
+          "b",
+          "560 km/hr123"
+        ],
+        [
+          "c",
+          "62 km/hr"
+        ],
+        [
+          "d",
+          "565123 km/hr"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 76,
+      "question": "A cyclist rides 24 km at 16 kmph and further 36\nkm at 15 kmph. Find his average speed for the\njourney. (R.R.B., 2008)",
+      "options": [
+        [
+          "a",
+          "15.38 kmph"
+        ],
+        [
+          "b",
+          "15.5 kmph"
+        ],
+        [
+          "c",
+          "16 kmph"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 77,
+      "question": "A person travels three equal distances at a speed of\nx km/hr, y km/hr and z km/hr respectively. What\nis the average speed for the whole journey?\n(S.C.C., 2007)",
+      "options": [
+        [
+          "a",
+          "3( )xyz\nxy yz zx++"
+        ],
+        [
+          "b",
+          "()xyz\nxy yz zx++"
+        ],
+        [
+          "c",
+          "()xy yz zx\nxyz++"
+        ],
+        [
+          "d",
+          "3\n()xyz\nxy yz zx++"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 78,
+      "question": "A car travels the first one-third of a certain distance\nwith a speed of 10 km/hr, the next one-third distance\nwith a speed of 20 km/hr, and the last one-third\ndistance with a speed of 60 km/hr. The average\nspeed of the car for the whole journey is",
+      "options": [
+        [
+          "a",
+          "18 km/hr"
+        ],
+        [
+          "b",
+          "24 km/hr"
+        ],
+        [
+          "c",
+          "30 km/hr"
+        ],
+        [
+          "d",
+          "36 km/hr"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 79,
+      "question": "A motorist covers a distance of 39 km in 45 minutes\nby moving at a speed of x kmph for the first 15 min-\nutes, then moving at double the speed for the next\n20 minutes and then again moving at his original\nspeed for the rest of the journey. Then, x is equal to :",
+      "options": [
+        [
+          "a",
+          "31.2"
+        ],
+        [
+          "b",
+          "36"
+        ],
+        [
+          "c",
+          "40"
+        ],
+        [
+          "d",
+          "52"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 80,
+      "question": "Mary jogs 9 km at a speed of 6 km per hour. At\nwhat speed would she need to jog during the next\n1.5 hours to have an average of 9 km per hour for\nthe entire jogging session?",
+      "options": [
+        [
+          "a",
+          "9 kmph"
+        ],
+        [
+          "b",
+          "10 kmph"
+        ],
+        [
+          "c",
+          "12 kmph"
+        ],
+        [
+          "d",
+          "14 kmph"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 81,
+      "question": "A family, planning a weekend trip, decides to spend\nnot more than a total of 8 hours driving. By leaving\nearly in the morning, they can average 40 miles per\nhour on the way to their destination. Due to the\nheavy Sunday traffic, they average only 30 miles\nper hour on the return trip. What is the farthest\ndistance from home they can plan to go?\n(Campus Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "120 miles or less"
+        ],
+        [
+          "b",
+          "Between 120 and 140 miles"
+        ],
+        [
+          "c",
+          "140 miles"
+        ],
+        [
+          "d",
+          "Between 140 and 160 miles"
+        ],
+        [
+          "e",
+          "160 miles or more"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 82,
+      "question": "A car travelling with 5\n7 of its actual speed covers\n42 km in 1 hr 40 min 48 sec. Find the actual speed\nof the car. (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "617 km/hr7"
+        ],
+        [
+          "b",
+          "25 km/hr"
+        ],
+        [
+          "c",
+          "30 km/hr"
+        ],
+        [
+          "d",
+          "35 km/hr"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 83,
+      "question": "A train running at 7\n11 of its own speed reached a\nplace in 22 hours. How much time could be saved\nif the train would have run at its own speed?",
+      "options": [
+        [
+          "a",
+          "7 hours"
+        ],
+        [
+          "b",
+          "8 hours"
+        ],
+        [
+          "c",
+          "14 hours"
+        ],
+        [
+          "d",
+          "16 hours\n574 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 84,
+      "question": "A man can reach a certain place in 30 hours. If he\nreduces his speed by 1th,15he goes 10 km less in\nthat time. Find his speed. (S.S.C., 2002)",
+      "options": [
+        [
+          "a",
+          "4 km/hr"
+        ],
+        [
+          "b",
+          "5 km/hr"
+        ],
+        [
+          "c",
+          "15 km/hr2"
+        ],
+        [
+          "d",
+          "6 km/hr"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 85,
+      "question": "Walking 6\n7th of his usual speed, a man is 12 minutes\ntoo late. The usual time taken by him to cover that\ndistance is",
+      "options": [
+        [
+          "a",
+          "1 hour"
+        ],
+        [
+          "b",
+          "1 hr 12 min"
+        ],
+        [
+          "c",
+          "1 hr 15 min"
+        ],
+        [
+          "d",
+          "1 hr 20 min"
+        ]
+      ],
+      "answer": "b"
+    }
+  ],
+  "total_examples_parsed": 0,
+  "total_questions_parsed": 171,
+  "total_answered": 171
+}

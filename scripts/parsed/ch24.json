@@ -1,0 +1,2089 @@
+{
+  "num": 24,
+  "title": "Area",
+  "section": "Arithmetical Ability",
+  "theory": "FUNDAMENTAL CONCEPTS\nI. Results on Triangles:\n1. Sum of the angles of a triangle is 180°.\n2. The sum of any two sides of a triangle is greater than the third side.\n3. Pythagoras’ Theorem: In a right-angled triangle,\n(Hypotenuse)2 = (Base)2 + (Height)2\n4. The line joining the mid-point of a side of a triangle to the opposite vertex is called the median.\n5. The point where the three medians of a triangle meet, is called centroid. The centroid divides each of\nthe medians in the ratio 2 : 1.\n6. In an isosceles triangle, the altitude from the vertex bisects the base.\n7. The median of a triangle divides it into two triangles of the same area.\n8. The line joining the mid-points of any two sides of a triangle is parallel to the third side and equal to\nhalf of it.\n9. The four triangles formed by joining the mid-points of the sides of a given triangle are equal in area,\neach equal to one-fourth of the given triangle.\n10. The ratio of the areas of two similar triangles is equal to the ratio of the squares of their\n(i) corresponding sides (ii) corresponding altitudes\nII. Results on Quadrilaterals:\n1. The diagonals of a parallelogram bisect each other.\n2. Each diagonal of a parallelogram divides it into two triangles of the same area.\n3. The diagonals of a rectangle are equal and bisect each other.\n4. The diagonals of a square are equal and bisect each other at right angles.\n5. The diagonals of a rhombus are unequal and bisect each other at right angles.\n6. A parallelogram and a rectangle on the same base and between the same parallels are equal in area.\n7. Of all the parallelograms of given sides, the parallelogram which is a rectangle has the greatest area.\n8. The line joining the mid-points of the non-parallel sides of a trapezium is parallel to each of the parallel\nsides and equal to half of their sum.\n9. The line joining the mid-points of the diagonals of a trapezium is parallel to each of the parallel sides\nand equal to half of their difference.\nIMPORTANT FORMULAE\nI. 1. Area of a rectangle = (Length × Breadth).\n∴ Length =   =   Area Areaand BreathBreadth Lengdth\n2. Perimeter of a rectangle = 2 (Length + Breadth).\nII. Area of a square = (side)2 = 2 1(diagonal) .2\nIII. Area of 4 walls of a room = 2 (Length + Breadth) × Height.\nIV. 1. Area of a triangle = 1Base Height.2××\n2. Area of a triangle = (–) (–) (–) ,s sasbsc 24 Area\nwhere a, b, c are the sides of the triangle and s = 1()2abc++\n3. Area of an equilateral triangle = 2 3(side) .4×\n4. Area of a triangle = 1sin ,2ab θ where a and b are the lengths of any two sides of the triangle and q is\nthe angle between them.\n5. Radius of incircle of an equilateral triangle of side a = .\n23a\n6. Radius of circumcircle of an equilateral triangle of side a = .\n3a\n7. Radius of incircle of a triangle of area D and semi-perimeter s = .s∆\n8. Radius of circumcircle of a triangle = Product of sides.4∆\nV. 1. Area of a parallelogram = (Base × Height).\n2. Area of a rhombus = 1(Product of diagonals).2×\n3. Area of a trapezium = 1(sum of parallel sides) × (distance between them)2×\nVI. 1. Area of a circle = pR2, where R is the radius\n2. Circumference of a circle = 2 pR\n3. Length of an arc = πθ2,360R where q is the central angle\n4. Area of a sector = πθ×21(arc length ) = .2 360RR\nVII. 1. Area of a semi-circle = 2\n.2Rπ\n2. Circumference of semi-circle = pR.\n3. Perimeter of a semi-circle = pR + 2R.\nVIII. 1. Area of a regular polygon of N sides, with a as the length of each side = 2\n.1804 tanaN\nN\n2. Area of a regular hexagon of side a = 2 33.2a\n3. Area of a regular pentagon of side a = 1.72 a2.\n4. The area enclosed between the circumcircle and incircle of a regular polygon of side a = 2\n.4aπ",
+  "formulas": [
+    "(Hypotenuse)2 = (Base)2 + (Height)2",
+    "I. 1. Area of a rectangle = (Length × Breadth).",
+    "2. Perimeter of a rectangle = 2 (Length + Breadth).",
+    "II. Area of a square = (side)2 = 2 1(diagonal) .2",
+    "III. Area of 4 walls of a room = 2 (Length + Breadth) × Height.",
+    "IV. 1. Area of a triangle = 1Base Height.2××",
+    "2. Area of a triangle = (–) (–) (–) ,s sasbsc 24 Area",
+    "where a, b, c are the sides of the triangle and s = 1()2abc++",
+    "3. Area of an equilateral triangle = 2 3(side) .4×",
+    "4. Area of a triangle = 1sin ,2ab θ where a and b are the lengths of any two sides of the triangle and q is",
+    "5. Radius of incircle of an equilateral triangle of side a = .",
+    "6. Radius of circumcircle of an equilateral triangle of side a = .",
+    "7. Radius of incircle of a triangle of area D and semi-perimeter s = .s∆",
+    "8. Radius of circumcircle of a triangle = Product of sides.4∆",
+    "V. 1. Area of a parallelogram = (Base × Height).",
+    "2. Area of a rhombus = 1(Product of diagonals).2×",
+    "3. Area of a trapezium = 1(sum of parallel sides) × (distance between them)2×",
+    "VI. 1. Area of a circle = pR2, where R is the radius",
+    "2. Circumference of a circle = 2 pR",
+    "3. Length of an arc = πθ2,360R where q is the central angle",
+    "4. Area of a sector = πθ×21(arc length ) = .2 360RR",
+    "VII. 1. Area of a semi-circle = 2",
+    "2. Circumference of semi-circle = pR.",
+    "3. Perimeter of a semi-circle = pR + 2R.",
+    "VIII. 1. Area of a regular polygon of N sides, with a as the length of each side = 2",
+    "2. Area of a regular hexagon of side a = 2 33.2a",
+    "3. Area of a regular pentagon of side a = 1.72 a2.",
+    "4. The area enclosed between the circumcircle and incircle of a regular polygon of side a = 2"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Find the maximum distance between two points on the perimeter of a rectangular garden whose length and\nbreadth are 100 m and 50 m. (Hotel Management, 2007 )",
+      "solution": "Clearly, the two points which are maximum distance apart are the end-points of a diagonal.\n∴ Reqd. distance = Length of the diagonal = +22(100) (50) m\n= += 1000 2500 m 12500 m\n= =× = 50 5 m (50 2.236) 111.8 m.\n690 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 2,
+      "question": "One side of a rectangular field is 15 m and one of its diagonals is 17 m. Find the area of the field.",
+      "solution": "Other side = = ==22(17) – (15) 289 – 225 64 8 m.\n∴ Area = (15 × 8) m2 = 120 m2."
+    },
+    {
+      "num": 3,
+      "question": "A lawn is in the form of a rectangle having its sides in the ratio 2 : 3. The area of the lawn is 1\n6 hectares.\nFind the length and breadth of the lawn.",
+      "solution": "Let length = 2x metres and breadth = 3x metres.\nNow, area =   ×=    22 1 50001000 m m .63\nSo, 2 x × 3x = ⇔ = ⇔= 2 5000 2500 50.3 93xx\n∴ Length = = = ==× = 100 1 502 m 33 m and Breadth 3 3 m 50 m.33 3 xx"
+    },
+    {
+      "num": 4,
+      "question": "Find the cost of carpeting a room 13 m long and 9 m broad with a carpet 75 cm wide at the rate of ` 12.40\nper square metre. (M.B.A., 2011 )",
+      "solution": "Area of the carpet = Area of the room = (13 × 9) m2 = 117 m2.\nLength of the carpet =   =× =     Area 4117 m 156 m.Width 3\n∴ Cost of carpeting = ` (156 × 12.40) = ` 1934.40."
+    },
+    {
+      "num": 5,
+      "question": "The length of a rectangle is twice its breadth. If its length is decreased by 5 cm and breadth is increased by\n5 cm , the area of the rectangle is increased by 75 sq. cm. Find the length of the rectangle.",
+      "solution": "Let breadth = x. Then, length = 2x. Then,\n(2x – 5) ( x + 5) – 2 x × x = 75 ⇔ 5x – 25 = 75 ⇔ x = 20.\n∴ Length of the rectangle = 20 cm."
+    },
+    {
+      "num": 6,
+      "question": "A rectangular carpet has an area of 120 sq. metres and a perimeter of 46 metres. Find the length of its\ndiagonal. (L.I.C. A.A.O., 2007 )",
+      "solution": "Let the length and breadth of the rectangle be l and b metres respectively.\nThen, 2 ( l + b) = 46 ⇒ l + b = 23 ⇒ b = (23 – l).\nAnd, lb = 120 ⇒ l(23 – l) = 120 ⇒ 23l – l2 = 120 ⇒ l2 –23l + 120 = 0\n⇒ l2 – 15 l – 8l + 120 = 0\n⇒ l (l –15) – 8 ( l – 15) = 0\n⇒ (l – 15) ( l – 8) = 0 ⇒ l = 15.\nSo, l = 15 and b = 8.\n∴ Length of diagonal = += +22 22(15) 8 m lb = = 289 m 17 m."
+    },
+    {
+      "num": 7,
+      "question": "The length of a rectangle is increased by 30%. By what percent would the breadth have to be decreased to\nmaintain the same area? (M.B.A., 2008 )",
+      "solution": "Let the length and breadth of the rectangle be l and b units respectively.\nThen, area of rectangle = ( lb) sq. units.\nNew length = 160% of l = 8units.5l\nDesired breadth = ==\nArea 5units.8 New length 8\n5lb b\nl\nDecrease in breadth = 53– units = units.88bbb\n∴ Decrease% = ×× = = 3 1 75100 % % 37.5%.\n82b\nb"
+    },
+    {
+      "num": 8,
+      "question": "In measuring the sides of a rectangular plot, one side is taken 5% in excess and the other 6% in deficit. Find\nthe error percent in area calculated, of the plot. (M.A.T., 2010 )",
+      "solution": "Let the length and breadth of the rectangle be l and b units respectively.\nThen, correct area = ( lb) sq. units.\nCalculated area =   ×=     105 94 987sq. units.100 100 1000l b lb\nError in measurement =   =     987 13– sq. units sq.units.1000 1000lblb lb\n∴ Error% = ×× = 13 1100 % 1.3%.1000lb\nlb"
+    },
+    {
+      "num": 9,
+      "question": "Instead of walking along two adjacent sides of a rectangular field, a boy took a shor-cut along the diagonal\nof the field and saved a distance equal to half of the longer side. Find the ratio of the shorter side of the\nrectangle to the longer side. (M.B.A., 2011 )",
+      "solution": "Let the length of the longer side of the field be l and that of the shorter side be b.\nThen, diagonal = +22. lb\n∴ + +=⇒ += +22 22 1( )–22ll b lb l lb b\n⇒ + =+2222lblb ⇒ 4(l2 + b2) = l2 + 4b2 + 4lb\n⇒ 3l2 = 4lb ⇒ 3l = 4b ⇒ =3.4b\nl\nHence, required ratio = 3 : 4."
+    },
+    {
+      "num": 10,
+      "question": "Two perpendicular cross roads of equal width run through the middle of a rectangular field of length 80 m\nand breadth 60 m. If the area of the cross roads is 675 m2, find the width of the roads.",
+      "solution": "Let ABCD and EFGH denote the cross roads, each of width x metres.\nThen, area of the cross-roads\n= area of rectangle ABCD + area of rectangle\nEFGH – area of square IJKL\n= (80 x + 60 x – x2) = 140 x – x2.\n∴ 140 x – x2 = 675 ⇒ x2 – 140 x + 675 = 0\n⇒ x2 – 135 x + 5x – 675 = 0 ⇒ x(x – 135) – 5( x – 135) = 0\n⇒ (x – 135) ( x – 5) = 0 ⇒ x = 5. [Q x ≠ 135]\nSo, width of road = 5m."
+    },
+    {
+      "num": 11,
+      "question": "A rectangular grassy plot 110 m by 65 m has a gravel path 2.5 m wide all round it on the inside. Find the\ncost of gravelling the path at 80 paise per sq. metre.",
+      "solution": "Area of the plot = (110 × 65) m2 = 7150 m2.\nArea of the plot excluding the path = [(110 – 5) × (65 – 5)] m2 = 6300 m2.\n∴ Area of the path = (7150 – 6300) m2 = 850 m2.\nCost of gravelling the path = ×= 80850 680.100``\n692 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 12,
+      "question": "The diagonal of a rectangular field is 15 m and its area is 108 sq. m. What will be the total expenditure\nin fencing the field at the rate of ` 5 per metre?",
+      "solution": "Let the length and breadth of the rectangle be l and b metres respectively.\nThen, +22lb = 15 and lb = 108 ⇒ l2 + b2 = 225 and lb = 108\n⇒ (l + b)2 = (l2 + b2) + 2 lb = 225 + 216 = 441\n⇒ l + b = 441 = 21.\n∴ Perimeter of the field = 2 ( l + b) = (2 × 21) m = 42 m.\nHence, cost of fencing = ` (42 × 5) = ` 210."
+    },
+    {
+      "num": 13,
+      "question": "The perimeters of two squares are 40 cm and 32 cm. Find the perimeter of a third square whose area is equal\nto the difference of the areas of the two squares.",
+      "solution": "Side of first square = = 40cm 10 cm;4 Side of second square = 32cm = 8 cm.4\nArea of third square = [(10)2 – (8)2] cm2 = (100 – 64) cm2 = 36 cm2.\nSide of third square = = 36 cm 6 cm.\n∴ Required perimeter = (6 × 4) cm = 24 cm."
+    },
+    {
+      "num": 14,
+      "question": "The length of a rectangle R is 10% more than the side of a square S. The width of the rectangle R is 10%\nless than the side of the square S. What is the ratio of the area of R to that of S?",
+      "solution": "Let each side of the square S be x units.\nThen, length of rectangle R = 11110% of units.10xx=\nAnd, width of rectangle R = 990% of units.10xx=\n∴ Ratio of areas of R and S = 2 11 9:10 10xxx×  = =2\n2 99: 99 : 100.100xx"
+    },
+    {
+      "num": 15,
+      "question": "Find the largest size of a bamboo that can be placed in a square of area 100 sq. m. (P.C.S., 2009 )",
+      "solution": "Side of the square = 100 m 10 m. =\nLargest size of bamboo = Length of diagonal of the square\n= 10 2 m. = (10 × 1.414) m = 14.14 m."
+    },
+    {
+      "num": 16,
+      "question": "A rectangular courtyard, 3.78 m long and 5.25 m broad, is to be paved exactly with square tiles, all of the\nsame size. Find the least number of square tiles covered. (M.A.T., 2007 )",
+      "solution": "Area of the room = (378 × 525) cm2.\nSize of largest square tile = H.C.F. of 378 cm and 525 cm = 21 cm.\nArea of 1 tile = (21 × 21) cm2.\n∴ Number of tiles required = 378 525450.21 21× =× "
+    },
+    {
+      "num": 17,
+      "question": "Find the area of a square , one of whose diagonals is 3.8 m long.",
+      "solution": "Area of the square = 2 22 11(diagonal) 3.8 3.8 m 7.22 m .22× =×× = "
+    },
+    {
+      "num": 18,
+      "question": "The diagonals of two squares are in the ratio of 2 : 5. Find the ratio of their areas. (Section Officers’, 2003 )",
+      "solution": "Let the diagonals of the squares be 2 x and 5 x respectively.\n∴ Ratio of their areas = 2 22 2 11(2 ) : (5 ) 4 : 25 4 : 25.22x x xx× ×= ="
+    },
+    {
+      "num": 19,
+      "question": "If each side of a square is increased by 25% , find the percentage change in its area.",
+      "solution": "Let each side of the square be a. Then, area = a2.\nNew side = == 2 2125 5 5 25. New area = .100 4 4 16aa a a\nIncrease in area = 22\n2 25 9.16 16aaa−= \n∴ Increase% = 2\n291100 % 56.25%.16a\na×× = "
+    },
+    {
+      "num": 20,
+      "question": "If the diagonal of a square is decreased by 15%, find the percentage decrease in its area.",
+      "solution": "Let the length of the diagonal of the square be x. Then, area = 2\n.2x\nNew diagonal = 85% of x = 17.20x\nNew area = 2 21 17 289.2 20 800xx×=\nDecrease in area = 22 2289 111–.2 800 800xx x= \n∴ Decrease% = 2\n2111 2100 % 27.75%.800x\nx×× = "
+    },
+    {
+      "num": 21,
+      "question": "A square park is surrounded by a path of uniform width 2 metres all around it. The area\nof the path is 288 sq. metres. Find the perimeter of the park. (R.R.B., 2009 )",
+      "solution": "Let the length of each side of the square park be x metres.\nThen, area of the path = [( x + 4)2 – x2] m2 = (16 + 8 x) m2.\n16 + 8 x = 288 ⇒ 8x = 272 ⇒ x = 34 m.\n∴ Perimeter of the park = (4 × 34) m = 136 m."
+    },
+    {
+      "num": 22,
+      "question": "If the side of a square is increased by 8 cm, its area increases by 120 sq. cm. Find the side of the square.",
+      "solution": "Let the length of a side of the square be x cm. Then,\n( x + 8)2 – x2 = 120 ⇒ 64 + 16 x = 120 ⇒ 16x = 56 ⇒ x = 56 73.5 cm.16 2==\nHence, side of square = 3.5 cm."
+    },
+    {
+      "num": 23,
+      "question": "If the length of a certain rectangle is decreased by 4 cm and the width is increased by 3 cm , a square with\nthe same area as the original rectangle would result. Find the perimeter of the original rectangle.",
+      "solution": "Let x and y be the length and breadth of the rectangle respectively.\nThen, x – 4 = y + 3 or x – y = 7 ...(i)\nArea of the rectangle = xy; Area of the square = (x – 4) ( y + 3)\n∴ (x – 4) ( y + 3) = xy ⇔ 3x – 4y = 12 ...(ii)\nSolving ( i) and ( ii), we get x = 16 and y = 9.\n∴ Perimeter of the rectangle = 2 (x + y) = [2 (16 + 9)] cm = 50 cm."
+    },
+    {
+      "num": 24,
+      "question": "The dimensions of a room are 12.5 metres by 9 metres by 7 metres. There are 2 doors and 4 windows in the\nroom; each door measures 2.5 metres by 1.2 metres and each window 1.5 metres by 1 metre. Find the cost\nof painting the walls at ` 36.50 per square metre. (M.A.T., 2006 )",
+      "solution": "Area of 4 walls = 2( l + b) × h = 2[(12.5 + 9) × 7] m2 = 301 m2.\nArea of 2 doors and 4 windows = [2(2.5 × 1.2) + 4 (1.5 × 1)] m2 = 12 m2.\nArea to be painted = (301 – 12) m2 = 289 m2.\n∴ Cost of painting = ` (289 × 36.50) = ` 10548.50."
+    },
+    {
+      "num": 25,
+      "question": "A room is half as long again as it is broad. The cost of carpeting the room at ` 5 per sq. m is ` 270 and\nthe cost of papering the four walls at ` 10 per m2 is ` 1720. If a door and 2 windows occupy 8 sq. m, find\nthe dimensions of the room.",
+      "solution": "Let breadth = x metres, length = 3\n2x metres, height = H metres.\n694 QUANTITATIVE APTITUDE\nArea of the floor = 2 22\n2Total cost of carpeting 270m m 54 m .5 Rate/m ==   \n∴ 2 3254 54 36 6.23xxx x× =⇔= × =⇔ = \nSo, breadth = 6 m and length = 36 m 9 m.2×=\nNow, papered area = 22 1720m 172 m .10= \nArea of 1 door and 2 windows = 8 m2.\nTotal area of 4 walls = (172 + 8) m2 = 180 m2.\n∴ 2 (9 + 6) × H = 180 ⇔ H = 1806 m.30= "
+    },
+    {
+      "num": 26,
+      "question": "The readings in a field book are as given below:\nTo B (in metres )\n24 to E 48\n24 12 to D\n12 6 to C\nFrom A\nCalculate the area.",
+      "solution": "The field may be drawn as shown in the adjoining figure.\nWe have:\nAB = 96 m, AF = BF = 48 m, AG = 24 m,\nAH = 12 m, CH = 6 m,\nDG = 12 m, EF = 24 m.\nArea of the field = ar ( DBFE) + ar (DAFE ) + ar (DAHC ) + ar (DBGD ) + ar (trap. CDGH )\n= 111\n222BF EF AF EF AH CH××+ × ×× × × +× × +× + ×11()22BG GD GD CH GH\n= 2 111 1148 24 48 24 12 6 72 12 (12 6) 12 m222 22× × +× × +× × +× × +× + ×\n= (576 + 576 + 36 + 432 + 108) m2 = 1728 m2."
+    },
+    {
+      "num": 27,
+      "question": "Find the area of a triangle whose sides measure 15 cm, 16 cm and 17 cm.",
+      "solution": "Let a = 15 cm, b = 16 cm and c = 17 cm. Then, s = 1( ) 24.2abc++ =\n∴ (s – a) = 9 cm, ( s – b) = 8 cm and ( s – c) = 7 cm.\nArea = = ××× =22( – ) ( – ) ( – ) 24 9 8 7 cm 24 21 cm .s sasbsc"
+    },
+    {
+      "num": 28,
+      "question": "Find the area of a right–angled triangle with hypotenuse 65 cm and one side 25 cm.",
+      "solution": "Other side = 22(65) – (25) cm = 3600 cm 60 cm. =\n∴ Area of the triangle = 1product of sides containing the right angle2×\n= 2 160 25 cm 750 cm.2×× ="
+    },
+    {
+      "num": 29,
+      "question": "The base of a triangular field is three times its altitude. If the cost of cultivating the field at ` 24.68 per\nhectare be ` 333.18 , find its base and height.",
+      "solution": "Area of the field = Total cost 333.18hectares 13.5 hectaresRate 24.68==\n= (13.5 × 10000) m2 = 135000 m2.\nLet altitude = x metres and base = 3x metres.\n2 1Then, 3 135000 90000 300.2xx x x × ×= ⇔ = ⇔ =\n∴ Base = 900 m and Altitude = 300 m."
+    },
+    {
+      "num": 30,
+      "question": "The cost of fencing an equilateral triangular park and a square park is the same. If the area of the triangular\npark is 2m, 16 3 find the length of the diagonal of the diagonal of the square park. (Hotel Management, 2010 )",
+      "solution": "Let the length of each side of the triangular park be a cm.\nThen, =2316 34a ⇒ a2 = 64 ⇒ a = 8 m.\nPerimeter of the square park = Perimeter of the triangular park = (3 × 8) m = 24 m.\nSide of the square park = = 24cm 6 m.4\n∴ Length of diagonal of the square park = 6 2 m."
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 3,
+      "question": "The area of a rectangular field is 2100 sq. metres. If\nthe field is 60 metres long, what is its perimeter?\n(Bank Recruitment, 2007 )",
+      "options": [
+        [
+          "a",
+          "180 m"
+        ],
+        [
+          "b",
+          "210 m"
+        ],
+        [
+          "c",
+          "240 m"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 4,
+      "question": "The length of a rectangle is 18 cm and its breadth\nis 10 cm. When the length is increased to 25 cm,\nwhat will be the breadth of the rectangle if the area\nremains the same?",
+      "options": [
+        [
+          "a",
+          "7 cm"
+        ],
+        [
+          "b",
+          "7.1 cm"
+        ],
+        [
+          "c",
+          "7.2 cm"
+        ],
+        [
+          "d",
+          "7.3 cm"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 5,
+      "question": "A rectangular plot measuring 90 metres by 50 metres\nis to be enclosed by wire fencing. If the poles of the\nfence are kept 5 metres apart, how many poles will\nbe needed?",
+      "options": [
+        [
+          "a",
+          "55"
+        ],
+        [
+          "b",
+          "56"
+        ],
+        [
+          "c",
+          "57"
+        ],
+        [
+          "d",
+          "58"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 6,
+      "question": "The length of a rectangular plot is 60% more than\nits breadth. If the difference between the length and\nthe breadth of that rectangle is 24 cm, what is the\narea of that rectangle ?",
+      "options": [
+        [
+          "a",
+          "2400 sq. cm"
+        ],
+        [
+          "b",
+          "2480 sq. cm"
+        ],
+        [
+          "c",
+          "2560 sq. cm"
+        ],
+        [
+          "d",
+          "Data inadequate"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 7,
+      "question": "A rectangular parking space is marked out by painting\nthree of its sides. If the length of the unpainted side is 9\nfeet, and the sum of the lengths of the painted sides is\n37 feet, then what is the area of the parking space\nin square feet?",
+      "options": [
+        [
+          "a",
+          "46"
+        ],
+        [
+          "b",
+          "81"
+        ],
+        [
+          "c",
+          "126"
+        ],
+        [
+          "d",
+          "252"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 8,
+      "question": "The difference between the length and breadth of a\nrectangle is 23 m. If its perimeter is 206 m, then its\narea is (Section Officers’, 2003 )",
+      "options": [
+        [
+          "a",
+          "1520 m2"
+        ],
+        [
+          "b",
+          "2420 m2"
+        ],
+        [
+          "c",
+          "2480 m2"
+        ],
+        [
+          "d",
+          "2520 m2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 9,
+      "question": "The total cost of flooring a room at ` 8.50 per square\nmetre is ` 510. If the length of the room is 8 m, its\nbreadth is (R.R.B. 2006 )",
+      "options": [
+        [
+          "a",
+          "7.5 m"
+        ],
+        [
+          "b",
+          "8.5 m"
+        ],
+        [
+          "c",
+          "10.5 m"
+        ],
+        [
+          "d",
+          "12.5 m"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 10,
+      "question": "The length of a rectangular plot is thrice its breadth.\nIf the area of the rectangular plot is 7803 sq. metres,\nWhat is the breadth of the rectangular plot?\n(Bank P.O. 2009 )",
+      "options": [
+        [
+          "a",
+          "51 m"
+        ],
+        [
+          "b",
+          "88 m"
+        ],
+        [
+          "c",
+          "104 m"
+        ],
+        [
+          "d",
+          "153 m"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 11,
+      "question": "The perimeter of a rectangle is 60 metres. If its length\nis twice its breadth, then its area is (R.R.B. 2008 )",
+      "options": [
+        [
+          "a",
+          "160 m2"
+        ],
+        [
+          "b",
+          "180 m2"
+        ],
+        [
+          "c",
+          "200 m2"
+        ],
+        [
+          "d",
+          "220 m2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 12,
+      "question": "A man is walking in a rectangular field whose\nperimeter is 6 km. If the area of the rectangular field\nbe 2 sq. km, then what is the difference between the\nlength and breadth of the rectangle?\n(R.R.B. 2006; P.C.S. 2009 )",
+      "options": [
+        [
+          "a",
+          "1km2"
+        ],
+        [
+          "b",
+          "1 km"
+        ],
+        [
+          "c",
+          "11 km2"
+        ],
+        [
+          "d",
+          "2 km"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 13,
+      "question": "The area of a rectangle is 252 cm2 and its length and\nbreadth are in the ratio of 9 : 7 respectively. What\nis its perimeter? (Bank. P.O., 2009 )",
+      "options": [
+        [
+          "a",
+          "64 cm"
+        ],
+        [
+          "b",
+          "68 cm"
+        ],
+        [
+          "c",
+          "96 cm"
+        ],
+        [
+          "d",
+          "128 cm"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 14,
+      "question": "The length of a rectangular plot is 20 metres more\nthan its breadth. If the cost of fencing the plot @ `\n26.50 per metre is ` 5300, what is the length of the\nplot in metres?",
+      "options": [
+        [
+          "a",
+          "40"
+        ],
+        [
+          "b",
+          "50"
+        ],
+        [
+          "c",
+          "120"
+        ],
+        [
+          "d",
+          "Data inadequate"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 15,
+      "question": "A carpenter is designing a table. The table will be\nin the form of a rectangle whose length is 4 feet\nmore than its width. How long should the table be\nif the carpenter wants the area of the table to be 45\nsq ft? (J.M.E.T., 2010 )",
+      "options": [
+        [
+          "a",
+          "6 ft"
+        ],
+        [
+          "b",
+          "9 ft"
+        ],
+        [
+          "c",
+          "11 ft"
+        ],
+        [
+          "d",
+          "13 ft"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 16,
+      "question": "The perimeter of a rectangular field is 480 metres\nand the ratio between the length and the breadth\nis 5 : 3. The area is (M.A.T., 2008 )",
+      "options": [
+        [
+          "a",
+          "1350 sq. m"
+        ],
+        [
+          "b",
+          "1550 sq. m"
+        ],
+        [
+          "c",
+          "13500 sq. m"
+        ],
+        [
+          "d",
+          "15500 sq. m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 17,
+      "question": "A rectangular farm has to be fenced on one long\nside, one short side and the diagonal. If the cost\nof fencing is ` 100 per m, the area of the farm is\n1200 m2 and the short side is 30 m long, how much\nwould the job cost? (M.A.T., 2009 )",
+      "options": [
+        [
+          "a",
+          "` 7000"
+        ],
+        [
+          "b",
+          "` 12000"
+        ],
+        [
+          "c",
+          "` 14000"
+        ],
+        [
+          "d",
+          "` 15000"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 18,
+      "question": "The breadth of a rectangular field is 60% of its\nlength. If the perimeter of the field is 800 m, what\nis the area of the field?",
+      "options": [
+        [
+          "a",
+          "18750 sq. m"
+        ],
+        [
+          "b",
+          "37500 sq. m"
+        ],
+        [
+          "c",
+          "40000 sq. m"
+        ],
+        [
+          "d",
+          "48000 sq. m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 19,
+      "question": "The ratio between the length and the perimeter of a\nrectangular plot is 1 : 3. What is the ratio between\nthe length and breadth of the plot?",
+      "options": [
+        [
+          "a",
+          "1 : 2"
+        ],
+        [
+          "b",
+          "2 : 1"
+        ],
+        [
+          "c",
+          "3 : 2"
+        ],
+        [
+          "d",
+          "Data inadequate"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 20,
+      "question": "The ratio between the length and the breadth of\na rectangular park is 3 : 2. If a man cycling along\nthe boundary of the park at the speed of 12 km / hr\ncompletes one round in 8 minutes, then the area of\nthe park (in sq. m) is",
+      "options": [
+        [
+          "a",
+          "15360 sq. m"
+        ],
+        [
+          "b",
+          "153600 sq. m"
+        ],
+        [
+          "c",
+          "30720 sq. m"
+        ],
+        [
+          "d",
+          "307200 sq. m\n702 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 21,
+      "question": "The area of a rectangle is 460 square metres. If the\nlength is 15% more than the breadth, what is the\nbreadth of the rectangular field?",
+      "options": [
+        [
+          "a",
+          "15 metres"
+        ],
+        [
+          "b",
+          "26 metres"
+        ],
+        [
+          "c",
+          "34.5 metres"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 22,
+      "question": "The area of a rectangular field is 52000 m2. This\nrectangular area has been drawn on a map to the\nscale 1 cm to 100 m. The length is shown as 3.25\ncm on the map. The breadth of the rectangular field\nis (M.B.A. 2006 )",
+      "options": [
+        [
+          "a",
+          "150 m"
+        ],
+        [
+          "b",
+          "160 m"
+        ],
+        [
+          "c",
+          "200.5 m"
+        ],
+        [
+          "d",
+          "300.5 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 23,
+      "question": "A rectangular field is to be fenced on three sides\nleaving a side of 20 feet uncovered. If the area of\nthe field is 680 sq. feet, how many feet of fencing\nwill be required?",
+      "options": [
+        [
+          "a",
+          "34"
+        ],
+        [
+          "b",
+          "40"
+        ],
+        [
+          "c",
+          "68"
+        ],
+        [
+          "d",
+          "88"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 24,
+      "question": "A farmer wishes to start a 100 sq. m rectangular\nvegetable garden. Since he has only 30 m barbed\nwire, he fences three sides of the garden letting his\nhouse compound wall act as the fourth side fencing.\nThe dimension of the garden is:",
+      "options": [
+        [
+          "a",
+          "15 m × 6.67 m"
+        ],
+        [
+          "b",
+          "20 m × 5 m"
+        ],
+        [
+          "c",
+          "30 m × 3.33 m"
+        ],
+        [
+          "d",
+          "40 m × 2.5 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 25,
+      "question": "The ratio of length and breadth of a rectangle is\n3 : 2 respectively. The respective ratio of its perimeter\nand area is 5 : 9. What is the breadth of the rectangle\nin metres? (Bank Recruitment, 2007 )",
+      "options": [
+        [
+          "a",
+          "6 m"
+        ],
+        [
+          "b",
+          "8 m"
+        ],
+        [
+          "c",
+          "9 m"
+        ],
+        [
+          "d",
+          "13 m"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 26,
+      "question": "A rectangle of certain\ndimensions is chopped off from\none corn er of a larger rectangle\nas shown. AB = 8 cm and\nBC = 4 cm. The perimeter of\nthe figu re ABCPQRA (in cm)\nis",
+      "options": [
+        [
+          "a",
+          "24"
+        ],
+        [
+          "b",
+          "28"
+        ],
+        [
+          "c",
+          "36"
+        ],
+        [
+          "d",
+          "48"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 27,
+      "question": "A large field of 700 hectares is divided into two\nparts. The difference of the areas of the two parts\nis one-fifth of the average of the two areas. What is\nthe area of the smaller part in hectares?",
+      "options": [
+        [
+          "a",
+          "225"
+        ],
+        [
+          "b",
+          "280"
+        ],
+        [
+          "c",
+          "300"
+        ],
+        [
+          "d",
+          "315"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 28,
+      "question": "A rectangular paper, when folded into two congruent\nparts had a perimeter of 34 cm for each part folded\nalong one set of sides and the same is 38 cm when\nfolded along the other set of sides. What is the area\nof the paper?",
+      "options": [
+        [
+          "a",
+          "140 cm2"
+        ],
+        [
+          "b",
+          "240 cm2"
+        ],
+        [
+          "c",
+          "560 cm2"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 29,
+      "question": "A rectangular plot is half as long again as it is broad\nand its area is 2\n3 hectares. Then, its length is",
+      "options": [
+        [
+          "a",
+          "100 m"
+        ],
+        [
+          "b",
+          "33.33 m"
+        ],
+        [
+          "c",
+          "66.66 m"
+        ],
+        [
+          "d",
+          "100 3m3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 30,
+      "question": "An artist has completed one-fourth of a rectangular\noil painting. When he will paint another 100 square\ncentimetres of the painting, he would complete\nthree-quarters of the painting. If the height of the\noil painting is 10 cm, determine the length (in cm)\nof the oil painting. (J.M.E.T., 2008 )",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "15"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "25"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 31,
+      "question": "A courtyard 25 m long and 16 m broad is to be paved\nwith bricks of dimensions 20 cm by 10 cm. The total\nnumber of bricks required is",
+      "options": [
+        [
+          "a",
+          "18000"
+        ],
+        [
+          "b",
+          "20000"
+        ],
+        [
+          "c",
+          "25000"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 32,
+      "question": "How many metres of carpet 63 cm wide will be required\nto cover the floor of a room 14 m by 9 m?\n(R.R.B. ,2008 )",
+      "options": [
+        [
+          "a",
+          "185 m"
+        ],
+        [
+          "b",
+          "200 m"
+        ],
+        [
+          "c",
+          "210 m"
+        ],
+        [
+          "d",
+          "220 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 33,
+      "question": "The cost of carpeting a room 18 m long with a carpet\n75 cm wide at ` 4.50 per metre is ` 810. The breadth\nof the room is",
+      "options": [
+        [
+          "a",
+          "7 m"
+        ],
+        [
+          "b",
+          "7.5 m"
+        ],
+        [
+          "c",
+          "8 m"
+        ],
+        [
+          "d",
+          "8.5 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 34,
+      "question": "The diagonal of the floor of a rectangular closet is\n172 feet. The shorter side of the closet is 14 feet.2\nWhat is the area of the closet in square feet?",
+      "options": [
+        [
+          "a",
+          "154"
+        ],
+        [
+          "b",
+          "1132"
+        ],
+        [
+          "c",
+          "27"
+        ],
+        [
+          "d",
+          "37"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 35,
+      "question": "The length of a rectangle is three times of its width.\nIf the length of the diagonal is 8 10 cm, then the\nperimeter of the rectangle is",
+      "options": [
+        [
+          "a",
+          "15 10 cm"
+        ],
+        [
+          "b",
+          "16 10 cm"
+        ],
+        [
+          "c",
+          "24 10 cm"
+        ],
+        [
+          "d",
+          "64 cm"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 36,
+      "question": "The diagonal of a rectangle is thrice its smaller side.\nThe ratio of the length to the breadth of the rectangle\nis",
+      "options": [
+        [
+          "a",
+          "3 : 1"
+        ],
+        [
+          "b",
+          "3 :1"
+        ],
+        [
+          "c",
+          "2 :1"
+        ],
+        [
+          "d",
+          "2 2 :1"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 37,
+      "question": "The diagonal of a rectangle is 10 cms and is twice\nthe length of one of the sides. What is the area of\nthe rectangle in sq. cm? (R.R.B. 2006 )",
+      "options": [
+        [
+          "a",
+          "10 3"
+        ],
+        [
+          "b",
+          "25"
+        ],
+        [
+          "c",
+          "25 3"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 38,
+      "question": "The diagonal of a rectangular field is 15 metres\nand the difference between its length and width is\n3 metres. The area of the rectangular field is\n(M.A.T., 2007 )",
+      "options": [
+        [
+          "a",
+          "9 m2"
+        ],
+        [
+          "b",
+          "12 m2"
+        ],
+        [
+          "c",
+          "21 m2"
+        ],
+        [
+          "d",
+          "108 m2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 39,
+      "question": "A rectangular carpet has an area of 120 sq. metres\nand a perimeter of 46 metres. The length of its\ndiagonal is",
+      "options": [
+        [
+          "a",
+          "15 m"
+        ],
+        [
+          "b",
+          "16 m"
+        ],
+        [
+          "c",
+          "17 m"
+        ],
+        [
+          "d",
+          "20 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 40,
+      "question": "The diagonal of a rectangle is 41 cm and its area\nis 20 sq. cm. The perimeter of the rectangle must\nbe (Hotel Management, 2002 )",
+      "options": [
+        [
+          "a",
+          "9 cm"
+        ],
+        [
+          "b",
+          "18 cm"
+        ],
+        [
+          "c",
+          "20 cm"
+        ],
+        [
+          "d",
+          "41 cm"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 41,
+      "question": "If the area of a rectangle is 23,d where 2 d is the\nlength of its diagonal, then its perimeter is equal to",
+      "options": [
+        [
+          "a",
+          "43d"
+        ],
+        [
+          "b",
+          "23d"
+        ],
+        [
+          "c",
+          "4( 3 1) d+"
+        ],
+        [
+          "d",
+          "2( 3 1) d+"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 42,
+      "question": "If the diagonal and the area of a rectangle are 25 m\nand 168 m2, what is the length of the rectangle?",
+      "options": [
+        [
+          "a",
+          "12 m"
+        ],
+        [
+          "b",
+          "17 m"
+        ],
+        [
+          "c",
+          "24 m"
+        ],
+        [
+          "d",
+          "31 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 43,
+      "question": "A took 15 seconds to cross a rectanglar field\ndiagonally walking at the rate of 52 m / min and\nB took the same time to cross the same field along\nits sides walking at the rate of 68 m / min. The area\nof the field is",
+      "options": [
+        [
+          "a",
+          "30 m2"
+        ],
+        [
+          "b",
+          "40 m2"
+        ],
+        [
+          "c",
+          "50 m2"
+        ],
+        [
+          "d",
+          "60 m2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 44,
+      "question": "A rectangular carpet has an area of 60 sq. m. If its\ndiagonal and longer side together equal 5 times the\nshorter side, the length of the carpet is",
+      "options": [
+        [
+          "a",
+          "5 m"
+        ],
+        [
+          "b",
+          "12 m"
+        ],
+        [
+          "c",
+          "13 m"
+        ],
+        [
+          "d",
+          "14.5 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 47,
+      "question": "The length of a rectangular blackboard is 8 m more\nthan its breadth. If its length is increased by 7m and\nits breath is decreased by 4 m, its area remains un -\nchanged. The length and breadth of the rectangular\nblackboard is (M.A.T. 2009 )",
+      "options": [
+        [
+          "a",
+          "24 m, 16 m"
+        ],
+        [
+          "b",
+          "20 m, 24 m"
+        ],
+        [
+          "c",
+          "28 m, 16 m"
+        ],
+        [
+          "d",
+          "28 m, 20 m"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 48,
+      "question": "The area of a grassy plot is 480 sq. m. If each side\nhad been 5 m longer, the area would have been\nincreased by 245 sq. m. Find the length of the fence\nto surround it. (M.B.A. 2007 )",
+      "options": [
+        [
+          "a",
+          "87 m"
+        ],
+        [
+          "b",
+          "88 m"
+        ],
+        [
+          "c",
+          "90 m"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 49,
+      "question": "The area of a rectangle gets reduced by 9 m2 if its\nlength is reduced by 5 m and breadth is increased by\n3 m. If we increase the length by 3 m and breadth by\n2 m, the area is increased by 67 m2. The length of\nthe rectangle is",
+      "options": [
+        [
+          "a",
+          "9 m"
+        ],
+        [
+          "b",
+          "15.6 m"
+        ],
+        [
+          "c",
+          "17 m"
+        ],
+        [
+          "d",
+          "18.5 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 50,
+      "question": "If each side of a rectangle is increased by 50%, its\narea will increase by (R.R.B. 2005; P.C.S., 2008 )",
+      "options": [
+        [
+          "a",
+          "50%"
+        ],
+        [
+          "b",
+          "125%"
+        ],
+        [
+          "c",
+          "150%"
+        ],
+        [
+          "d",
+          "200%"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 51,
+      "question": "An order was placed for supply of carpet of breadth 3\nmetre, the length of carpet was 1.44 times of breadth.\nSubsequently the breadth and length were increased\nby 25 and 40 percent respectively. At the rate of 45\nper square metre, what would be the increase in the\ncost of the carpet? (Bank P.O., 2009 )",
+      "options": [
+        [
+          "a",
+          "` 398.80"
+        ],
+        [
+          "b",
+          "` 437.40"
+        ],
+        [
+          "c",
+          "` 583.20"
+        ],
+        [
+          "d",
+          "` 1020.60"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 52,
+      "question": "If the length of a rectangle is increased by 10% and\nits breadth is decreased by 10%, the change in its\narea will be\n(S.S.C. 2007, 2010; P.C.S. 2009; Hotel Managment, 2010 )",
+      "options": [
+        [
+          "a",
+          "1% increase"
+        ],
+        [
+          "b",
+          "1% decrease"
+        ],
+        [
+          "c",
+          "10% increase"
+        ],
+        [
+          "d",
+          "No change"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 53,
+      "question": "Two sides of a rectangle were measured. One of the\nsides (length) was measured 10% more than its actual\nlength and the other side (width) was measured 5%\nless than its actual length. The percentage error in\nmeasure obtained for the area of the rectangle is\n(P.C.S. 2009 )",
+      "options": [
+        [
+          "a",
+          "4.5%"
+        ],
+        [
+          "b",
+          "5%"
+        ],
+        [
+          "c",
+          "7.56%"
+        ],
+        [
+          "d",
+          "15%\n704 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 54,
+      "question": "If the length of a rectangle is increased by 50% and\nbreadth is decreased by 25%, what is the percentage\nchange in its area? (Campus Recruitment, 2010 )",
+      "options": [
+        [
+          "a",
+          "12.5% increase"
+        ],
+        [
+          "b",
+          "10% increase"
+        ],
+        [
+          "c",
+          "25% increase"
+        ],
+        [
+          "d",
+          "20% decrease"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 55,
+      "question": "A towel, when bleached, was found to have lost 20%\nof its length and 10% of its breadth. The percentage\nof decrease in area is (R.R.B. 2008 )",
+      "options": [
+        [
+          "a",
+          "10%"
+        ],
+        [
+          "b",
+          "10.08%"
+        ],
+        [
+          "c",
+          "20%"
+        ],
+        [
+          "d",
+          "28%"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 56,
+      "question": "The length of a rectangle is halved, while its breadth\nis tripled. What is the percentage change in area?",
+      "options": [
+        [
+          "a",
+          "25% increase"
+        ],
+        [
+          "b",
+          "50% increase"
+        ],
+        [
+          "c",
+          "50% decrease"
+        ],
+        [
+          "d",
+          "75% decrease"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 57,
+      "question": "The length of a rectangle is decreased by r%, and\nthe breadth is increased by ( r + 5)%. Find r, if the\narea of the rectangle is unaltered. (SCMHRD, 2002 )",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "15"
+        ],
+        [
+          "e",
+          "20"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 58,
+      "question": "The length of a rectangle is increased by 60%. By\nwhat percent would the width have to be decreased\nso as to maintain the same area? (M.B.A., 2006 )",
+      "options": [
+        [
+          "a",
+          "137 %2"
+        ],
+        [
+          "b",
+          "60%"
+        ],
+        [
+          "c",
+          "75%"
+        ],
+        [
+          "d",
+          "120%"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 59,
+      "question": "If the area of a rectangular plot increases by 30%\nwhile its breadth remains the same, what will be\nthe ratio of the areas of new and old figures?",
+      "options": [
+        [
+          "a",
+          "1 : 3"
+        ],
+        [
+          "b",
+          "3 : 1"
+        ],
+        [
+          "c",
+          "4 : 7"
+        ],
+        [
+          "d",
+          "10 : 13"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 60,
+      "question": "If the breadth of a rectangle is decreased by 50%,\nthen to double the area, its length is required to be\nincreased by",
+      "options": [
+        [
+          "a",
+          "150%"
+        ],
+        [
+          "b",
+          "200%"
+        ],
+        [
+          "c",
+          "300%"
+        ],
+        [
+          "d",
+          "400%"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 61,
+      "question": "If the length and breadth of a rectangular field are\nincreased, the area increases by 50%. If the increase\nin length was 20%, by what percentage was the\nbreadth increased? (Bank Recruitment, 2007 )",
+      "options": [
+        [
+          "a",
+          "20%"
+        ],
+        [
+          "b",
+          "25%"
+        ],
+        [
+          "c",
+          "30%"
+        ],
+        [
+          "d",
+          "Date inadequate"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 63,
+      "question": "A typist uses a paper 30 cm by 15 cm. He leaves a\nmargin of 2.5 cm at the top and bottom and 1.25 cm\non either side. What percentage of paper area is\napproximately available for typing? (R.R.B., 2006 )",
+      "options": [
+        [
+          "a",
+          "60%"
+        ],
+        [
+          "b",
+          "65%"
+        ],
+        [
+          "c",
+          "70%"
+        ],
+        [
+          "d",
+          "80%"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 64,
+      "question": "A room 5 m × 8 m is to be carpeted leaving a margin\nof 10 cm from each wall. If the cost of the carpet is\n` 18 per Sq. metre, the cost of carpeting the room\nwill be (M.A.T., 2007 )",
+      "options": [
+        [
+          "a",
+          "` 673.92"
+        ],
+        [
+          "b",
+          "` 682.46"
+        ],
+        [
+          "c",
+          "` 691.80"
+        ],
+        [
+          "d",
+          "` 702.60"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 65,
+      "question": "A lawn is in the shape of a rectangle of 80 m length\nand 50 m width. Outside the lawn there is a footpath\nof uniform 1 m width bordering the lawn. The area\nof the footpath is",
+      "options": [
+        [
+          "a",
+          "264 m2"
+        ],
+        [
+          "b",
+          "284 m2"
+        ],
+        [
+          "c",
+          "4000 m2"
+        ],
+        [
+          "d",
+          "4264 m2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 66,
+      "question": "The breadth of a rectangular field is 3\n4 of its length\nand its area is 300 sq. metres. What will be the area\n(in sq. metres) of the garden of breadth 1.5 metres\ndeveloped around the field? (Bank P.O., 2008 )",
+      "options": [
+        [
+          "a",
+          "96"
+        ],
+        [
+          "b",
+          "105"
+        ],
+        [
+          "c",
+          "114"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 69,
+      "question": "A path of uniform width runs round the inside of\na rectangular field 38 m long and 32 m wide. If the\npath occupies 600 m2, then the width of the path\nis (S.S.C., 2007 )",
+      "options": [
+        [
+          "a",
+          "5 m"
+        ],
+        [
+          "b",
+          "10 m"
+        ],
+        [
+          "c",
+          "18.75 m"
+        ],
+        [
+          "d",
+          "30 m"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 70,
+      "question": "Within a rectangular garden 10 m wide and 20 m\nlong, we wish to pave a walk around the borders\nof uniform width so as to leave an area of 96 m2\nfor flowers. How wide should the walk be?",
+      "options": [
+        [
+          "a",
+          "1 m"
+        ],
+        [
+          "b",
+          "2 m"
+        ],
+        [
+          "c",
+          "2.1 m"
+        ],
+        [
+          "d",
+          "2.5 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 71,
+      "question": "A rectangular garden (60 m × 40 m) is surrounded\nby a road of width 2 m, the road is covered by tiles\nand the garden is fenced. If the total expenditure is\n` 51600 and rate of fencing is ` 50 per metre, then\nthe cost of covering 1 sq. m of road by tiles is\n(Hotel Management, 2007 )",
+      "options": [
+        [
+          "a",
+          "` 10"
+        ],
+        [
+          "b",
+          "` 50"
+        ],
+        [
+          "c",
+          "` 100"
+        ],
+        [
+          "d",
+          "` 150"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 72,
+      "question": "A rectangular lawn 80 metres by 60 metres has two\nroads each 10 m wide running in the middle of it,\none parallel to the length and the other parallel to\nthe breadth. Find the cost of gravelling them at `\n30 per square metre. (M.A.T., 2005 )",
+      "options": [
+        [
+          "a",
+          "` 3600"
+        ],
+        [
+          "b",
+          "` 3900"
+        ],
+        [
+          "c",
+          "` 36000"
+        ],
+        [
+          "d",
+          "` 39000"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 73,
+      "question": "A rectangular field has dimensions 25 m by 15 m.\nTwo mutually perpendicular passages, 2 m wide\nhave been left in its central part and grass has been\ngrown in rest of the field. The area (in sq. metres)\nunder the grass is (G.B.O., 2007 )",
+      "options": [
+        [
+          "a",
+          "295"
+        ],
+        [
+          "b",
+          "299"
+        ],
+        [
+          "c",
+          "300"
+        ],
+        [
+          "d",
+          "375"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 74,
+      "question": "A rectangular park 60 m long and 40 m wide has\ntwo concrete crossroads running in the middle of the\npark and rest of the park has been used as a lawn.\nIf the area of the lawn is 2109 sq. m, then what is\nthe width of the road?",
+      "options": [
+        [
+          "a",
+          "2.91 m"
+        ],
+        [
+          "b",
+          "3 m"
+        ],
+        [
+          "c",
+          "5.82 m"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 75,
+      "question": "Nine playing cards are set up\nto form a rectangle as shown\nin the adjoining figure. If the\narea of the rectangle so formed\nis 180 square inches, what is\nits perimeter?",
+      "options": [
+        [
+          "a",
+          "48 inches"
+        ],
+        [
+          "b",
+          "56 inches"
+        ],
+        [
+          "c",
+          "58 inches"
+        ],
+        [
+          "d",
+          "60 inches"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 76,
+      "question": "A garden is 24 m long and 14 m wide. There is a\npath 1 m wide outside the garden along its sides.\nIf the path is to be constructed with square marble\ntiles 20 cm × 20 cm, the number of tiles required to\ncover the path is (M.A.T., 2007 )",
+      "options": [
+        [
+          "a",
+          "200"
+        ],
+        [
+          "b",
+          "1800"
+        ],
+        [
+          "c",
+          "2000"
+        ],
+        [
+          "d",
+          "2150"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 77,
+      "question": "The dimensions of a rectangle are 51 m and 49 m\nrespectively while side of a square is 50 m. Which of the following statements is correct?",
+      "options": [
+        [
+          "a",
+          "Diagonals of the square and the rectangle are \nequal."
+        ],
+        [
+          "b",
+          "Diagonals of both the geometrical figures intersect \nat right angles."
+        ],
+        [
+          "c",
+          "The perimeters of both the geometrical figures are \nequal."
+        ],
+        [
+          "d",
+          "Both the geometrical figures are of the same area."
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 78,
+      "question": "A housing society has been allotted a square piece\nof land measuring 2550.25 sq. m. What is the side\nof the plot?",
+      "options": [
+        [
+          "a",
+          "50.25 m"
+        ],
+        [
+          "b",
+          "50.5 m"
+        ],
+        [
+          "c",
+          "50.65 m"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 79,
+      "question": "The area of a square with perimeter 48 cm is\n(P.C.S., 2007 )",
+      "options": [
+        [
+          "a",
+          "144 sq. cm"
+        ],
+        [
+          "b",
+          "156 sq. cm"
+        ],
+        [
+          "c",
+          "170 sq. cm"
+        ],
+        [
+          "d",
+          "175 sq. cm"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 80,
+      "question": "The length of the side of a square whose area is\nfour times the area of a square with side 25 m is",
+      "options": [
+        [
+          "a",
+          "12.5 m"
+        ],
+        [
+          "b",
+          "50 m"
+        ],
+        [
+          "c",
+          "100 m"
+        ],
+        [
+          "d",
+          "125 m"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 81,
+      "question": "The area of a square is three-fifths the area of a\nrectangle. The length of the rectangle is 25 cm and\nits breadth is 10 cm less than its length. What is the\nperimeter of the square? (Bank Recruitment, 2010 )",
+      "options": [
+        [
+          "a",
+          "44 cm"
+        ],
+        [
+          "b",
+          "60 cm"
+        ],
+        [
+          "c",
+          "80 cm"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 82,
+      "question": "The area of a square is 1024 sq. cm. What is the ratio\nof the length to the breadth of a rectangle whose\nlength is twice the side of the square and breadth\nis 12 cm less than the side of this square?\n(Bank P.O., 2010 )",
+      "options": [
+        [
+          "a",
+          "5 : 18"
+        ],
+        [
+          "b",
+          "16 : 7"
+        ],
+        [
+          "c",
+          "14 : 5"
+        ],
+        [
+          "d",
+          "32 : 5"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 83,
+      "question": "ABCD is a square and\nAEFG is a rectangle. Area\nof each of them is 36 sq.\nm. E is the mid-point of\nAB. The perimeter of the\nrectangle AEFG is (Hotel Management, 2007 )",
+      "options": [
+        [
+          "a",
+          "12 m"
+        ],
+        [
+          "b",
+          "18 m"
+        ],
+        [
+          "c",
+          "30 m"
+        ],
+        [
+          "d",
+          "36 m"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 84,
+      "question": "The cost of cultivating a square field at the rate of\n` 685 per hectare is ` 6165. The cost of putting a fence\naround it at the rate of ` 48.75 per metre would be",
+      "options": [
+        [
+          "a",
+          "` 23400"
+        ],
+        [
+          "b",
+          "` 52650"
+        ],
+        [
+          "c",
+          "` 58500"
+        ],
+        [
+          "d",
+          "` 117000"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 85,
+      "question": "The perimeter of a square and a rectangle is the\nsame. If the rectangle is 12 cm by 10 cm, then by\n706 QUANTITATIVE APTITUDE\nwhat percentage is the area of the square more than\nthat of the rectangle?",
+      "options": [
+        [
+          "a",
+          "2\n3"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "113"
+        ],
+        [
+          "d",
+          "116"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 86,
+      "question": "The following squares represent the monthly incomes\nof two families\nAB\n2 3 (P.C.S., 2008 )\nIf the monthly income of family A is ` 40000, the\nmonthly income of family B is",
+      "options": [
+        [
+          "a",
+          "` 50000"
+        ],
+        [
+          "b",
+          "` 60000"
+        ],
+        [
+          "c",
+          "` 90000"
+        ],
+        [
+          "d",
+          "` 120000"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 87,
+      "question": "ABJH , JDEF , ACEG are squares.\nBC= 3.AB Area BCDJ=?Area HJFG",
+      "options": [
+        [
+          "a",
+          "1\n9"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "c"
+    }
+  ],
+  "total_examples_parsed": 36,
+  "total_questions_parsed": 388,
+  "total_answered": 388
+}

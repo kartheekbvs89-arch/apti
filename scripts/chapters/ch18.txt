@@ -1,0 +1,3027 @@
+18 Time and Distance
+IMPORTANT FACTS AND  FORMULAE
+ I. Distance DistanceSpeed , Time , Distance (Speed Time)Time Speed = = =×   
+ II. 5km/hr m/sec18xx=×  
+ III. 18m/sec = km/hr5xx×
+ IV. If the ratio of the speeds of A and B is a : b, then the ratio of the times taken by them to cover the 
+same distance is 11: or : . baab
+ V. Suppose a man covers a certain distance at x km / hr and an equal distance at y km / hr. Then, the 
+average speed during the whole journey is 2km/hr.xy
+xy
++
+ VI. Suppose two men are moving in the same direction at u m/s and v m/s respectively, where u > v, 
+then their relative speed = ( u – v) m/s.
+ VII. Suppose two men are moving in opposite directions at u m/s and v m/s respectively, then their relative 
+speed = ( u + v) m/s.
+ VIII.  If two persons A and B start at the same time in opposite directions from two points and after passing 
+each other they complete the journeys in a and b hours respectively, then
+  A’s speed: B’s speed = :.ba
+562SOLVED EXAMPLES
+ Ex. 1.  A train travels 82.6 km/hr. How many metres will it travel in 15 minutes? (E.S.I.C., 2006)
+ Sol. Distance travelled in 1 min = 82.6km.60
+	 	\  Distance travelled in 15 min. = 82.615 km60×   = 20.65 km = (20.65 × 1000) m
+     = 20650 m.
+ Ex. 2. How many minutes does Aditya take to cover a distance of 400 m, if he runs at a speed of 20 km/hr?
+ Sol. Aditya’s speed = 20 km / hr = ×=5 5020 m/sec m/sec.18 9
+	 	\  Time taken to cover 400 m 9 12 1400 sec 72 sec 1 min 1 min.50 60 5=× = = =
+ Ex. 3. A cyclist covers a distance of 750 m in 2 min 30 sec. What is the speed in km / hr of the cyclist?
+ Sol. Speed 750 18m/sec 5 m/sec 5 km/hr 18 km/hr.150 5  = = =× =     
+[Q 2 min 30 sec = 150 sec]
+TIME AND DISTANCE  563
+ Ex. 4. A man walked at a speed of 4 km/hr from point A to B and came back from point B to A at the speed of 
+6 km/hr. What would be the ratio of the time taken by the man in walking from point A to B to that from 
+point B to A?
+ Sol. Ratio of speeds = 4 : 6 = 2 : 3.
+	 	\	 Ratio of times taken = 11: 3:2 .23=
+ Ex. 5. A dog takes 4 leaps for every 5 leaps of a hare but 3 leaps of a dog are equal to 4 leaps of the hare. Compare 
+their speeds. (M.B.A., 2007)
+ Sol. Let the distance covered in 1 leap of the dog be x and that covered in 1 leap of the hare be y.
+  Then, 4 1634 4 .33xy x y x y= ⇒= ⇒ =
+	 	\	 Ratio of speeds of dog and hare
+     = Ratio of distances covered by them in the same time
+     = 16 164 : 5 : 5 : 5 16 : 15.33xy yy = ==  
+ Ex. 6. While covering a distance of 24 km , a man noticed that after walking for 1 hour and 40 minutes , the distance 
+covered by him was 5
+7 of the remaining distance. What was his speed in metres per second?
+ Sol. Let the speed be x km / hr.
+  Then, distance covered in 1 hr. 40 min. i.e., 251 hrs km.33x=
+  Remaining distance 524 km.3x =−
+	 	\  355 52437xx =−  ⇔ 72 5 557 72 537 3x xxx−= ⇔ =−
+                    ⇔ 12x = 72   ⇔			x = 6.
+  Hence, speed 5 526 km/hr 6 m/sec m/sec 1 m/sec.18 3 3= =× = = 
+ Ex. 7. A trip to a destination is made in the following way : 900 km by train at an average speed of 60 km/hr, 
+3000 km by plane at an average speed of 500 km/hr,  400 km by boat at an average speed of 25 km/hr, 15 
+km by taxi at an average speed of 45 km/hr. What is the average speed for the entire journey? (I.A.S., 2008)
+ Sol. Total distance travelled = (900 + 3000 + 400 + 15) km = 4315 km.
+  Total time taken = 900 3000 400 15hr60 500 25 45+ ++ 
+             = 1 1 11215 6 16 hr = 37 hr = hr.3 33++ +
+  \ Average speed for the whole journey
+             = 3 654315 km/hr = 115 km/hr.112 112× 
+ Ex. 8. Peter can cover a certain distance in 1 hr. 24 min. by covering two-third of the distance at 4 kmph and the 
+rest at 5 kmph. Find the total distance.
+ Sol. Let the total distance be x km. Then,
+   21
+77 337 42 6.4 5 5 6 15 5xxxxxx + =⇔ + =⇔ = ⇔=
+	 	\  Total distance = 6 km.
+564 QUANTITATIVE APTITUDE
+ Ex. 9. One-third of a certain journey was covered at the speed of 20 km/hr, one-fourth at 30 km/hr and the rest 
+at the speed of 50 km/hr. Find the average speed per hour for the whole journey. (A.A.O. Exam., 2009)
+ Sol. Let the total distance be x km. Then,
+  Distance covered at 20 km/hr = km;3x Distance covered at 30 km/hr = km;4x
+  Distance covered at 50 km/hr = 5– km = km.3 4 12xx xx +   
+  Total time taken = ( /3) ( /4) (5 /12)hrs20 30 50xx x++
+                  = 4hrs = hrs = hrs.60 120 120 120 30xx x x x++ 
+  \ Average speed for the whole journey = 30km/hr xx×  = 30 km/hr.
+ Ex. 10. A man travelled from the village to the post-office at the rate of 25 kmph and walked back at the rate of  
+4 kmph. If the whole journey took 5 hours 48 minutes , find the distance of the post-office from the 
+village. 
+ Sol. Average speed 2 25 4 2 200km/hr km/hr km/hr.25 4 29xy
+xy   ××== =  ++  
+  Distance travelled in 5 hours 48 minutes, i.e., 4 200 295 hrs km = 40 km.5 29 5=×
+	 	\	 Distance	 of	the	post-office	 from	the	village	=	= 4020 km.2
+ Ex. 11. An aeroplane flies along the four sides of a square at the speeds of 100, 200, 300 and 400 km/hr. Find the 
+average speed of the plane around the field. (P.C.S., 2009)
+ Sol. Let each side of the square be x	km	and	let	the	average	speed	of	the	plane	around	the	field	be	y km/hr. 
+Then, 100 200 300 400xxxx+++  = 4 25 4
+1200x xx
+yy⇔=  ⇔ y = 1200 4192.25× =  
+  \ Average speed = 192 km/hr.
+ Ex. 12. A fast train takes 3 hours less than a slow train for a journey of 600 km. If the speed of the slow train is 
+10 km/hr less than that of the fast train, then find the speeds of the two trains. (M.A.T., 2006)
+ Sol. Let the speed of the fast train be x km/hr.
+  The, speed of the slow train = ( x – 10) km/hr.
+  \ 600 600–( – 10)xx = 3 ⇔ 600 x – 600 ( x – 10) = 3 x (x – 10)
+	 		 ⇔  x2 – 10 x – 2000 = 0 ⇔ x2 – 50 x + 40 x – 2000 = 0
+   ⇔ x(x – 50) + 40 ( x – 50) = 0 ⇔ (x – 50) ( x + 40) = 0 ⇔ x = 50.
+   Hence, speed of fast train = 50 km/hr and speed of slow train = 40 km/hr.
+ Ex. 13. By walking at 3
+4 of his usual speed, a man reaches his office 20 minutes later than his usual time. Find 
+the usual time taken by him to reach his office. (S.S.C., 2010)
+ Sol. New speed = 3
+4 of usual speed.
+  \ New time taken = 4
+3 of usual time.
+  So, 4of the usual time – (usual time)3 = 20 min
+  ⇒ 1
+3 of the usual time = 20 min ⇒ Usual time = 60 min = 1 hr.
+TIME AND DISTANCE  565
+ Ex. 14. A person reaches his destination 40 minutes late if his speed is 3 km/hr, and reaches 30 minutes before time 
+if his speed is 4 km/hr. Find the distance of his destination from his starting point. (S.S.C., 2007)
+ Sol. Let the required distance be x km.
+  Difference in the times taken at two speeds = 70 min = 7
+6 hr.
+  \ 7– 4 – 3 14 14.346xxxx x =⇔ = ⇔=
+  Hence, the required distance is 14 km.
+ Ex. 15. A carriage driving in a fog passed a man who was walking at the rate of 3 kmph in the same direction. 
+He could see the carriage for 4 minutes and it was visible to him upto a distance of 100 m. What was the 
+speed of the carriage?
+ Sol. Let the speed of the carriage be x kmph. Then, relative speed = ( x – 3) kmph.
+  Distance covered in 4 min i.e., 1
+15 hr at relative speed = 1100 m km.10=
+  \ (x – 3) = 1 3 39 115 3 4 .10 2 2 2 2x × =⇔= +==
+  Hence, speed of the carriage = 142 kmph.
+ Ex. 16. A train after travelling 150 km meets with an accident and then proceeds at 3
+5 of its former speed and 
+arrives at its destination 8 hours late. Had the accident occurred 360 km further, it would have reached the 
+destination 4 hours late. What is the total distance travelled by the train? (M.A.T., 2007)
+ Sol. Let the original speed of the train be x km/hr.
+  Then, 360 360 600 360 240– 4 – 4 4 60.3
+5xx xx xx=⇔ =⇔ =⇔=
+
+  Let the total distance travelled by the train be  y km.
+  Then, ( – 150) ( – 150) 150 5–8 –83 60 60 2 36 60605yy yy + =⇔ + =×    ⇔ 2x = 1740 ⇔ x = 870.
+  Hence, required distance = 870 km.
+ Ex. 17. A ship 77 km from the shore, springs a leak which admits 124 tonnes of water in 152 minutes. 92 tonnes 
+of water would sink it. But the pumps can throw out 12 tonnes of water per hour. Find the average rate of 
+sailing so that the ship may just reach the shore as it begins to sink.
+ Sol. Quantity of water let in by the leak in 1 min
+               = 12
+4
+15
+292 9tonnes = tonnes = tonnes.4 11 22 × 
+  Quantity of water thrown out by the pumps in 1 min = 12 1tonnes = tonnes.60 5
+	 	Net	 quantity	of	water	filled	in	the	ship	in	1	min	=	9 1 23– tonnes = tonnes.22 5 110
+  23
+110	tonnes	water	is	filled	in	1	min.
+	 	92	 tonnes	water	is	filled	in		× 110 2292 min = 440 min = hrs.23 3
+566 QUANTITATIVE APTITUDE
+  Hence, required speed = 77 3km/hr = 77 km/hr = 10.5 km/hr.(22/3) 22×
+ Ex. 18. Excluding the stoppages, the speed of a bus is 64 km/hr and including the stoppages, the speed of the bus 
+is 48 km/hr. For how many minutes does the bus stop per hour? (Bank P.O., 2009)
+ Sol. Due to stoppage, the bus covers (64 – 48) = 16 km less per hour.
+  Time taken to cover 16 km = 1660 min = 15 min.64× 
+  Hence, stoppage time per hour = 15 min.
+ Ex. 19. An aeroplane started 30 minutes later than the scheduled time from a place 1500 km away from its destination. 
+To reach the destination at the scheduled time the pilot had to increase the speed by 250 km/hr. What was 
+the speed of the aeroplane per hour during the journey? (P.C.S., 2006)
+ Sol. Let the original speed of the aeroplane be x km/hr.
+  \ 1500 1500 1– 3000 ( 250) – 3000 ( 250)
+( 250) 2x x xx
+xx=⇔ + = +
++
+  ⇔ x2 + 250 x – 750000 = 0
+  ⇔ x2 + 1000 x – 750 x – 750000 = 0
+  ⇔ x(x + 1000) – 750( x + 1000) = 0
+  ⇔ (x + 1000) ( x – 750) = 0 ⇔ x = 750.
+  Hence, speed of the aeroplane during the journey = (750 + 250) km/hr = 1000 km/hr.
+ Ex. 20. Two boys A and B start at the same time to ride from Delhi to Meerut, 60 km away. A travels 4 km an 
+hour slower than B. B reaches Meerut and at once turns back meeting A 12, km from Meerut. Find A’s speed.
+(M.B.A., 2011)
+ Sol. Let A’s speed = x km/hr. Then, B’s speed = ( x + 4) km/hr.
+  Clearly, time taken by B to cover (60 + 12), i.e., 72 km = time taken by A to cover (60 – 12) i.e., 48 km  
+  \ 72 4872 48 192 24 192 8.4xx x xxx= ⇔ = + ⇔ = ⇔=+
+  Hence, A’s speed = 8 km/hr.
+ Ex. 21. A man covers a certain distance on a toy train. Had the train moved 4 km/hr faster, it would have taken 
+30 minutes less. If it moved 2 km/hr slower, it would have taken 20 minutes more. Find the distance.
+(M.A.T., 2010)
+ Sol. Let the distance be x km and initial speed be y km/hr.
+  Then, 30 1 4–24 60 2 ( 4)xx x
+y y yy= =⇔ =++ ⇔ 8x = y2 + 4y ⇔ x = 24
+8yy+ ...( i)
+  And, 20 1–– 2 60 3xx
+yy==  ⇔ 21
+( – 2) 3x
+yy= ⇔ 6x = y2 – 2y ⇔ x = 2–2
+6yy ...( ii)
+  From ( i) and ( ii), we have :
+  224 –2
+86y yy y+=  ⇔ 6y2 + 24 y = 8y2 – 16y ⇔ 2y2 = 40 y ⇔ 2y = 40 ⇔ y = 20.
+  Putting y = 20 in ( i), we get : x = 60.
+  Hence, required distance = 60 km.
+ Ex. 22. A and B are two stations 390 km apart. A train starts from A at 10 a.m. and travels towards B at 65 kmph. 
+Another train starts from B at 11 a.m. and travels towards A at 35 kmph. At what time do they meet?
+(M.B.A., 2007)
+ Sol. Suppose they meet x hours after 10 a.m. Then,
+	 	(Distance	 moved	by	first	in	x hrs) + [Distance moved by second in ( x – 1) hrs] = 390
+TIME AND DISTANCE  567
+	 	\  165 35 ( 1) 390 100 425 4 .4xx x x + −= ⇒ = ⇒ =
+  So, they meet 4 hrs. 15 min. after 10 a.m., i.e., at 2.15 p.m.
+ Ex. 23. A goods train leaves a station at a certain time and at a fixed speed. After 6 hours , an express train leaves 
+the same station and moves in the same direction at a uniform speed of 90 kmph. This train catches up the 
+goods train in 4 hours. Find the speed of the goods train.
+ Sol. Let the speed of the goods train be x kmph.
+  Distance covered by goods train in 10 hours = Distance covered by express train in 4 hours
+	 	\  10 x = 4 × 90 or x = 36.
+  So, speed of goods train = 36 kmph.
+ Ex. 24. A thief is spotted by a policeman from a distance of 100 metres. When the policeman starts the chase , the 
+thief also starts running. If the speed of the thief be 8 km / hr and that of the policeman 10 km / hr, how far 
+the thief will have run before he is overtaken?
+ Sol. Relative speed of the policeman = (10 – 8) km / hr = 2 km / hr.
+  Time taken by policeman to cover 100 1 1100 m hr hr.1000 2 20=×=
+  In 1hrs,20 the thief covers a distance of 128 km km 400 m.20 5× ==
+ Ex. 25. Two places A and B are 80 km apart from each other on a highway. A car starts from A and another from 
+B at the same time. If they move in the same direction they meet each other in 8 hours. If they move in 
+opposite directions towards each other, they meet in 1 hour 20 minutes. Determine the speeds of the cars.
+(S.S.C., 2006)
+ Sol. Let their speeds be x kmph and y kmph respectively.
+  Then, 80
+–xy = 8 ⇒ x – y = 10 ...(i)
+  And, 80
+xy+ = 141 6033xy =⇒+=  ...( ii)
+  Adding ( i) and ( ii), we get : 2 x = 70 or x = 35.
+  Putting x = 35 in ( i), we get : y = 25.
+  Hence, the speeds of the two cars are 35 kmph and 25 kmph.
+ Ex. 26. A man takes 6 hours 30 min in going by a cycle and coming back by scooter. He would have lost 2 hours 
+10 min by going on cycle both ways. How long would it take him to go by scooter both ways? 
+     (M.A.T., 2006)
+ Sol. Let the distance be x km. Then,
+  (Time taken to cover x km by cycle) + (Time taken to cover x km by scooter) = 6 hr 30 min
+  ⇒ (Time taken to cover 2 x km by cycle) + (Time taken to cover 2 x km by scooter) = 13 hrs
+  But, time taken to cover 2 x km by cycle = 8 hr 40 min.
+  \ Time taken to cover 2 x km by scooter = 13 hrs – 8 hr 40 min = 4 hr 20 min.
+  Hence, required time = 4 hr 20 min.
+ Ex. 27. Sneha is picked up by her father by car from college everyday. The college gets over at 4 p.m. daily. One 
+day, the college got over an hour earlier than usual. Sneha started walking towards her house. Her father, 
+unaware of this fact, leaves his house as usual, meets his daughter on the way, picks her up and they reach 
+the house 15 minutes earlier than usual. What is the ratio of the father’s driving speed to Sneha’s walking 
+speed?
+ Sol. Since 15 minutes are saved, it means that Sneha’s father drives from the meeting point to the college and 
+back to the meeting point in 15 min. i.e. he can drive from the meeting point to the college in  157.5 min.2=   
+568 QUANTITATIVE APTITUDE
+But he reaches the college daily at 4 p.m. So Sneha and her father meet on the way at 13:5 22 p.m.
+  Thus, Sneha walked for 52.5 min and covered the same distance as covered by her father in 7.5 min.
+  Since speed varies inversely as time taken to cover a distance, we have:
+                               Father's driving speed
+Sneha's walking speed = 52.5 7.7.5 1=
+  Hence, required ratio = 7 : 1.
+EXERCISE 
+(OBJECTIVE TYPE QUESTIONS)
+Directions:  Mark () against the correct answer :
+ 1. A speed of 30.6 km/hr is the same as (R.R.B., 2008)
+  ( a) 5.1 m/sec (b) 8.5 m/sec
+  ( c) 110.16 m/sec (d) None of these
+ 2. A man riding his bicycle covers 150 metres in 25 
+seconds. What is his speed in km per hour?
+(S.S.C., 2005)
+  ( a) 20  (b) 21.6
+  ( c) 23 (d) 25 
+ 3. A bus covers a distance of 2924 km in 43 hours. 
+What is the speed of the bus?  (Bank Recruitment, 2008)
+  ( a) 60 km/hr
+  ( b) 68 km/hr
+  ( c) 72 km/hr
+  ( d) Cannot be determined
+  ( e) None of these
+ 4. A is travelling at 72 km per hour on a highway while 
+B is travelling at a speed of 25 metres per second. 
+What is the difference in their speeds in metres per 
+second?  (Campus Recruitment, 2010)
+  ( a) 11 m/sec2 ( b) 2 m/sec
+  ( c) 3 m/sec (d) 5 m/sec
+ 5. A motorist travelled between two towns, which are 
+65 km apart, in 2 hours and 10 minutes. Find the 
+speed in metres per minute. (R.R.B., 2006)
+  ( a) 200 (b) 500
+  ( c) 600 (d) 700
+ 6. In track meets both 100 yards and 100 metres are 
+used as distances. By how many metres is 100 metres 
+longer than 100 yards?
+  ( a) 0.0856 m (b) 0.856 m
+  ( c) 1 m (d) 8.56 m
+ 7. Which of the following trains is the fastest?
+  ( a) 25 m/sec (b) 1500 m/min
+  ( c) 90 km/hr (d) None of these
+ 8. A person crosses a 600 m long street in 5 minutes. 
+What is his speed in km per hour?
+  ( a) 3.6 (b) 7.2
+  ( c) 8.4 (d) 10  9. A car covers a distance of 432 km at the speed of 
+48 km/hr. In how many hours will the car cover 
+this distance?  (Bank Recruitment, 2009)
+  ( a) 6 hours (b) 7 hours
+  ( c) 9 hours (d) 12 hours
+  ( e)  None of these
+ 10. A man covered a distance of 180 km in 4 hours 
+on a bike. How much distance will be cover on a 
+bicycle in 8 hours if he rides the bicycle at one-sixth 
+the speed of the bike?  (Bank Recruitment, 2010)
+  ( a) 54 km (b) 60 km
+  ( c) 72 km (d) 84 km
+  ( e) None of these
+ 11. The ratio of the speeds of a car, a train and a bus is 
+5 : 9 : 4. The average speed of the car, the bus and 
+the train is 72 km/hr. What is the average speed of 
+the car and the train together?  (Bank P.O., 2010)
+  ( a) 78 km/hr
+  ( b) 82 km/hr
+  ( c) 84 km/hr
+  ( d) Cannot be determined
+  ( e) None of these
+ 12. Car A travels at the speed of 65 km/hr and reaches 
+its destination in 8 hours. Car B travels at the speed 
+of 70 km/hr and reaches its destination in 4 hours. 
+What is the ratio of the distance covered by car A 
+and car B respectively?  (Bank P.O., 2010)
+  ( a) 7 : 11 (b) 13 : 7
+  ( c) 7 : 13 (d) 11 : 7
+  ( e) None of these
+ 13. The average speed of a bus is one-third of the speed 
+of a train. The train covers 1125 km in 15 hours. How 
+much distance will the bus cover in 36 minutes? 
+(Bank Recruitment, 2010)
+  ( a) 12 km (b) 18 km
+  ( c) 21 km (d) 75 km
+  ( e) None of these 
+TIME AND DISTANCE  569
+ 14. The mileage of a motorbike A and a motorbike B 
+is 42 km per litre and 52 km per litre respectively. 
+Motorbike A covered 294 km and motorbike B covered  
+208 km. If the cost of 1 litre of petrol is ` 48, how 
+much amount would be spent on petrol to cover 
+the total distance by both the motor bikes together?
+(Bank P.O., 2010)
+  ( a) ` 480
+  ( b) ` 528
+  ( c) ` 576
+  ( d) Cannot be determined
+  ( e) None of these  
+ 15. A train leaves Delhi at 4.10 P.M. and reaches Aligarh 
+at 7.25  P.M. The average speed of the train is 40 
+km/hr. What is the distance from Delhi to Aligarh?
+(R.R.B., 2006)
+  ( a) 120 km (b) 130 km
+  ( c) 135 km (d) 140 km
+ 16. A is 10 miles west of B. C is 30 miles north of B. D 
+is 20 miles east of C. What is the distance from A 
+to D?  (M.B.A., 2006)
+  ( a) 10 miles (b) 30 miles  
+(c) 10 10 miles  ( d) 10 13 miles
+  ( e) 30 2  miles
+ 17. A	plane	flying	north	at	500	mph	passes	over	a	city	
+at	12	noon.	A	plane	flying	east	at	the	same	altitude	
+passes over the same city at 12 : 30 P.M. The plane 
+is	flying	east	at	400	mph.	To	the	nearest	hundred	
+miles, how far apart are the two planes at 2 P.M.?
+  ( a) 600 miles (b) 1000 miles
+  ( c) 1100 miles (d) 1200 miles
+  ( e) 1300 miles
+ 18. A train travels at the speed of 65 km/hr and halts 
+at 8 junctions for a certain time. It covers a distance 
+of 1300 km in 1 day (24 hours). How long does the 
+train stop at each junction, if it halts for the same 
+period of time at all the junctions? (Bank P.O., 2006)
+  ( a) 20 minutes (b) 30 minutes
+  ( c) 40 minutes (d) 60 minutes
+  ( e) None of these
+ 19. Jane travelled 4
+7 as many miles on foot as by water 
+and 2
+5 as many miles on horseback as by water. If 
+she covered a total of  3036 miles, how many miles 
+did she travel on foot?  (SNAP, 2005)
+  ( a) 1540 (b) 880
+  ( c) 756 (d) 616 20. A star is 8.1 × 1013 km away from the earth. Suppose 
+light travels at the speed of 3.0 × 105 km per second. 
+How long will it take the light from the star to reach 
+the earth?   (R.R.B., 2005)
+  ( a) 7.5 × 103 hours (b) 7.5 × 104 hours
+  ( c) 2.7 × 1010 seconds (d) 2.7 × 1011 seconds 
+ 21. Akash leaves home for school which is 12 km from 
+his house. After the school, he goes to his club which 
+is 7 km from his school. If his house, school and club 
+all fall in a line, then what is the minimum distance 
+he has to travel to get back home?
+  ( a) 5 km (b) 7 km
+  ( c) 12 km (d) 17 km
+  ( e) 19 km
+ 22. A train covers a distance of 1193 km3 in 144 hours 
+with one stoppage of 10 minutes, two of 5 minutes 
+and one of 3 minutes on the way. The average speed 
+of the train is
+  ( a) 48 km/hr (b) 50 km/hr
+  ( c) 55 km/hr (d) 60 km/hr
+ 23. Deepa rides her bike at an average speed of 30 
+km/hr and reaches her destination in 6 hours. 
+Hema covers the same distance in 4 hours. If 
+Deepa increases her average speed by 10 km/
+hr and Hema increases her average speed by  
+5 km/hr, what would be the difference in their time 
+taken to reach the destination?
+  (a) 40 minutes (b) 45 minutes
+  ( c) 54 minutes (d) 1 hour
+  ( e) None of these
+ 24. A monkey climbing up a pole ascends 6 metres and 
+slips 3 metres in alternate minutes. If the pole is 60 
+metres high, how long will it take the monkey to 
+reach the top?  (Campus Recruitment, 2010)
+  (a) 31 min (b) 33 min
+  ( c) 35 min (d) 37 min
+ 25. An	aeroplane	 flies	twice	as	fast	as	a	train	which	
+covers 60 miles in 80 minutes. What distance will 
+the aeroplane cover in 20 minutes? (E.S.I.C., 2006)
+  (a) 30 miles (b) 35 miles
+  ( c) 40 miles (d) 50 miles
+ 26. A boy is running at a speed of p kmph to cover a 
+distance of 1 km. But, due to the slippery ground, 
+his speed is reduced by q kmph ( p > q). If he takes 
+r hours to cover the distance, then (M.B.A., 2006)
+  (a) 1–pqr=  ( b) r = p – q 
+  ( c) 1pqr=+  ( d) r = p + q 
+570 QUANTITATIVE APTITUDE
+ 27. Ravi can walk a certain distance in 40 days when 
+he rests 9 hours a day. How long will he take to 
+walk twice the distance, twice as fast and rest twice 
+as long each day?  (A.A.O. Exam, 2010)
+  (a) 40 days (b) 50 days
+  ( c) 80 days (d) 100 days
+ 28. A car is driven at the speed of 100 km/hr and stops 
+for 10 minutes at the end of every 150 km. To cover 
+a distance of 1000 km, it will take
+  (a) 9 hours (b) 10 hours
+  ( c) 11 hours (d) 12 hours
+ 29. A man takes 50 minutes to cover a certain distance 
+at a speed of 6 km/hr. If he walks with a speed of 
+10 km/hr, he covers the same distance in
+  (a) 10 minutes (b) 20 minutes
+  ( c) 30 minutes (d) 40 minutes
+ 30. A truck covers a distance of 550 metres in 1 minute 
+whereas a bus covers a distance of 33 kms in 45 
+minutes. The ratio of their speeds is 
+  (a) 3 : 4 (b) 4 : 3
+  ( c) 3 : 5  (d) 50 : 3
+ 31. The ratio between the speeds of two trains is 7 : 8. 
+If the second train runs 400 kms in 4 hours, then 
+the	speed	of	the	first	train	is	
+  (a) 70 km/hr (b) 75 km/hr
+  ( c) 84 km/hr (d) 87.5 km/hr
+ 32. A train travels at an average of 50 miles per hour 
+for 122 hours and then trav els at a speed of 70 miles 
+per hour for 112 hours. How far did the train travel 
+in the entire 4 hours?
+  (a) 120 miles (b) 150 miles
+  ( c) 200 miles (d) 230 miles
+ 33. A man in a train notices that he can count 21 
+telephone posts in one minute. If they are known to 
+be 50 metres apart, then at what speed is the train 
+travelling?
+  (a) 55 km/hr (b) 57 km/hr
+  ( c) 60 km/hr (d) 63 km/hr
+ 34. Sound is said to travel in air at about 1100 feet per 
+second. A man hears the axe striking the tree, 11
+5 
+seconds after he sees it strike the tree. How far is 
+the man from the wood chopper? (M.B.A., 2002)
+  (a) 2197 ft (b) 2420 ft
+  ( c) 2500 ft (d) 2629 ft
+ 35. An express train travelled at an average speed of 
+100 km/hr, stopping for 3 minutes after every 75 km. How long did it take to reach its destination  
+600 km from the starting point? (M.A.T., 2003)
+  (a) 6 hrs 21 min (b) 6 hrs 24 min
+  ( c) 6 hrs 27 min (d) 6 hrs 30 min
+ 36. A certain distance is covered by a cyclist at a certain 
+speed. If a jogger covers half the distance in double 
+the time, the ratio of the speed of the jogger to that 
+of the cyclist is :   
+(a) 1 : 2 (b) 2 : 1
+  ( c) 1 : 4 (d) 4 : 1
+ 37. A motor car starts with the speed of 70 km/hr with 
+its speed increasing every two hours by 10 kmph. 
+In how many hours will it cover 345 kms?
+  (a) 12 hrs4
+  ( b) 4 hrs 5 min
+  ( c) 142 hrs 
+  ( d) Cannot be determined
+  ( e) None of these
+ 38. A bus moving at a speed of 24 m/s begins to slow 
+at a rate of 3 m/s each second. How far does it go 
+before stopping?  (N.D.A., 2007)
+  (a) 48 m (b) 60 m
+  ( c) 72 m (d) 96 m
+ 39. A boy goes three equal distances, each of length x 
+km, with a speed of y km/hr, 3
+5y km/hr and 
+2km/hr5y respectively. If the total time taken is  
+1 hour, then x : y is equal to 
+  (a) 6 : 13 (b) 6 : 23
+  ( c) 6 : 31 (d) 6 : 37
+ 40. A long distance runner runs 9 laps of a 400 metres 
+track everyday. His timings (in min) for four 
+consecutive days are 88, 96, 89 and 87 respectively. 
+On an average, how many metres/minute does the 
+runner cover?  (M.A.T., 2008)
+  (a) 17.78 (b) 40
+  ( c) 90 (d) None of these
+ 41. An express train travelled at an average speed of 
+100 kmph, stopping for 3 minutes after 75 km. A 
+local train travelled at a speed of 50 kmph, stopping 
+for 1 minute after every 25 km. If the trains began 
+travelling at the same time, how many kilometres did 
+the local train travel in the time it took the express 
+train to travel 600 km?  (M.A.T., 2005)
+  (a) 287.5 km (b) 307.5 km
+  ( c) 325 km (d) 396 km
+TIME AND DISTANCE  571
+ 42. A car starts running with the initial speed of 40 kmph, 
+with its speed increasing every hour by 5 kmph. 
+How many hours will it take to cover a distance of  
+385 km?  (M.A.T., 2007)
+  (a) 7 hours (b) 182 hours
+  ( c) 9 hours (d) 19 hours2
+ 43. The speed of a car increases by 2 kms after every one 
+hour.	If	the	distance	travelled	in	the	first	one	hour	
+was 35 kms, what was the total distance travelled 
+in 12 hours?
+  (a) 456 kms (b) 482 kms
+  ( c) 552 kms (d) 556 kms
+  ( e) None of these
+ 44. A bus started its journey from Ramgarh and reached 
+Devgarh in 44 minutes at its average speed of 50 
+km/hr. If the average speed of the bus is increased 
+by 5 km/hr, how much time will it take to cover 
+the same distance?  (Bank P.O., 2009)
+  (a) 31 min (b) 36 min
+  ( c) 38 min (d) 40 min
+  ( e) 49 min
+ 45. The speeds of three cars are in the ratio 2 : 3 : 4. 
+The ratio of the times taken by these cars to travel 
+the same distance is  (S.S.C., 2005)
+  (a) 2 : 3 : 4 (b) 4 : 3 : 2
+  ( c) 4 : 3 : 6 (d) 6 : 4 : 3
+ 46. The speeds of A and B are in the ratio 3 : 4. A takes 
+20 minutes more than B to reach a destination. In 
+what time does A reach the destination? (S.S.C. , 2007)   
+  (a) 11 hours3 ( b) 21 hours3
+  ( c) 2 hours (d) 22 hours3 
+ 47. The speed of electric train is 25% more than that 
+of steam engine train. What is the time taken by 
+an electric train to cover a distance which a steam 
+engine takes 4 hours 25 minutes to cover?
+(P.C.S., 2004)
+  (a) 13 hr10 ( b) 11315 hr
+  ( c) 11312 hr (d) 83 hr15
+ 48. A takes 2 hours more than B to walk d km, but if A 
+doubles his speed, then he can make it in 1 hour less 
+than B. How much time does B require for walking 
+d km?  (R.R.B., 2005)
+  (a) hours2d ( b) 3 hours
+  ( c) 4 hours (d) 2hours3d 49. A train covers a distance of 10 km in 12 minutes. If 
+its speed is decreased by 5 km/hr, the time taken 
+by it to cover the same distance will be  
+  ( a) 10 min (b) 11 min 20 sec  
+(c) 13 min (d) 13 min 20 sec
+ 50. Anna left for city A from city B at 5.20 a.m. She 
+travelled at the speed of 80 km/hr for 2 hours 
+15 minutes. After that the speed was reduced to  
+60 km/hr. If the distance between two cities is 350 
+kms, at what time did Anna reach city A?
+  ( a) 9.20 a.m. (b) 9.25 a.m.
+  ( c) 9.35 a.m. (d) 10.05 a.m.
+  ( e) None of these
+ 51. An aeroplane covers a certain distance at a speed 
+of 240 kmph in 5 hours. To cover the same distance 
+in 213 hours, it must travel at a speed of 
+  ( a) 300 kmph (b) 360 kmph
+  ( c) 600 kmph (d) 720 kmph
+ 52. A salesman travels a distance of 50 km in 2 hours 
+and 30 minutes. How much faster, in kilometres per 
+hour, on an average, must he travel to make such 
+a trip in 5
+6 hour less time? (Hotel Management, 2002)
+  ( a) 10 (b) 20
+  ( c) 30 (d) None of these
+ 53.  A person has to cover a distance of 6 km in 45 
+minutes. If he covers one-half of the distance in 
+two-thirds of the total time; to cover the remaining 
+distance in the remaining time, his speed (in km/
+hr) must be 
+  ( a) 6 (b) 8
+  ( c) 12 (d) 15
+ 54. A man performs 3
+5 of the total journey by rail, 7
+20 
+by bus and the remaining 6.5 km on foot. His total 
+journey is 
+  ( a) 65 km (b) 100 km
+  ( c) 120 km (d) 130 km
+ 55.  A person wishes to reach his destination 90 km away 
+in	3	hours	but	for	the	first	half	of	the	journey	his	
+speed was 20 km/hr. His average speed for the rest 
+of the journey should be  (P.C.S., 2008)
+  (a) 40 km/hr (b) 0.75 km/min 
+  ( c) 1 km/min (d) None of these
+ 56. A train is scheduled to cover the distance between 
+two stations 46 km apart in one hour. If it travels 25 
+km	at	a	speed	of	40	km/hr,	find	the	speed	for	the	
+remaining journey to complete it in the scheduled 
+time.  (M.A.T., 2009)
+572 QUANTITATIVE APTITUDE
+  (a) 36 km/hr (b) 46 km/hr
+  ( c) 56 km/hr (d) 66 km/hr
+ 57. How	long	must	a	driver	take	to	drive	the	final	70	
+miles of a trip if he wants to average 50 miles an 
+hour	for	the	entire	trip	and	during	the	first	part	of	
+the trip he drove 50 miles in 112 hours?
+(M.B.A., 2006)
+  (a) 54 min (b) 1 hour
+  ( c) 66 min (d) 70 min
+ 58. A can complete a journey in 10 hours. He travels 
+first	half	of	the	journey	at	the	rate	of	21	km/hr	and	
+second half at the rate of 24 km/hr. Find the total 
+journey in km.
+  ( a) 220 km (b) 224 km
+  ( c) 230 km (d) 234 km
+ 59. A motorcyclist completes a certain journey in 5 hours. 
+He covers one-third distance at 60 km/hr and the 
+rest at 80 km/hr. The length of the journey is
+  (a) 180 km (b) 240 km
+  ( c) 300 km (d) 360 km
+ 60. A person travels equal distances with speeds of  
+3 km/hr, 4 km/hr and 5 km/hr and takes a total 
+time of 47 minutes. The total distance (in km) is 
+  (a) 2 (b) 3
+  ( c) 4 (d) 5
+ 61. A person travels 285 km in 6 hours in two stages. 
+In	the	first	part	of	the	journey,	he	travels	by	bus	at	
+the speed of 40 km per hour. In the second part of 
+the journey, he travels by train at the speed of 55 
+km per hour. How much distance did he travel by 
+train?  (M.A.T., 2007)
+  (a) 145 km (b) 165 km
+  ( c) 185 km (d) 205 km
+ 62. A is faster than B. A and B each walk 24 km. The 
+sum of their speeds is 7 km/hr and the sum of times 
+taken by them is 14 hours. Then, A’s speed is equal 
+to
+  ( a) 3 km/hr (b) 4 km/hr
+  ( c) 5 km/hr (d) 7 km/hr
+ 63. A person travels from P to Q at a speed of 40 kmph 
+and returns by increasing his speed by 50%. What 
+is his average speed for both the trips?  (M.B.A., 2003)
+  (a) 36 kmph (b) 45 kmph
+  ( c) 48 kmph (d) 50 kmph
+ 64. An	aeroplane	 flies	from	place	A	to	place	B	at	the	
+speed of 500 km/hr. On the return journey, its speed 
+is 700 km/hr. The average speed of the aeroplane 
+for the entire journey is  (P.C.S. 2009)  (a) 2566 km/hr3 ( b) 15833 km/hr
+  (c) 2583 km/hr3 ( d) 600 km/hr
+ 65. A car covers a distance from Town I to Town II at 
+the speed of 56 km/hr and from Town II to Town 
+I at the speed of 53 km/hr. What is the average 
+speed of the car?  (Bank Recruitment, 2007)
+  (a) 53.5 km/hr (b) 54 km/hr
+  ( c) 55 km/hr (d) 55.5 km/hr
+  ( e) None of these
+ 66. A man can walk uphill at the rate of 122 km/hr 
+and downhill at the rate of 134km/hr. If the total 
+time required to walk a certain distance up the hill 
+and return to the starting point was 4 hr 36 min, 
+then what was the distance walked up the hill by 
+the man?  (C.D.S., 2005)
+  (a) 4 km (b) 14 km2
+  ( c) 152 km (d) 16 km2
+ 67. A man drives 150 km to the seashore in 3 hours 20 
+min. He returns from the shore to the starting point 
+in 4 hours 10 min. Let r be the average rate for the 
+entire trip. Then the average rate for the trip going 
+exceeds r, in kilometres per hour, by (M.B.A., 2010)
+  (a) 2 (b) 4
+  ( c) 142 ( d) 5
+ 68. The average speed of a train in the onward journey 
+is 25% more than that in the return journey. The 
+train halts for one hour on reaching the destination. 
+The total time taken for the complete to and fro 
+journey is 17 hours, covering a distance of 800 km. 
+The speed of the train in the onward journey is
+  ( a) 45 km/hr (b) 47.5 km/hr
+  ( c) 52 km/hr (d) 56.25 km/hr
+ 69. I started on my bicycle at 7 a.m. to reach a certain 
+place. After going a certain distance, my bicycle went 
+out of order. Consequently, I rested for 35 minutes 
+and came back to my house walking all the way. 
+I reached my house at 1 p.m. If my cycling speed 
+is 10 kmph and my walking speed is 1 kmph, then 
+on my bicycle I covered a distance of 
+  ( a) 614 km66 ( b) 413 km9
+  ( c) 314 km8 ( d) 1015 km21
+TIME AND DISTANCE  573
+ 70.  A, B and C are on a trip by a car. A drives during 
+the	first	hour	at	an	average	speed	of	50	km/hr.	 B 
+drives during the next 2 hours at an average speed of  
+48 km/hr. C drives for the next 3 hours at an average 
+speed of 52 km/hr. They reached their destination 
+after exactly 6 hours. Their mean speed was :
+  (a) 50 km/hr (b) 150 km/hr3
+  ( c) 1513 km/hr (d) 52 km/hr
+ 71. A	car	covers	the	first	39	kms	of	its	journey	in	45	
+minutes and covers the remaining 25 km in 35 
+minutes. What is the average speed of the car?  
+  (Bank P.O., 2007)
+  (a) 40 km/hr (b) 48 km/hr
+  ( c) 49 km/hr (d) 64 km/hr
+  ( e) None of these
+ 72. A train travels at a speed of 30 km/hr for 12 minutes 
+and at a speed of 45 km/hr for the next 8 minutes. 
+The average speed of the train for this journey is
+(S.S.C., 2005)
+  (a) 30 km/hr (b) 36 km/hr
+  ( c) 37.5 km/hr (d) 48 km/hr
+ 73. A man on tour travels 160 km by car at 64 km/
+hr and another 160 km by bus at 80 km/hr. The 
+average speed for the whole journey is 
+(L.I.C.A.D.O., 2008)
+  ( a) 35.55 km/hr (b) 36 km/hr
+  ( c) 71.11 km/hr (d) 71 km/hr
+ 74. A boy rides his bicycle 10 km at an average speed 
+of 12 km/hr and again travels  12 km at an average 
+speed of 10 km/hr. His average speed for the entire 
+trip is approximately   (M.B.A., 2008)
+  (a) 10.4 km/hr (b) 10.8 km/hr
+  ( c) 11 km/hr (d) 12.2 km/hr
+ 75. A man travels 600 km by train at 80 km/hr, 800 
+km by ship at 40 km/hr, 500 km by aeroplane at 
+400 km/hr and 100 km by car at 50 km/hr. What 
+is the average speed for the entire distance?
+(Teachers’ Exam., 2009)
+  (a) 60 km/hr (b) 560 km/hr123
+  ( c) 62 km/hr (d) 565123 km/hr
+ 76. A cyclist rides 24 km at 16 kmph and further 36 
+km at 15 kmph. Find his average speed for the 
+journey.  (R.R.B., 2008)
+  (a) 15.38 kmph (b) 15.5 kmph
+  ( c) 16 kmph (d) None of these
+ 77. A person travels three equal distances at a speed of 
+x km/hr, y km/hr and z km/hr respectively. What 
+is the average speed for the whole journey?
+(S.C.C., 2007)  (a) 3( )xyz
+xy yz zx++ ( b) ()xyz
+xy yz zx++
+  ( c) ()xy yz zx
+xyz++ ( d) 3
+()xyz
+xy yz zx++
+ 78. A	car	travels	the	first	one-third	of	a	certain	distance	
+with a speed of 10 km/hr, the next one-third distance 
+with a speed of 20 km/hr, and the last one-third 
+distance with a speed of 60 km/hr. The average 
+speed of the car for the whole journey is
+  ( a) 18 km/hr (b) 24 km/hr
+  ( c) 30 km/hr (d) 36 km/hr
+ 79. A motorist covers a distance of 39 km in 45 minutes 
+by moving at a speed of x	kmph	for	the	first	15	min-
+utes, then moving at double the speed for the next  
+20 minutes and then again moving at his original 
+speed for the rest of the journey. Then, x is equal to :
+  ( a) 31.2 (b) 36
+  ( c) 40 (d) 52
+ 80. Mary jogs 9 km at a speed of 6 km per hour. At 
+what speed would she need to jog during the next 
+1.5 hours to have an average of 9 km per hour for 
+the entire jogging session?
+  ( a) 9 kmph (b) 10 kmph
+  ( c) 12 kmph (d) 14 kmph
+ 81. A family, planning a weekend trip, decides to spend 
+not more than a total of 8 hours driving. By leaving 
+early in the morning, they can average 40 miles per 
+hour on the way to their destination. Due to the 
+heavy	Sunday	traffic,	they	average	only	30	miles	
+per hour on the return trip. What is the farthest 
+distance from home they can plan to go?  
+  (Campus Recruitment, 2010)
+  (a) 120 miles or less
+  ( b) Between 120 and 140 miles
+  ( c) 140 miles
+  ( d) Between 140 and 160 miles 
+  ( e) 160 miles or more
+ 82. A car travelling with 5
+7 of its actual speed covers 
+42 km in 1 hr 40 min 48 sec. Find the actual speed 
+of the car.  (S.S.C., 2005)
+  (a) 617 km/hr7 ( b) 25 km/hr
+  ( c) 30 km/hr (d) 35 km/hr
+ 83. A train running at 7
+11 of its own speed reached a 
+place in 22 hours. How much time could be saved 
+if the train would have run at its own speed?
+  (a) 7 hours (b) 8 hours
+  ( c) 14 hours (d) 16 hours
+574 QUANTITATIVE APTITUDE
+ 84. A man can reach a certain place in 30 hours. If he 
+reduces his speed by 1th,15he goes 10 km less in 
+that time. Find his speed.  (S.S.C., 2002)
+  ( a) 4 km/hr (b) 5 km/hr
+  (c) 15 km/hr2 ( d) 6 km/hr
+ 85. Walking 6
+7th of his usual speed, a man is 12 minutes 
+too late. The usual time taken by him to cover that 
+distance is   
+  ( a) 1 hour (b) 1 hr 12 min
+  ( c) 1 hr 15 min (d) 1 hr 20 min
+ 86. The average speed of a train is 20% less on the return 
+journey than on the onward journey. The train halts 
+for half an hour at the destination station before 
+starting on the return journey. If the total time taken 
+for the to and fro journey is 23 hours, covering a 
+distance of 1000 km, the speed of the train on the 
+return journey is  (M.A.T., 2010)
+  (a) 40 km/hr (b) 50 km/hr
+  ( c) 55 km/hr (d) 60 km/hr
+ 87. A train increases its normal speed by 12.5% and 
+reaches its destination 20 minutes earlier. What is 
+the actual time taken by the train in the journey?
+(P.C.S., 2008)
+  (a) 145 min (b) 160 min
+  ( c) 180 min (d) 220 min  
+ 88. A student walks from his house at a speed of 122 
+km per hour and reaches his school 6 minutes late. 
+The next day he increases his speed by 1 km per 
+hour and reaches 6 minutes before school time. How 
+far is the school from his house? (S.S.C., 2007)
+  (a) 11 km4 ( b) 31 km4
+  ( c) 12 km4 ( d) 32 km4
+ 89. With an average speed of 50 km/hr, a train reaches 
+its destination in time. If it goes with an average 
+speed of 40 km/hr, it is late by 24 minutes. The 
+total journey is  (N.M.A.T., 2008)
+  ( a) 30 km (b) 40 km
+  ( c) 70 km (d) 80 km
+ 90. If a train runs at 40 kmph, it reaches its destination 
+late by 11 minutes but if it runs at 50 kmph, it is 
+late by 5 minutes only. The correct time for the train 
+to complete its journey is 
+  ( a) 13 min (b) 15 min
+  ( c) 19 min (d) 21 min 91. Robert is travelling on his cycle and has calculated 
+to reach point A at 2 P.M. if he travels at 10 kmph; 
+he will reach there at 12 noon if he travels at 15 
+kmph. At what speed must he travel to reach A at 
+1 P.M.?  (D.M.R.C., 2003)
+  (a) 8 kmph (b) 11 kmph
+  ( c) 12 kmph (d) 14 kmph
+ 92. Ravi walks to and fro to a shopping mall. He spends 
+30 minutes shopping. If he walks at a speed of 10 
+km an hour, he returns home at 19.00 hours. If he 
+walks at 15 km an hour, he returns home at 18.30 
+hours. How far must he walk in order to return 
+home at 18.15 hours?  (M.B.A., 2009)
+  ( a) 17 km/hr (b) 17.5 km/hr
+  ( c) 18 km/hr (d) 19 km/hr
+  ( e) None of these
+ 93. A person travels 285 km in 6 hours in two stages. 
+In	the	first	part	of	the	journey,	he	travels	by	bus	at	
+the speed of 40 km/hr. In the second part of the 
+journey, he travels by train at the speed of 55 km/
+hr. How much distance does he travel  by train?  
+(M.A.T., 2007)
+  (a) 145 km (b) 165 km
+  ( c) 185 km (d) 205 km
+ 94. A man covered a certain distance at some speed. 
+Had he moved 3 kmph faster, he would have taken 
+40 minutes less. If he had moved 2 kmph slower, 
+he would have taken 40 minutes more. The distance 
+(in km) is
+  ( a) 35 (b) 2363
+  ( c) 1372 ( d) 40
+ 95. A train covered a certain distance at a uniform 
+speed. If the train had been 6 km/hr faster, 
+then it would have taken 4 hours less than the 
+scheduled time. And, if the train were slower 
+by 6 km/hr, then the train would have taken  
+6 hours more than the scheduled time. The length 
+of the journey is   (M.A.T., 2006)
+  (a) 700 km (b) 720 km
+  ( c) 740 km (d) 760 km
+ 96. A car travels from P to Q at a constant speed.
+If its speed were increased by 10 km/hr, it 
+would have taken one hour lesser to cover the 
+distance. It would have taken further 45 min -
+utes lesser if the speed was further increased by  
+10 km/hr. What is the distance between the two 
+cities?
+  ( a) 420 km (b) 540 km
+  ( c) 600 km (d) 650 km
+TIME AND DISTANCE  575
+ 97. A train can travel 50% faster than a car. Both start 
+from point A at the same time and reach point B 
+75 kms away from A at the same time. On the way, 
+however, the train lost about 12.5 minutes while 
+stopping at the stations. The speed of the car is 
+(M.A.T., 2003)
+  ( a) 100 kmph (b) 110 kmph
+  ( c) 120 kmph (d) 130 kmph
+ 98. Excluding stoppages, the speed of a bus is 54 kmph 
+and including stoppages, it is 45 kmph. For how 
+many minutes does the bus stop per hour? 
+  ( a) 9 (b) 10
+  ( c) 12 (d) 20
+ 99. A	flight	of	Jet	Airways	from	Delhi	to	Mumbai	has	an	
+average speed of 700 km/hr without any stoppage, 
+whereas	a	flight	of	Kingfisher	from	Delhi	to	Mumbai 	
+has an average speed of 560 km/hr with stoppage 
+at Baroda. What is the average stoppage time per 
+hour	of	Kingfisher	 flight	if	both	the	planes	fly	at	the	
+same speed?  (M.B.A., 2009)
+  (a) 8 min (b) 12 min
+  ( c) 16 min (d) 24 min
+ 100. A bus covered a certain distance from village A to 
+village B at the speed of 60 km/hr. However on its 
+return	journey	it	got	stuck	in	traffic	and	covered	the	
+same distance at the speed of 40 km/hr and took 
+2 hours more to reach its destination. What is the 
+distance covered between villages A and B? 
+(Bank P.O., 2010)
+  (a) 200 km (b) 240 km
+  ( c) 260 km (d) Cannot be determined
+  ( e) None of these  
+ 101. A train covers a distance between two stations A 
+and B in 45 minutes. If the speed of the train is 
+reduced by 5 km/hr, then it covers the distance in  
+48 minutes. The distance between the stations A and 
+B is  (P.C.S., 2009)
+  (a) 55 km (b) 60 km
+  ( c) 64 km (d) 80 km
+ 102. A train travels a distance of 600 km at a constant 
+speed. If the speed of the train is increased by 5 
+km/hr, the journey would take 4 hours less. Find 
+the speed  of the train.  (M.A.T., 2010)
+  (a) 25 km/hr (b) 50 km/hr
+  ( c) 100 km/hr (d) None of these
+ 103. A car takes 15 minutes less to cover a distance of 
+75 km, if it increases its speed by 10 km/hr from 
+its usual speed. How much time would it take to 
+cover a distance of 300 km using this speed?
+(M.A.T., 2010)
+  (a) 5 hours (b) 152 hours
+  ( c) 6 hours (d) 16 hours2 104. With a uniform speed a car covers the distance in 
+8 hours. Had the speed been increased by 4 km/hr, 
+the same distance could have been covered in 172 
+hours. What is the distance covered?
+  (a) 420 km
+  ( b) 480 km
+  ( c) 640 km
+  ( d) Cannot be determined
+  ( e) None of these
+ 105. Two men start together to walk to a certain 
+destination, one at 3 kmph and another at 3.75 kmph. 
+The latter arrives half an hour before the former. 
+The distance is
+  (a) 6 km (b) 7.5 km
+  ( c) 8 km (d) 9.5 km
+ 106. If a person walks at 14 km/hr instead of 10 km/hr,  
+he would have walked 20 km more. The actual 
+distance travelled by him is
+  ( a) 50 km (b) 56 km
+  ( c) 70 km (d) 80 km
+ 107. In covering a certain distance, the speeds of A and 
+B are in the ratio of 3 : 4. A takes 30 minutes more 
+than B to reach the destination. The time taken by 
+A to reach the destination is
+  ( a) 1 hour (b) 11 hours2
+  ( c) 2 hours (d) 12 hours2
+ 108. In covering a distance of 30 km, Abhay takes 2 hours 
+more than Sameer. If Abhay doubles his speed, then 
+he would take 1 hour less than Sameer. Abhay’s 
+speed is 
+  ( a) 5 kmph (b) 6 kmph
+  ( c) 6.25 kmph (d) 7.5 kmph
+ 109. Three persons are walking from a place A to another 
+place B. Their speeds are in the ratio of 4 : 3 : 5. 
+The time ratio to reach B by these persons will be 
+  ( a) 4 : 3 : 5 (b) 5 : 3 : 4
+  ( c) 15 : 9 : 20 (d) 15 : 20 : 12
+ 110. A journey of 192 km between two cities takes 2 
+hours less by a fast train than by a slow train. If 
+the average speed of the slow train is 16 km/hr less 
+than that of the fast train, then the average speed 
+of the fast train is
+  (a) 32 km/hr (b) 36 km/hr
+  ( c) 48 km/hr (d) 64 km/hr
+ 111. In	a	flight	of	6000	km,	an	aircraft	was	slowed	down	
+due to bad weather. The average speed for the trip 
+was	reduced	by	400	kmph	and	the	time	of	flight	
+increased by 30 minutes. The original planned 
+duration	of	the	flight	was		 (M.A.T., 2006)
+576 QUANTITATIVE APTITUDE
+  (a) 12 hours2 ( b) 13 hours3
+  ( c) 14 hours3 ( d) 15 hours3
+ 112. An	aeroplane	 first	flew	with	a	speed	of	440	kmph	
+and covered a certain distance. It still had to cover 
+770 km less than what it had already covered, but it 
+flew	with	a	speed	of	660	kmph.	The	average	speed	
+for	the	entire	flight	was	500	kmph.	Find	the	total	
+distance covered.  (M.A.T., 2005)
+  (a) 1375 km (b) 2750 km
+  ( c) 3250 km (d) 4400 km
+ 113. Two boys A and B start at the same time to ride 
+from Delhi to Meerut, 60 km away. A travels 4 km 
+an hour slower than B, B reaches Meerut and at once 
+turns back meeting A, 12 km from Meerut. A’s rate 
+was  (M.B.A., 2011)
+  (a) 4 km/hr (b) 8 km/hr
+  ( c) 12 km/hr (d) 16 km/hr
+ 114. A cyclist drove one kilometre, with the wind in his 
+back, in 3 minutes and drove the same way back, 
+against the wind, in 4 minutes. If we assume that 
+the cyclist always puts constant force on the pedals, 
+how much time would it take him to drive 1 km 
+without wind?                 (SNAP, 2008)
+  ( a) 12 min3 ( b) 32 min7
+  ( c) 33 min7 ( d) 73 min12
+ 115. Ramesh travels 760 km to his home, partly by train 
+and partly by car. He takes 8 hours, if he travels 
+160 km by train and the rest by car. He takes 12 
+minutes more, if he travels 240 km by train and the 
+rest by car. What are the speeds of the car and the 
+train respectively?  (M.A.T., 2006)
+  (a) 90 km/hr, 60 km/hr (b)  100 km/hr, 80 km/
+hr
+  ( c) 80 km/hr, 70 km/hr (d)  100 km/hr, 90 km/
+hr
+ 116. Two sea trawlers left a sea port simultaneously in 
+two mutually perpendicular directions. Half an hour 
+later, the shortest distance between them was 17 km, 
+and another 15 minutes later, one sea trawler was 
+10.5 km farther from the origin than the other. Find 
+the speed of each sea trawler. (SNAP, 2008)
+  (a) 16 km/hr, 30 km/hr (b) 18 km/hr, 24 km/hr
+  ( c) 20 km/hr, 22 km/hr (d) 18 km/hr, 36 km/hr
+ 117. A runs twice as fast as B and B runs thrice as fast 
+as C. The distance covered by C in 72 minutes, will 
+be covered by A in  (C.P.O., 2007; R.R.B., 2006)   
+  (a) 12 minutes (b) 16 minutes
+  ( c) 18 minutes (d) 24 minutes 118. A ship, 40 kilometres from the shore, springs a leak 
+which admits 33 tonnes4 of water in 12 minutes. 
+60	tonnes	would	suffice	to	sink	her,	but	the	ship’s	
+pumps can throw out 12 tonnes of water in one 
+hour. Find the average rate of sailing, so that she 
+may reach the shore just as she begins to sink.
+(M.A.T. 2006, 2008)
+  (a) 11 km per hour2 ( b) 12 km per hour2
+  ( c) 13 km per hour2 ( d) 14 km per hour2
+ 119. Amit travelled back to home in a car, after 
+visiting his friend in a distant village. When he 
+started at his friend’s house the car had exactly 
+18 litres of petrol  in it. He travelled along at a 
+steady 40 kilometres per hour and managed a  
+10 kilometres per litre of petrol. As the car was old, 
+the fuel tank lost fuel at the rate of half a litre per 
+hour. Amit was lucky as his car stopped just in front 
+of his home because it had run out of fuel and he 
+only just made it. How far was it from his friend’s 
+home to Amit’s home?  (I.I.F.T., 2005)
+  (a) 150 km (b) 170 km
+  ( c) 180 km (d) None of these
+ 120. Two men starting from the same place walk at the 
+rate of 5 kmph and 5.5 kmph respectively. What 
+time will they take to be 8.5 km apart, if they walk 
+in the same direction?
+  ( a) 4 hrs 15 min (b) 8 hrs 30 min
+  ( c) 16 hrs (d) 17 hrs
+ 121.	A	walks	around	a	circular	field	at	the	rate	of	one	
+round per hour while B runs around it at the rate of 
+six rounds per hour. They start in the same direction 
+from	the	same	point	at	7.30	a.m.	They	shall	first	
+cross each other at :
+  ( a) 7.42 a.m. (b) 7.48 a.m.
+  ( c) 8.10 a.m. (d) 8.30 a.m.
+ 122. A and B start from the same point and in the same 
+direction at 7 a.m. to walk around a rectangular 
+field	400	m	×	300	m.	A and B walk at the rate of  
+3 km/hr and 2.5 km/hr respectively. How many 
+times shall they cross each other if they continue 
+to walk till 12 : 30 p.m.?  (Civil Services, 2004)
+  (a) Not even once (b) Once
+  ( c) Twice (d) Thrice
+ 123. There are 8 equidistant points A, B, C, D, E, F, G 
+and H in the clockwise direction on the periphery of 
+a circle. In a time interval t, a person reaches from 
+A to C with uniform motion while another person 
+reaches the point E from the point B during the same 
+time interval with uniform motion. Both the persons 
+move in the same direction along the circumference 
+TIME AND DISTANCE  577
+of the circle and start at the same instant. How much 
+time after the start, will the two persons meet each 
+other?  (Civil Services, 2006)
+  (a) 4t  (b) 7t
+  ( c) 9t  (d) Never
+ 124. A walks at 4 kmph and 4 hours after his start, B 
+cycles after him at 10 kmph. How far from the start 
+does B catch up with A?
+  ( a) 16.7 km (b) 18.6 km
+  ( c) 21.5 km (d) 26.7 km
+ 125. Paschim Express left Delhi for Mumbai at 14.30 hrs 
+travelling	 at	a	speed	of	60	kmph	and	August	Kranti	
+Express left Delhi for Mumbai on the same day at 
+16.30 hrs travelling at a speed of 80 kmph. How far 
+away from Delhi will the two trains meet (excluding 
+stoppages)?  (M.B.A., 2004)  
+  (a) 120 km (b) 360 km
+  ( c) 480 km (d) 500 km
+ 126. A thief is noticed by a policeman from a distance of 
+200 m. The thief starts running and the policeman 
+chases him. The thief and the policeman run at the 
+rate of 10 km and 11 km per hour respectively. What 
+is the distance between them after 6 minutes?
+  ( a) 100 m (b) 150 m
+  ( c) 190 m (d) 200 m 
+ 127. A bus is moving with a speed of 30 km/hr ahead 
+of a car with a speed of 50 km/hr. How many 
+kilometres apart are they if it takes 15 minutes for 
+the car to catch up with the bus?
+  (a) 5 km (b) 7.5 km
+  ( c) 12.5 km (d) 15 km
+ 128. A thief running at 8 km/hr is chased by a policeman 
+whose speed is 10 km/hr. If the thief is 100 metres 
+ahead of the policeman, then the time required for 
+the policeman to catch the thief will be
+  (a) 2 minutes (b) 3 minutes
+  ( c) 6 minutes (d) 10 minutes
+ 129. A thief steals a car at 2.30 p.m. and drives it at 60 
+kmph. The theft is discovered at 3 p.m. and the 
+owner sets off in another car at 75 kmph. When 
+will he overtake the thief? 
+  ( a) 4.30 p.m. (b) 4.45 p.m.
+  ( c) 5 p.m. (d) 5.15 p.m.
+ 130. Aryan runs at a speed of 40 metres/minute. Rahul 
+follows him after an interval of 5 minutes and runs 
+at a speed of 50 metres/minute. Rahul’s dog runs at 
+a speed of 60 metres/minute and starts along with 
+Rahul. The dog reaches Aryan and then comes back 
+to Rahul, and continues to do so till Rahul reaches 
+Aryan. What is the total distance covered by the 
+dog?  (Civil Services, 2005)
+  (a) 600 m (b) 750 m
+  ( c) 980 m (d) 1200 m 131. A thief, pursued by a policeman, was 100 m ahead 
+at the start. If the ratio of the speed of the policeman 
+to that of the thief was 5 : 4, then how far could the 
+thief go before he was caught by the policeman?
+(S.S.C., 2005)
+  (a) 80 m (b) 200 m
+  ( c) 400 m (d) 600 m
+ 132. A walks at a uniform rate of 4 km an hour; and 
+4 hours after his start, B bicycles after him at the 
+uniform rate of 10 km an hour. How far from the 
+starting point will B catch A? (C.P.O., 2005)
+  (a) 16.7 km (b) 18.6 km
+  ( c) 21.5 km (d) 26.7 km
+ 133. A passenger train runs at the rate of 80 kmph. It 
+starts from the station, 6 hours after a goods train 
+leaves the station. The passenger train overtakes the 
+goods train after 4 hours. The speed of goods train 
+is  (R.R.B., 2008)
+  (a) 32 km/hr (b) 45 km/hr
+  ( c) 50 km/hr (d) 64 km/hr
+ 134. An athlete claimed that his timing for a 100 m dash 
+should be corrected because the starting signal was 
+given	by	a	gun	fired	from	a	point	10	m	away	from	
+him and the timekeeper was standing close to the 
+gun. The error due to this could be (in seconds) 
+[Given: speed of sound = 300 m/s]
+  (a) 0.03 (b) 0.1
+  ( c) 0.5 (d) 0.7
+ 135. Sound waves travel at 300 m/s. Sound produced at 
+a point is heard by a person after 5 seconds while 
+the same sound is heard by another person after 6 
+seconds. What could be the maximum and minimum 
+distance between the two persons?
+  (a) 1.8 km, 0.15 km (b) 2.2 km, 0.20 km
+  ( c) 2.8 km, 0.25 km (d) 3.3 km, 0.3 km
+ 136. Two guns were fired from the same place at 
+an interval of 8 minutes, A person approaching 
+the place observes that 5 minutes 52 seconds 
+have elapsed between the hearing of the sound 
+of the two guns. If the velocity of the sound is  
+330 m/sec, the man was approaching the place at 
+what speed (in km/hr)?  (S.S.C., 2007)
+  (a) 24 (b) 27
+  ( c) 30 (d) 36
+ 137. Two cyclists start from the same place in opposite 
+directions. One goes towards north at 18 kmph and 
+the other goes towards south at 20 kmph. What time 
+will they take to be 47.5 km apart?
+  (a)  11 hrs4 ( b) 12 hrs4
+  ( c) 2 hrs. 23 min. (d) 12 hrs2
+578 QUANTITATIVE APTITUDE
+ 138. A and B are two stations 10 km apart. A man, P 
+starts from A and travels towards B at the rate of 3 
+km/hr, whereas another man Q starts from B and 
+travels to wards A at the rate of 2 km/hr. When 
+and where do they meet?  (P.C.S., 2008)
+  (a) After 2 hours, 6 km from A
+  ( b) After 3 hours, 9 km from A
+  ( c) After 122 hours, 7.5 km from A
+  ( d) After 2 hours, 4 km from A
+ 139. Two cars X and Y start from places A and B respectively 
+which are 700 km apart at 9 a.m. Both the cars run 
+at an average speed of 60 km/hr. Car X stops at  
+10 a.m. and again starts at 11 a.m. while the other 
+car continues to run without stopping. The two cars 
+cross each other at  (P.C.S., 2009)
+  (a) 2 : 40 p.m (b) 3 : 20 p.m
+  ( c) 4 : 10 p.m (d) 4 : 20 p.m
+ 140. A train started from station A and proceeded 
+towards station B at a speed of 48 km/hr. Forty-
+five	minutes	later	another	train	started	from	station	
+B and proceeded towards station a at 50 km/hr. If 
+the distance between the two stations is 232 km, at 
+what distance from station A will the trains meet?
+(M.A.T., 2009)
+  (a) 108 km (b) 132 km
+  ( c) 144 km (d) None of these
+ 141. The jogging track in a sports complex is 726 metres 
+in circumference. Deepak and his wife start from 
+the same point and walk in opposite directions at  
+4.5 km/hr and 3.75 km/hr respectively. They will 
+meet	for	the	first	time	in	
+  ( a) 4.9 min (b) 5.28 min
+  ( c) 5.5 min (d) 6 min
+ 142. A and B walk around a circular track. They start at 8 
+a.m. from the same point in the opposite directions. 
+A and B walk at a speed of 2 rounds per hour and 
+3 rounds per hour respectively. How many times 
+shall they cross each other before 9.30 a.m.?
+  ( a) 5 (b) 6
+  ( c) 7 (d) 8
+ 143. Two cyclists start on a circular track from a given 
+point but in opposite directions with speeds of 7 m/
+sec and 8 m/sec respectively. If the circumference 
+of the circle is 300 metres, after what time will they 
+meet at the starting point? (M.A.T., 2007)
+  (a) 20 sec (b) 100 sec
+  ( c) 200 sec (d) 300 sec  
+ 144. A distance of 425 km separates two trains moving 
+towards each other at a speed of 200 km/hr each. 
+What will be the distance between them after 1 hr 30 min, if they reduce their speed by half, every 
+half an hour?
+  (a) 75 km (b) 120 km
+  ( c) 150 km (d) 200 km
+Directions ( Questions 145 to 147 ): These questions are 
+based on the following information :
+  P and Q are 120 km apart. A starts from P towards 
+Q at 6 a.m. B starts from Q towards P at 11 a.m. on 
+the same day. A is 50 % faster than B. They cross 
+each other at 8 p.m.
+ 145. At what time will A reach his destination?
+  (a) Midnight (b) 2 a.m. the next day 
+  ( c) 11 p.m. (d) 11 a.m. the next day
+ 146. In reaching his destination, how many more hours 
+than A, will  B take?
+  (a) 8 (b) 9
+  ( c) 10 (d) 12
+ 147. A’s speed (in km/hr) is
+  (a) 4 (b) 4.5
+  ( c) 5 (d) 6
+ 148. Train X leaves New York at 1 A.M. and travels 
+east at a constant speed of x mph. If train Z 
+leaves New York at 2 A.M. and travels east, at 
+what constant rate of speed will train Z have 
+to travel in order to catch train X at exactly  
+5 : 30 A.M.?  (M.B.A., 2006)
+  (a) 5
+6x ( b) 9
+8x
+  ( c) 6
+5x ( d) 9
+7x
+  ( e) 3
+2x
+ 149. Two ladies simultaneously leave cities A and B 
+connected by a straight road and travel towards 
+each	other.	The	first	lady	travels	2	km/hr	faster	than	
+the second lady and reaches B one hour before the 
+second lady reaches A. The two cities A and B are 
+24 km apart. How many kilometres does each lady 
+travel in one hour?
+  (a) 5 km, 3 km (b) 7 km, 5 km
+  ( c) 8 km, 6 km (d) 6 km, 14 km
+ 150. Buses start from a bus terminal with a speed of 20 
+km/hr at intervals of 10 minutes. What is the speed 
+of a man coming from the opposite direction towards 
+the bus terminal if he meets the buses at intervals 
+of 8 minutes?  (S.S.C., 2010)
+  (a) 3 km/hr (b) 4 km/hr
+  ( c) 5 km/hr (d) 7 km/hr
+TIME AND DISTANCE  579
+ 151. Two men at points R and S, 76 km apart, set out at 
+the same time to walk towards each other. The man 
+at R walks uniformly at the rate of 14 km/hr ;2 the 
+man at S walks at the constant rate of 134 km/hr 
+for	the	first	hour,	at	334 km/hr for the second hour, 
+and so on, in arithmetic progression. If the men meet 
+x km nearer R than S in an integral number of hours, 
+then x is   (M.B.A., 2010)  
+  (a) 4 (b) 6
+  ( c) 8 (d) 10
+ 152. Two planes move along a circle of circumference 
+1.2 kms with constant speeds. When they move in 
+different directions, they meet every 15 seconds and 
+when they move in the same direction one plane 
+overtakes the other every 60 seconds. The speed of 
+the slower plane is  (M.B.A., 2004)
+  (a) 0.02 km/s (b) 0.03 km/s
+  ( c) 0.04 km/s (d) 0.05 km/s
+ 153. Two cyclists, k kilometres apart, and starting at the 
+same time, would be together in r hours if they 
+travelled in the same direction, but would pass 
+each other in t hours if they travelled in opposite 
+directions. The ratio of the speed of the faster cyclist 
+to that of the slower is  (M.B.A., 2011)
+  (a) rt
+rt+
+− ( b) –r
+rt
+  ( c) rt
+r+ ( d) r
+t
+ 154. A bus left X for point Y. Two hours later a car left 
+point X for Y and arrived at Y at the same time as 
+the bus. If the car and the bus left simultaneously 
+from the opposite ends X and Y towards each other, 
+they would meet 113 hours after the start. How 
+much time did it take the bus to travel from X to 
+Y?
+  (a) 2 hours (b) 4 hours
+  ( c) 6 hours (d) 8 hours
+ 155. Two trains starting at the same time from two stations 
+200 km apart and going in opposite directions cross 
+each other at a distance of 110 km from one of the 
+stations. What is the ratio of their speeds?
+  ( a) 9 : 20 (b) 11 : 9
+  ( c) 11 : 20 (d) None of these
+ 156. Two trains start from stations A and B and travel 
+towards each other at a speed of 50 kmph and 60 
+kmph respectively. A the time of their meeting, the second train had travelled 120 km more than the 
+first.	The	distance	between	 A and B is
+(R.R.B. 2006 ; C.P.O. 2005 ; M.A.T. 2009 ;  
+Bank P.O. 2008)
+  (a) 600 km (b) 1320 km
+  ( c) 1440 km (d) 1660 km
+ 157. Train A leaves Ludhiana for Delhi at 11 a.m, running 
+at the speed of 60 km/hr.  Train B leaves Ludhiana 
+for Delhi by the same route at 2 p.m. on the same 
+day, running at the speed of 72 km/hr. At what 
+time will the two trains meet each other?
+(M.A.T., 2008)
+  (a) 2 a.m. on the next day (b) 5 a.m. on the next day
+  ( c) 5 p.m. on the next day (d) None of these
+ 158. A train M leaves station X at 5 a.m and reaches 
+station Y at 9 a.m. Another train  N leaves station 
+Y at 7 a.m. and reaches station X at 10.30 a.m. At 
+what time do the two trains cross each other?
+(M.A.T., 2006)
+  (a) 7.36 a.m (b) 7.56 a.m
+  ( c) 8.36 a.m (d) 8.56 a.m
+ 159. Train A travelling at 60 km/hr leaves Mumbai for 
+Delhi at 6 p.m. Train B travelling at 90 km/hr also 
+leaves Mumbai for Delhi at 9 p.m. Train C leaves 
+Delhi for Mumbai at 9 p.m. If all the three trains 
+meet at the same time between Mumbai and Delhi, 
+then what is the speed of train C if the distance 
+between Delhi and Mumbai is 1260 km?
+  (a) 60 km/hr (b) 90 km/hr
+  ( c) 120 km/hr (d) 135 km/hr
+ 160. Amit starts from a point A and walks to another 
+point B and then returns from B to A by his car and 
+thus takes a total time of 6 hours and 45 minutes. If 
+he had driven both ways in his car, he would have 
+taken 2 hours less. How long would it take for him 
+to walk both ways?  (Civil Services, 2007)
+  (a) 7 hours 45 minutes (b) 8 hours 15 minutes
+  ( c) 8 hours 30 minutes (d) 8 hours 45 minutes
+ 161. Reena	leaves	office	at	6.00	p.m.	and	catches	a	6.30	
+p.m. local train that arrives in her town at 7.00 p.m. 
+Her father leaves home to pick her up at 7.00 p.m. 
+from the station as she gets off the train. Yesterday, 
+Reena	left	her	office	early	and	took	a	6.00	p.m.	train	
+and arrived at 6.30 p.m. As her father was not there 
+to pick her up, she started walking towards home. 
+Her father left home at the usual time, saw her 
+daughter walking, turned around, picked her up 
+and drove home, arriving there 10 minutes earlier 
+than the usual. For how long did Reena walk before 
+her father picked her up?
+  (a) 10 min (b) 15 min
+  ( c) 20 min (d) 25 min
+580 QUANTITATIVE APTITUDE
+ 162. On return from a business trip, Mr X was to be 
+picked up from the railway station by his coach -
+man.	However,	 his	meeting	having	finished	before	
+schedule, he left his destination earlier by catching an 
+earlier train as a result of which he arrived 2 hours 
+early. Immediately on arrival he rang up home for 
+the coach and was told that it had just left in order 
+to be exactly in time for the train by which he was 
+scheduled to come. To save time he started walk -
+ing home ward a 4 mph. On the way he met the 
+coachman who brought him home an hour before 
+schedule. How far is Mr X’s house from the railway 
+station?
+  (a) 12 miles  (b) 16 miles
+  ( c) 18 miles (d) 24 miles
+ 163. A train approaches a tunnel AB. Inside the tunnel 
+is a cat located at a point that is 3
+8 of the distance 
+AB measured from the entrance A. When the train 
+whistles, that cat runs. If the cat moves to the entrance 
+A of the tunnel, the train catches the cat exactly at 
+the entrance. If the cat moves to the exit B, the train 
+catches the cat at exactly the exit. The ratio of the 
+speed of the train to that of the cat is of the order
+  (a) 3 : 1 (b) 4 : 1
+  ( c) 5 : 1 (d) None of these
+ 164. The speed of a railway engine is 42 km/hr when 
+no compartment is attached and the reduction 
+in speed is directly proportional to the square 
+root of the number of compartments attached. If 
+the speed of the train carried by this engine is  
+24 km/hr with 9 compartments attached, the 
+maximum number of compartments that the engine 
+can pull is
+  (a) 35 (b) 41
+  ( c) 48 (d) None of these
+Direction ( Questions 165-166 ): These questions are based 
+on the following information:        (C.A.T., 2005)
+  Ram and Shyam run a race between points A and B, 
+5 km apart. Ram starts at 9 a.m. from A at a speed 
+of 5 km/hr, reaches B and returns to A at the same 
+speed. Shyam starts at 9 : 45 a.m. from A at a speed 
+of 10 km/hr, reaches B and comes back to A at the 
+same speed.
+ 165. At what time do Ram and Shyam meet each other?
+  (a) 10 a.m. (b) 10 : 10 a.m.
+  ( c) 10 : 20 a.m. (d) 10 : 30 a.m.
+ 166. At what time does Shyam overtake Ram?
+  (a) 10 : 20 a.m. (b) 10 : 30 a.m.
+  ( c) 10 : 40 a.m. (d) 10 : 50 a.m.
+ 167. A man can walk up a ‘moving-up’ escalator in 30 
+seconds. The same man can walk down this ‘moving-
+up’ escalator in 90 seconds. Assume that his walking 
+speed is same upwards and downwards. How much time will he take to walk up the escalator, when it 
+is not moving?
+  (a) 30 sec (b) 45 sec
+  ( c) 60 sec (d) 90 sec
+ 168. A hare pursued by a hound is 60 of her own leaps 
+before him. When the hare takes 4 leaps, the hound 
+takes 3. In one leap, the hare goes 314 metres and 
+the hound 324 metres. In how many leaps will the 
+hound overtake the hare?
+  (a) 84 (b) 188
+  ( c) 252 (d) 356
+ 169. Arun had ridden one-third the total distance of his 
+trip	when	his	scooter	got	punctured.	 He	finished	
+the journey on foot, spending twenty times as long 
+walking as he had spent riding. What was the ratio 
+of his riding speed to his walking speed?
+  (a) 4 : 1 (b) 5 : 1
+  ( c) 10 : 1 (d) 20 : 1
+ 170. A car overtakes a bus travelling from Delhi to Jaipur 
+at 4 : 30 p.m. The car reaches Jaipur at 6 : 00 p.m. 
+After stopping there for 1 hour, it starts back towards 
+Delhi and meets the same bus at 7 : 30 p.m. which 
+was moving towards Jaipur at that time. If both 
+the bus and the car were travelling with uniform 
+speeds on the same route, at what time would the 
+bus reach Jaipur?
+  (a) 8 : 30 p.m. (b) 9 : 00 p.m.
+  ( c) 9 : 15 p.m. (d) 9 : 30 p.m.
+ 171. If	Karan	travels	at	a	speed	of	60	kmph	and	covers	a	
+distance in 9 hrs., then how much time will he take 
+to travel the same distance at a speed of 90 kmph?
+[Indian Railway Gr. ‘D’ Exam, 2014]
+(a) 8 hrs (b) 6 hrs
+(c) 12 hrs (d) 9 hrs
+ 172.  The speed of a bus is 72 kmph. The distance covered 
+by the bus in 5 sec is 
+[Indian Railway Gr. ‘D’ Exam, 2014]
+(a) 50 m (b) 74.5 m
+(c) 100 m (d) 60 m
+ 173. A man travels for 5 hours 15 minutes. If he covers 
+the	first	half	of	the	journey	at	60km/h	and	rest	at	
+45km/h. Find the total distance travelled by him.
+[SSC—CHSL (10 + 2) Exam, 2015]
+(a) 102876 km (b) 189 km
+(c) 378 km (d) 270 km 
+ 174. Ashok left from place A for place B at 8 a.m. and 
+Rahul left place B for place A at 10.00 a.m. the dis -
+tance between place A and B is 637 km. If Ashok and 
+Rahul are travelling at a uniform speed of 39kmph 
+and 47 kmph respectively, at what time will they 
+meet? [IBPS—Bank Spl. Officers (IT) Exam, 2015]
+TIME AND DISTANCE  581
+(a) 5 : 30 pm (b) 4 : 30 pm
+(c) 5 pm (d) 4 pm
+ 175. A car goes 20 metres in a second. Find its speed in 
+km/hr [SSC—CHSL (10+2) Exam, 2015]
+(a) 18 (b) 72
+(c) 36 (d) 20 
+ 176. Two men P and Q start a journey form same place 
+at a speed of 3 km/hr and 31
+2km/hr respectively. 
+If they move in the same direction then what is the 
+distance between them after 4 hours?
+[IDBI—Executive Officer’s Exam, 2015]
+(a) 3 km (b) 21
+2 km
+(c) 2 km (d) 1
+2 km
+ 177. Rohan covers 2
+3rd of a certain distance in 2 hours 
+30 minutes at the rate of x kmph. He covers the 
+remaining distance at the rate of ( x + 2) kmph in 
+50 minutes. What is the total distance?
+[RBI Officer’s Gr. ‘B’ (Phase I) Exam, 2015]
+(a) 21 km (b) 18 km
+(c) 16 km (d) 15 km
+ 178. To reach point B from point A. At 4pm, Sara will 
+have to travel at an average speed of 18 kmph. 
+She will reach point B at 3 pm if she travels at an 
+average speed of 24 kmph. At what average speed 
+should Sara travel to reach point B at 2pm?
+[IBPS—Bank PO/MT (Pre.) Exam, 2015]
+(a) 36 kmph (b) 28 kmph
+(c) 25 kmph (d) 30 kmph
+ 179. A student goes to school at the rate of 21
+2 km/h 
+and reaches 6 min late. If he travels at the speed of 
+3km/h he is 10 min early. What is the distance to 
+the school ? [SSC—CHSL (10+2) Exam, 2015]
+(a) 4 km  (b) 31
+4km
+(c) 1 km (d) 31
+2km 
+ 180. Kim	and	OM	are	travelling	from	point	A	to	B,	which	
+are	400	km	apart,	travelling	 at	a	certain	speed	Kim	
+takes one hour more than Om to reach point B. If 
+Kim	doubles	her	speed	she	will	take	1	hour	30	mins	
+less than Om to reach point B. At what speed was 
+Kim	driving	from	point	A	to	B?	(In	kmph)
+[IBPS—Bank PO (Pre.) Exam, 2015]
+(a) 90 kmph (b) 70 kmph
+(c) 160 kmph (d) 80 kmph 181. A car covers 650 km in 12 hours and other 850 km 
+in 18 hours. Find the average speed of the car.
+[ESIC—UDC Exam, 2016]
+(a) 47 kmph (b) 50 kmph
+(c) 48 kmph (d) 52 kmph
+ 182. A vehicle travels at the rate of 80 kmph. What 
+distance will it travel in 15 minutes?
+[ESIC—UDC Exam, 2016]
+(a) 20000 metre (b) 25000 metre
+(c) 24000 metre (d) 22000 metre  
+ 183. Aryan covers a certain distance in 1 hour 30 minutes. 
+He covers two thirds of it at the rate of 4 kmph and 
+remaining distance at the rate of 5 kmph. Find the 
+total distance.   [ESIC—UDC Exam, 2016]
+(a) 6.5 km (b) 6.6 km
+(c) 6.3 km (d) 6.4 km
+ 184. Rani goes to school from her house in 30 minutes. 
+Raja takes 45 minutes in covering the same distance. 
+Find the ratio between time taken by Rani and Raja.
+[ESIC—UDC Exam, 2016]
+(a) 2 : 3 (b) 4 : 3
+(c) 3 : 2 (d) 1 : 3
+ 185. The speeds of John and Max are 30 km/h and 40 
+km/h. Initially Max is at a place L and John is at a 
+place M. The distance between L and M is 650 km. 
+John started his journey 3 hours earlier than Max to 
+meet each other. If they meet each other at a place 
+P somewhere between L and M, then the distance 
+between P and M is:
+[SBI—Jr. Associates (Pre.) Exam, 2016]
+(a) 220 km (b) 250 km
+(c) 330 km (d) 320 km
+ 186. A	car	travels	the	first	one	third	of	a	certain	distance	
+with a speed of 10 km/hr, the next one third distance 
+with a speed of 20 km/hr and the last one third 
+distance with a speed of 60 km/hr. The average 
+speed of the car for the whole journey is
+[CDS, 2016]
+(a) 18 km/hr (b) 24 km/hr
+(c) 30 km/hr (d) 36 km/hr 
+ 187. With a uniform speed, a car covers a distance in  
+8 hours. Had the speed been increased by 4 km/
+hr, the same distance could have been covered in  
+7 hours and 30 minutes. What is the distance 
+covered?  [CDS, 2016]
+(a) 420 km (b) 480 km
+(c) 520 km (d) 640 km
+ 188. A thief is noticed by a policeman from a distance of 
+200 m. The thief starts running and the policeman 
+chases him. The thief and the policeman chases 
+him. The thief and the policeman run at the speed 
+582 QUANTITATIVE APTITUDE
+ANSWERS
+ 1. (b) 2. (b) 3. (b) 4. (d) 5. (b) 6. (d) 7. (d) 8. (b) 9. (c) 10. (b)
+ 11. (c) 12. (b) 13. (e) 14. (b) 15. (b) 16. (e) 17. (d) 18. (b) 19. (b) 20. (b)
+ 21. (a) 22. (b) 23. (c) 24. (d) 25. (a) 26. (a) 27. (c) 28. (c) 29. (c) 30. (a)
+ 31. (d) 32. (d) 33. (c) 34. (b) 35. (a) 36. (c) 37. (c) 38. (d) 39. (c) 40. (b)
+ 41. (b) 42. (a) 43. (c) 44. (d) 45. (d) 46. (a) 47. (d) 48. (c) 49. (d) 50. (e)
+ 51. (d) 52. (a) 53. (c) 54. (d) 55. (c) 56. (c) 57. (a) 58. (b) 59. (d) 60. (b)
+ 61. (b) 62. (b) 63. (c) 64. (b) 65. (e) 66. (d) 67. (d) 68. (d) 69. (a) 70. (b)
+ 71. (b) 72. (b) 73. (c) 74. (b) 75. (d) 76. (a) 77. (d) 78. (a) 79. (b) 80. (c)
+ 81. (b) 82. (d) 83. (b) 84. (b) 85. (b) 86. (a) 87. (c) 88. (b) 89. (d) 90. (c)
+ 91. (c) 92. (e) 93. (b) 94. (d) 95. (b) 96. (a) 97. (c) 98. (b) 99. (b) 100. (b)
+ 101. (b) 102. (a) 103. (a) 104. (b) 105. (b) 106. (a) 107. (c) 108. (a) 109. (d) 110. (c)
+ 111. (a) 112. (b) 113. (b) 114. (c) 115. (b) 116. (a) 117. (a) 118. (d) 119. (d) 120. (d)
+ 121. (a) 122. (b) 123. (b) 124. (d) 125. (c) 126. (a) 127. (a) 128. (b) 129. (c) 130. (d)
+131. (c) 132. (d) 133. (a) 134. (a) 135. (d) 136. (b) 137. (a) 138. (a) 139. (b) 140. (b)
+ 141. (b) 142. (c) 143. (d) 144. (a) 145. (b) 146. (c) 147. (d) 148. (d) 149. (c) 150. (c)
+151. (a) 152. (b) 153. (a) 154. (b) 155. (b) 156. (b) 157. (b) 158. (b) 159. (c) 160. (d)
+161. (d) 162. (d) 163. (b) 164. (c) 165. (b) 166. (b) 167. (b) 168. (c) 169. (c) 170. (b)
+171. (b) 172. (c) 173. (d) 174. (b) 175. (b) 176. (c) 177. (d) 178. (a) 179. (a) 180. (d)
+181. (b) 182. (a) 183. (d) 184. (a) 185. (c) 186. (a) 187. (b) 188. (a) 189. (d) 190. (c)
+191. (c)
+SOLUTIONSof 10km/hr and 11 km/hr respectively. What is the 
+distance between them after 6 minutes? [CDS, 2016]
+(a) 100m (b) 120m
+(c) 150m (d) 160m
+ 189. A man performs 2/15 of the total journey by rail, 
+9/20 by bus and the remaining 10 km, on the cycle. 
+His total journey is
+[UPSSSC—Lower Subordinate (Pre.) Exam, 2016]
+(a) 31.2 km (b) 38.4 km
+(c) 32.8 km (d) 24 km 
+ 190. Ramesh is walking at a speed of 10 kilometres 
+per hour. After every kilometer he takes rest for 5 minutes. The time taken to cover a distance of 5 
+kilometres by Ramesh is
+[DMRC—Customer Relationship Assistant (CRA) Exam, 2016]
+(a) 30 minutes (b) 35 minutes
+(c) 50 minutes  (d) 55 minutes 
+ 191. If a runner takes as much time in running 20 metres 
+as the car takes in covering 50 metres. The distance 
+covered by the runner during the time the car covers 
+1 km is
+[DMRC—Jr. Engineer (Electrical) Exam, 2016]
+(a) 400 metres  (b) 40 metres
+(c) 440 metres (d) None of these 
+ 1. 30.6 km/hr =5 15330.6 m/sec = m/sec18 18× = 8.5 m/sec.
+ 2. Speed =150m/sec = 6 m/sec25
+       ×=    18 108= 6 km/hr
+55 km/hr = 21.6 km/hr.
+ 3. Speed = 2924km/hr = 68 km/hr.43
+ 4. A’s speed = 72 km/hr = 572 m/sec = 20 m/sec.18×
+  B’s speed = 25 m/sec.
+  Difference = (25 – 20) m/sec = 5 m/sec. 5. Distance covered = 65 km = 65000 m.
+  Time taken = 2 hrs 10 min
+        = [(2 × 60) + 10] min = 130 min.
+  \ Speed = 65000m/min = 500 m/min.130
+ 6. 1 yard = 0.9144 m ⇒ 100 yards = (100 × 0.9144) m = 91.44 m.
+  \ Required difference = (100 – 91.44) m = 8.56 m.
+ 7. 25 m/sec = 1825 km/hr = 90 km/hr.5×
+  And, 25 m/sec = (25 × 60) m/min = 1500 m/min.
+  So, all the three speeds are equal.
+ 8. Speed = 
+×600m/sec = 2 m/sec5 60
+TIME AND DISTANCE  583
+         ×18= 2 km/hr = 7.2 km/hr.5
+ 9. Required time = 432hours = 9 hours.48
+ 10. Speed of the bike = 180km/hr = 45 km/hr.4
+  Speed of the bicycle = 145 km/hr 7.5 km/hr.6×=
+  \ Required distance = (7.5 × 8) km = 60 km.
+ 11. Let the speeds of the car, train and bus be 5 x, 9x and 4 x 
+km/hr respectively.
+  Then, 59472 6 72 12.3xxxxx++=⇔=⇔ =
+  \ Speed of the car = 60 km/hr ;
+     speed of the train = 108 km/hr.
+  Average speed of car and train
+  = 60 108km/hr = 84 km/hr.2+ 
+ 12. Required ratio = (65 × 8) : (70 × 4) = 520 : 280 = 13 : 7.
+ 13. Speed of the train = 1125
+15km/hr = 75 km/hr.
+  Speed of the bus = 175 km/hr = 25 km/hr.3×
+  Distance covered by the bus in 60 min = 25 km.
+  Distance covered by the bus in 36 min
+  = 2536 km = 15 km.60× 
+ 14. Quantity of petrol consumed by both the motorbikes
+  = 294 208litres = 11 litres.42 52+ 
+  \ Total amount spent on petrol = Rs (48 × 11) = ` 528. 
+ 15. Time taken = 3 hrs 15 min = 1 133 hrs = hrs.44
+  \ Required distance = 1340 km = 130 km.4×
+ 16. Required distance
+   = AD  22()()AE DE +  
+   = 22(30) (30) +
+   = 900 900 1800+=
+   = 30 2 miles.
+ 17. Distance	covered	by	the	first	plane	till	2	P.M.,	i.e.,	in	2	
+hrs = (500 × 2) miles = 1000 miles.
+  Distance covered by the second plane till 2 P.M., i.e., in 
+131 hrs = 400 × miles = 600 miles.22
+  \ Required distance
+   = AB = 22(1000) (600) +
+   = 1000000 360000 +30C D 20
+A B10 E 2030   = 1360000 miles = 200 34 miles
+	 		 =	 1166	miles	≈	1200	miles.
+ 18. Time taken to cover 1300 km = 1300hrs = 20 hrs.65
+  Halt time = (24 – 20) hrs = 4 hrs.
+  Halting time at each junction = 4 60min = 30 min.8×
+ 19. Suppose Jane travelled x miles by water, 4
+7x miles on 
+foot and 2
+5x miles on horseback.
+  Then, x + += ⇔ =4 2 693036 30367 5 35xx x
+  × ⇔= = 3036 351540.69x
+  \ Distance travelled on foot = 41540 miles = 880 miles.7×
+ 20. Required time = 13
+8
+58.1 10seconds = 2.7 × 10 sec
+3.0 10 ×× 
+           = 8
+4 2.7 10hrs = 7.5 × 10 hrs.60 60 ×× 
+ 21. For the distance to be minimum, the club must lie between 
+Akash’s home and school.
+  Hence, required distance = (12 – 7) km = 5 km.
+ 22. Actual time taken for the journey
+  = 4 hrs 15 min – (10 + 2 × 5 + 3) min
+  = 4 hrs 15 min – 23 min = 3 hrs 52 min = 26 1163 hrs = hrs.30 30
+  \ Average speed = 580 30km/hr = 50 km/hr3 116× .
+ 23. Deepa’s original speed = 30 km/hr.
+  Deepa’s new speed = (30 + 10) km/hr = 40 km/hr.
+  Distance = (30 × 6) km = 180 km.
+  Hema’s original speed = 180km/hr = 45 km/hr.4
+  Hema’s new speed 
+= (45 + 5) km/hr = 50 km/hr.
+  Difference in time 
+= 180 180 9– hrs = hrs40 50 10 = 960 min = 54 min.10×
+ 24. Net height ascended in 2 min = (6 – 3) m = 3 m.
+  Net height ascended in 36 min = 336 m 54 m.2×=
+  In the 37th min, the monkey ascends 6 m and reaches the 
+top.
+  Hence, total time taken = 37 minutes.A
+O B 6001000
+584 QUANTITATIVE APTITUDE
+ 25. Time taken to cover 60 miles = 80 min = 4hrs.3
+  \ Speed of the train = 3604× mph = 45 mph.
+  Speed of the aeroplane = (2 × 45) mph = 90 mph.
+  Distance covered by the aeroplane in 60 min = 90 miles.
+  Distance covered by the aeroplane in 20 min
+       = 9020 miles = 30 miles.60× 
+ 26. Speed = Distance 1–.Timepqr⇒=
+ 27.  Let the required number of days be x.
+  More distance, More days required (Direct Proportion)
+  More speed, Less days required (Indirect Proportion)
+  More resting hours, More days required (Direct Proportion)
+  Distance                1 : 2
+Speed                     2  : 1 : : 40 :
+Resting hours       9  :  18x
+
+
+  \    1 × 2 × 9 × x = 
+2 × 1 × 18 × 40 ⇔ x = 2 18 4080.29××=×
+ 28. Time taken to cover 150 km = (1 hr 30 min + 10 min)  
+                     = 1 hr 40 min = 251 hr = hr.33
+  Time taken to cover (150 × 6) i.e., 900 km
+             = 56 hrs.3× = 10 hrs.
+  Remaining 100 km is covered in 1 hour.
+  Total time taken = (10 + 1) hrs = 11 hrs.
+ 29. Distance = Speed x Time = 506 km = 5 km.60×
+  \ Required time = Distance 5 1hrs = hr = 30 min.Speed 10 2=
+ 30. Ratio of speeds = 550 18 33: 60 33 : 44 3 : 4.60 5 45  × ×= =     
+ 31.  Let the speeds of two trains be 7 x and 8 x km/hr.
+  Then, 400 1008 100 12.5.48xx= = ⇒= = 
+  \	Speed	of	first	train	=	(7	×	12.5)	km/hr	=	87.5	km/hr.
+ 32. Total distance travelled 1150 2 70 122  = × +×    
+  miles = (125 + 105) miles = 230 miles.
+ 33. Number of gaps between 21 telephone posts = 20.
+  Distance travelled in 1 minute = (50 × 20) m = 1000 m = 1 km.
+  \ Speed = 60 km/hr.
+ 34. Distance 111100 feet 2420 feet.5
+=× =
+ 35. Time taken to cover 600 km 600hrs100= = 6 hrs.  Number of stoppages = 600– 1 7.75=
+  Total time of stoppage = (3 × 7) min = 21 min.
+  Hence, total time taken = 6 hrs 21 min.
+ 36. Let the distance covered by the cyclist be x and the time 
+taken be y. Then,
+  Required ratio 1
+1 2: : 1 1 : 4.24xx
+yy= ==
+ 37.	Distance	 covered	in	first	2	hours	=	(70	×	2)	km	=	140	km.
+  Distance covered in next 2 hours = (80 × 2) km = 160 km.
+  Remaining distance = 345 – (140 + 160) = 45 km.
+	 	Speed	 in	the	fifth	hour	=	90	km/hr.
+  Time taken to cover 45 km = 45 1hr = hr.90 2
+   \ Total time taken = 112 2 4 hrs.22++ =
+ 38. This is a question on uniform retardation (as it is given 
+that	the	car	slows	down	at	a	fixed	rate)
+  If v	is	the	final	velocity,	 u is the initial velocity, a is the 
+uniform acceleration (or retardation), t is the time and s 
+is the distance covered, we have :
+   v = u + at        and       s = ut + 21
+2at
+  Here, v = 0, u = 24 m/s, a = – 3 m/s2
+  \ 0 = 24 – 3 t ⇒ 3t = 24  ⇒ t = 8.
+  And, s = 2 124 8 (– 3) 8 m = (192 – 96) m = 96 m.2×+ × ×
+ 39. Total time taken
+  = hours32
+55xx x
+yy y++     
+  = 6 10 15 55hours =32 6xxx xxx
+yyy y++  ++    hours
+  = 31hours.6x
+y
+
+  \ 31 61.6 31xx
+yy=⇔ =
+ 40. Average speed = Total distance covered
+Total time taken  
+ = 4 9 400 14400m/min = m/min88 + 96 + 89 + 87 360××    
+   = 40 m/min.
+ 41. Time taken by the express train to cover 600 km
+               = 600hrs = 6 hrs.100
+  Number of stoppages = (600 ÷ 75) – 1 = 7.
+  Duration of stoppage = (3 × 7) min = 21 min.
+  Total time taken = 6 hrs 21 min.
+  Total time taken by local train to cover 50 km (with 
+stoppages) = 1 hr 2 min.
+TIME AND DISTANCE  585
+  So, the local train covers (50 × 6) = 300 km in 6 hr 12 min.
+  In remaining 9 min, it covers 509 km = 7.5 km.60× 
+  \ Required distance = (300 + 7.5) km = 307.5 km.
+ 42. Let the required number of hours be n.
+	 	Clearly,	 the	car	covers	40	km	in	first	hour,	45	km	in	the	
+second hour, 50 km in the third hour, and so on.
+  Thus, we have :  
+40 + 45 + 50 + ......... upto n terms = 385.
+	 	This	 is	an	A.P.	with	first	term	 a = 40, common difference 
+d = 5.
+  \ Sn = [2 40 ( – 1) 5]2nn ×+
+  So, [80 5 ( – 1)]2nn +  = 385 ⇔ 80 n + 5 n2 – 5 n = 770 ⇔ 
+5n2 + 75 n – 770 = 0
+   ⇔ n2 + 15 n – 154 = 0 ⇔ n2 + 22 n – 7n – 154 = 0
+   ⇔ n(n + 22) – 7 ( n + 22) = 0 ⇔ (n + 22) ( n – 7)
+                                   = 0 ⇔ n = 7.
+  Hence, required number of hours = 7.
+ 43. Total distance travelled in 12 hours = (35 + 37 + 39 + .... 
+upto 12 terms).
+	 	This	 is	an	A.P.	with	first	term,	 a = 35, number of terms, 
+n = 12, common difference, d = 2.
+  \ Required distance 
+                = 12[2 35 (12 – 1) 2] 6(70 22) 552 km.2× + ×= + =
+ 44. Time taken to cover a distance is inversely proportional 
+to the speed.
+  Let the required time be x min.
+  Then, 50 : 55 : : x : 44 ⇔ 55x = 50 × 44  
+⇔ x = 50 44min = 40 min.55×
+ 45. Ratio of speeds = 2 : 3 : 4.  
+\ Ratio of times taken = 111: : 6:4:3 .234=
+ 46. Ratio of speeds = 3 : 4.  
+Ratio of times taken = 11: 4:3 .34=
+  Let A and B take 4 x and 3 x minutes respectively to reach 
+a destination.
+  Then, 4 x – 3x = 20 ⇔ x = 20.
+  \ Time taken by A = 4x = (4 × 20) min = 80 min = 11 hr.3
+ 47. Let the speed of steam engine train be x.
+  Then, speed of electric train = 125% of x = 5.4x
+  Time taken by steam engine = 4 hr 25 min = 25 54 hr = 4 hr60 12
+  Let the time taken by electric train be t hours.
+  Then, x : 5 5 5 53:: :4 1 : :: :4 12 4 12xtt ⇔  ⇔	5 53
+4 12t=  ⇔ 53 4 53 83 hr.12 5 15 15t= ×==
+ 48. Suppose B takes x hours to walk d km.
+  Then, A takes ( x + 2) hours to walk d km.
+  A’s speed = km/hr and B's speed = km/hr.2dd
+xx   +  
+  A’s new speed = 2km/hr.2d
+x
++
+  \ –12
+2dd
+dd
+xx=   +   ⇔ 2–12xx+= 
+             ⇔	x – 2 = 2 ⇔ x = 4.
+ 49.  Speed = 6010 km/hr 50 km/hr.12×=  
+New speed = (50 – 5) km/hr = 45 km/hr.
+  \ Time taken = 10 2 1hr 60 min = 1345 9 3  =×       min
+               = 13 min 20 sec.
+ 50. Distance covered in 2 hrs 15 min, i.e., 
+  192 hrs = 80 hrs = 180 hrs.44×
+  Time taken to cover remaining distance
+  = 350 180 17hrs hrs60 6− =   = 52 hrs 2 hrs 50 min.6=
+  Total time taken = (2 hrs 15 min + 2 hrs 50 min) = 5 hrs 5 min.
+  So, Anna reached city A at 10.25 a.m.
+ 51. Distance = (240 × 5) km = 1200 km.
+  \ Required speed = 31200 km/hr = 720 km/hr.5× 
+ 52. Time required = (2 hrs 30 min – 50 min)
+           = 1 hr 40 min = 213 hrs.
+  \ Required speed = 350 km/hr = 30 km/hr.5×
+   Original speed = 250 km/hr = 20 km/hr.5×  
+  \  Difference in speed = (30 – 20) km/hr = 10 km/hr.
+ 53. Remaining distance = 3 km
+  and Remaining time = 1145 min = 15 min = hour.34×
+  \ Required speed = (3 × 4) km/hr = 12 km/hr.
+ 54. Let the total journey be x km.
+  Then, 376.5 12 7 20 6.55 20xxx xx + + = ⇔ + +×
+                           = 20 x ⇔ x = 130 km.
+ 55. Time taken to travel 45 km = 45 9 1hr = hr = 2 hr20 4 4
+                      = 2 hr 15 min.
+586 QUANTITATIVE APTITUDE
+  Remaining time = (3 hr – 2 hr 15 min) = 45 min.
+  Hence, required speed = 45km/min = 1 km/min.45
+ 56. Time taken to travel 25 km = 25 5hr = hr.40 8
+  Remaining time = 531 – hr = hr.88
+  \ Required speed = 821 km/hr = 56 km/hr.3×
+ 57. Total distance = (70 + 50) miles = 120 miles.
+  Average speed = 50 miles/hour.
+  Required time of journey = 120 12 2hr = hr 250 5 5=  hr
+                         = 2 hr 24 min.
+  Time taken to cover 50 miles 
+ = 11 hr = 1 hr 30 min.2
+  \ Remaining time = (2 hr 24 min – 1 hr 30 min) = 54 min.
+ 58. Let the total distance be x km. Then,
+   11
+2210 2021 24 21 24xxxx+ =⇒+ =
+  ⇒	168 2015 168 20 224 km.15xx× = × ⇒= = 
+ 59. Let the length of the journey be x km. Then,
+  12
+5 335 5 5 360.60 80 180 120 360xxxx xx + =⇒ + =⇒ =⇒=
+ 60. Let the total distance be 3 x km.
+  Then, 47 47 471.3 4 5 60 60 60xxx xx + + =⇔ =⇔ =
+	 	\  Total distance = (3 × 1) km = 3 km.
+ 61. Let the distance travelled by the train be x km.
+  Then, distance travelled by bus = (285 – x) km.
+  \ 285 – (285 – )6 3040 55 8 11xx xx + =⇔ + = 
+  ⇔ 11 (285 – ) 83088xx+=
+  ⇔ 3135 – 11 x + 8x = 2640 ⇔ 3x = 495 ⇔ x = 165.
+  Hence, distance travelled by train = 165 km.
+ 62. Let A’s speed = x km/hr. Then, B’s speed = (7 – x) km/hr.
+  So, 24 2414(7 – )xx+=  ⇔	24 (7 – x) + 24 x = 14 x (7 – x)
+  ⇔ 14 x2 – 98 x + 168 = 0 
+⇔ x2 – 7x + 12 = 0
+  ⇔ (x – 3) ( x – 4) = 0 
+⇔ x = 3 or x = 4.
+  Since A is faster than B, so A’s speed = 4 km/hr and B’s 
+speed = 3 km/hr.
+ 63.  Speed on return trip = 150% of 40 = 60 kmph.
+  \ Average speed  = 2 40 60 4800km/hr = km/hr = 48 km/hr.40 60 100××  +  
+ 64. Average speed = 2 500 700 1750km/hr = km/hr500 700 3××    +  
+      = 1583 km/hr.3
+ 65. Average speed = 2 56 53 5936km/hr = km/hr56 53 109××  +  
+	 		 													 =	54.45	km/hr	≈	54.5	km/hr.
+ 66. Average speed
+  = 5 13265 4 65 24km/hr = km/hr = km/hr.5 13 4 23 23
+24××   ×      +
+  Total time taken = 4 hr 36 min = 36 3 234 hr = 4 hr = hr.60 5 5
+  Total distance covered uphill and downhill
+     = 65 23km = 13 km.23 5× 
+  \ Distance walked uphill = 13 1km = 6 km.22
+ 67. Time taken to cover 150 km in going trip
+  = 20 1 103 hr 20 min = 3 hr = 3 hr = hr.60 3 3
+  Speed in going trip = 3150 km/hr = 45 km/hr.10× 
+  Time taken to cover 150 km in return trip = 4 hr 10 min.
+     = 1 254 hr = hr.66
+  Speed in return trip = 6150 km/hr = 36 km/hr.25× 
+  \ Average speed
+  = 2 45 36 2 45 36km/hr = km/hr45 36 81×× ××   +   = 40 km/hr.
+  Required difference = (45 – 40) km/hr = 5 km/hr.
+ 68.  Let the speed in return journey be x km/hr.
+  Then, speed in onward journey = 125 5km/hr.100 4xx=  
+  Average speed = 5210 4km/hr = km/hr.5 9
+4xxx
+xx××    +
+  \	800 9 9800 16 45.10 16 10xx × × = ⇔= =  ×  
+  So, speed in onward journey
+       = 545 km/hr = 56.25 km/hr.4×
+ 69. Time taken = 5 hrs 25 min = 65
+12 hrs.
+TIME AND DISTANCE  587
+  Let the required distance be x km.
+  Then, 65 6501110 1 12 12xxx += ⇔ =  ⇔ 325 614 km.66 66x==
+ 70. Total distance travelled = (50 × 1 + 48 × 2 + 52 × 3) km          
+                                = 302 km.
+  Total time taken = 6 hrs.
+  \ Mean speed = 302 1km/hr 50 km/hr.63= 
+ 71. Total distance travelled = (39 + 25) km = 64 km.
+  Total time taken = (45 + 35) min = 80 min = 4hr.3
+  \ Average speed = 364 km/hr = 48 km/hr.4×
+ 72. Total distance travelled = 12 830 45 km = 12 km.60 60× +×
+  Total time taken = (12 + 8) min = 20 min = 1hr.3
+  \ Average speed = (12 × 3) km/hr = 36 km/hr.
+ 73.  Total time taken = 160 160 9hrs hrs.64 80 2+= 
+  \	Average speed = 2320 km/hr9×  = 71.11 km/hr.
+ 74. Total distance travelled = (10 + 12) km/hr = 22 km/hr.
+  Total time taken = 10 12 61hrs hrs.12 10 30+= 
+  \ Average speed = 3022 km/hr = 10.8 km/hr.61×
+ 75. Total distance travelled = (600 + 800 + 500 + 100) km
+     = 2000 km.
+  Total time taken = 600 800 500 100hrs80 40 400 50+++   = 123hrs.4
+  \ Average speed =   ×     4 80002000 km/hr = km/hr123 123
+                       5= 65 km/hr.123
+ 76. Total distance travelled = (24 + 36) km = 60 km.
+  Total time taken = 24 36 3 12 39hr = hr = hrs.16 15 2 5 10  ++     
+  \ Average speed = 10 20060 km/hr = km/hr39 13  ×    
+          = 15.38 km/hr.
+ 77. Let each distance be equal to d. Then,
+  Total distance travelled = 3 d.
+  Total time taken = ()hr = hr.d xy yz zx ddd
+x y z xyz++ ++
+   \ Average speed = 3 km/hr()xyzdd xy yz zx×++ 
+         = 3km/hr.()xyz
+xy yz zx++ 78. Let the whole distance travelled be x km and the average 
+speed of the car for the whole journey be y km/hr.
+  Then,  ( /3) ( /3) ( / 3)
+10 20 60xxx x
+y++ =  
+⇔ 30 60 180xx x x
+y++ =  ⇔ 11 18 km/hr.18yy=⇔ =
+ 79. 15 20 102 3960 60 60x xx× + × +× =   
+⇒ + +=239436x xx ⇒ 3x + 8x + 2x = 468 ⇒ x = 36.  
+ 80. Let speed of jogging be x km/hr.
+  Total time taken = + 9hrs 1.5 hrs6 = 3 hrs.
+  Total distance covered = (9 + 1.5 x) km.
+  \	9 1.5 39 9 1.5 27 1832xxx+= ⇔+ = ⇔ =
+  ⇔ 218 12 kmph.3x= ×=
+ 81.  Ratio of speeds while going and returning = 40 : 30 = 4 : 3.
+  Ratio of times taken while going and returning = 3 : 4.
+  Time taken while going = ×3 248 hr = hr.
+77
+  Time taken while returning = ×4 328 hr = hr.
+77
+  \ Required distance = ×24 96040 miles = miles
+77
+                   = 137.14 miles.
+ 82. Time taken = 1 hr 40 min 48 sec
+        = =4 51 1261 hr 40 min 1 hrs = hrs.5 75 75
+  Let the actual speed be x km/hr.
+  Then, ×××= = =× 42 7 75 5 12642 or 35 km/hr.7 75 5 126xx
+ 83. New speed = 7
+11 of usual speed.
+  \ New time = 11
+7 of usual time.
+  So, 11
+7 of usual time = 22 hrs
+  ⇒ usual time = ×= 22 714 hrs.11
+  Hence, time saved = (22 – 14) = 8 hrs.
+ 84. Let the speed be x km/hr.
+  Then, − × =⇔ =⇔ =1430 30 10 2 10 5 km/hr.15x x xx
+ 85. New speed = 6
+7 of usual speed.
+  New time = 7
+6 of usual time
+588 QUANTITATIVE APTITUDE
+  \ 71of usual time (usual time) hr.65−= 
+  ⇒ 11of usual time = hr65
+  ⇒ usual time 6= hr = 1 hr 12 min.5
+ 86. Let the average speed on the onward journey be x km/hr.
+  Then, average speed on return journey
+  = 4(80% of ) km/hr = km/hr.5xx
+  \ 500 500 1
+4 2
+5x x++ = 23 ⇒ 500 625 45
+2 xx+=  
+  ⇒ 1125 45
+2 x=  ⇒ 1125 250.45x×==
+  Hence, speed on return journey
+     = 4 50 4km/hr = 40 km/hr.55x × =     
+ 87.  Let the normal speed of the train be x km/hr.
+  Then, new speed = 1112 % of km/hr2x
+     = 225 1 9km/hr = km/hr.2 100 8xx  ××     
+  Let the distance covered be d km.
+  Then, 20 1–9 60 3
+8dd
+x x== ⇒ 81–93dd
+xx= 
+  ⇒ 13.93ddxx= ⇒=
+  \ Actual time taken = 33 hours 180 min.dx
+xx== =
+ 88.  Let the distance be x km.
+  Difference in timings = 12 min = 12 1hr = hr.60 5
+  \ =⇔ =   1221––57 5 5 75
+22x x xx
+⇔ − =⇔=314 10 7 1 km.4xx x
+ 89.  Difference between timings = 24 224 min = hr = hr.60 5
+  Let the length of the journey be x km.
+  Then, 2 22– 200 80 km.40 50 5 200 5 5xx xx=⇔ =⇔= × = 
+ 90.  Let the correct time to complete the journey be x min.
+  Distance covered in ( x + 11) min. at 40 kmph
+   = Distance covered in ( x + 5) min. at 50 kmph
+  \  ( 11) ( 5)40 50 19 min.60 60xxx++× = × ⇔=
+ 91.  Let the distance travelled be x km.  Then, – 2 3 – 2 60 60 km.10 15xxxx x =⇔ = ⇔=
+  Time taken to travel 60 km at 10 km/hr = 60hrs = 6 hrs.10
+  So, Robert started 6 hours before 2 P.M. i.e., at 8 A.M.
+  \ Required speed = 60kmph = 12 kmph.5
+ 92.  Let the to and fro distance to the mall be x km.
+  Then, 30 1 1– 15.10 15 60 2 30 2xx xx = =⇒ =⇒=
+  Time taken to travel 15 km at 10 km/hr  
+= 15 3 1hr = hrs = 1 hrs.10 2 2
+  Since 30 minutes were spent in shopping, so Ravi started 
+for the mall 2 hours before 19.00 hrs i.e., at 17.00 hrs.
+  Now, required time for to and fro journey
+  = (18.15 hrs – 17.00 hrs) – 30 min = 45 min = 3hrs.4
+  Hence, required speed = 415 km/hr = 20 km/hr.3×
+ 93.  Let the distance travelled by bus be x km.
+  Then, distance travelled by train = (285 – x) km.
+  \ (285 – ) 11 8 (285 – )6640 55 440xx x x ++ =⇒ =
+  ⇒ 11x – 8x + 2280 = 2640  ⇒ 3x = 360 ⇒ x = 120.
+  Hence, distance travelled by train = (285 – 120) km = 165 km.
+ 94.  Let distance = x km and usual rate = y kmph.
+    40– o r 2 ( +3 )=93 60xxyy xyy=+  ...(i)
+  And, 40– or ( – 2) 3– 2 60xxyy xyy==  ...( ii)
+  On dividing ( i) by ( ii), we get :
+      2( y + 3) = 3( y – 2) ⇒ y = 12.
+  \ Distance = x = 2 ( 3) 2 12 15km = 40 km.99yy + ×× =  
+ 95.  Let distance = x km and usual speed = y kmph.
+    – 4 6 4 ( 6)6xxx yyyy=⇒ = ++ ...( i)
+  And, – 6 6 6 ( – 6)–6xxx yyyy=⇒ =  ...( ii)
+  From (i) and (ii), we get :
+  4 y(y + 6) = 6 y(y – 6) ⇒ 2(y + 6) = 3( y – 6) ⇒ y = 30.
+  \ Length of the journey = x = 4 ( 6) 4 30 36km66yy+ ×× =
+ 96.  Let distance = x km and usual rate = y kmph.
+  Then, – 1 or ( + 10) = 1010xxyy xyy=+ ...( i)
+  And  7 80– or ( + 20) =20 4 7xx xyyyy=+ ...( ii)
+  On dividing ( i) by ( ii), we get : y = 60.
+TIME AND DISTANCE  589
+  Substituting y = 60 in ( i), we get : x = 420 km.
+ 97.  Let speed of the car be  x kmph.  
+Then, speed of the train = 150 3kmph.100 2xx=
+  \ − = ⇔−×75 75 125 75 50
+3 10 60
+2x xxx
+           × = ⇔= = 25 24 5120 kmph.24 5x
+ 98.  Due to stoppages, it covers 9 km less.
+  Time taken to cover 9 km = 960 min 10 min.54×= 
+ 99.	Due	to	stoppage,	 Kingfisher	 flight	covers	(700	–	560)
+  = 140 km less per hour.
+  Time taken to cover 140 km = 14060 min 12 min.700×= 
+  Hence, stoppage time per hour = 12 min.
+ 100.  Let the distance between village A and B be x km.
+  Then, – 2 240.40 60xxx =⇒=
+ 101.  Let the distance between the stations A and B be x km.
+  Time taken = 45 min = 3hr.4
+  \ Original speed = 44km/hr = km/hr.33xx×
+  New speed = 4 – 15 4– 5 km/hr = km/hr.33x x      
+  \ =⇒ =48 3 4
+4 – 15 60 4 – 15 5
+3xx
+x x
+  ⇒ = ⇒=15 16 – 60 60.xx x
+ 102.  Let the speed of the train be  x km/hr.
+  Then, 600 600– 4 4 ( 5) 30005xxxx=⇔ + =+
+  ⇔ 4x2 + 20 x – 3000 = 0 ⇔ x2 + 5x – 750 = 0
+  ⇔ (x + 30) ( x – 25) = 0 ⇔ x = 25.
+  \ Speed of the train = 25 km/hr.
+ 103.  Let the usual speed be x km/hr.
+  Then, 75 75 15– ( 10) 300010 60xxxx=⇔ + =+
+  ⇔ x2 + 10 x – 3000 = 0 ⇔ (x + 60) ( x – 50) = 0 ⇔ x = 50.
+  \ Required time = 300hrs = 5 hrs.60 
+ 104.  Let the distance be x km.
+  Then, 24 4 480 km.18 15 872x x xxx − =⇔ − =⇔=
+ 105. Let the distance be x km.
+  Then, 12.5 2 3.753 3.75 2xxxx − =⇔ − =  ⇔	3.75 157.5 km.0.50 2x= ==
+ 106. Let the actual distance travelled be x km.
+  Then, 2014 10 20010 14x xxx+= ⇔=+
+  ⇔ 4x = 200 ⇔ x = 50 km.
+ 107.  Ratio of speeds = 3 : 4. Ratio of times taken = 4 : 3.
+  Suppose A takes 4 x hrs and B takes 3 x hrs to reach the 
+destination. Then,
+  30 1 14 3 or .60 2 2xx x−= = =
+  \ Time taken by A = 4x hrs = 142× hrs = 2 hrs.
+ 108.  Let Abhay’s speed be x km/hr.  
+Then, 30 303 6 302xxx− =⇔ =  ⇔ x = 5 km/hr.
+ 109. Ratio of speeds = 4 : 3 : 5.
+  \ Ratio of times taken = 111: : 15 : 20 : 12.435=
+ 110.  Let the speed of the fast train be x km/hr.
+  Then, speed of the slow train = ( x – 16) km/hr.
+  \ 192 192 1 1 1–2 –– 16 – 16 96 x x xx=⇒ =
+  ⇔ x2 – 16 x – 1536 = 0 ⇔ (x – 48) ( x + 32) = 0 ⇔ x =  48.
+ 111.	Let	the	original	planned	duration	of	the	flight	be	x hours. 
+Then, 6000 6000 6000 12000– 400 – 4001 (2 1)
+2x xxx=⇔ =+ +
+	 	⇔  15 30–1(2 1)xx=+ ⇔ 2x2 + x – 15 = 0
+  ⇔ (x + 3) (2 x – 5) = 0 ⇔ x = 512.22=
+ 112.  Let the distance covered at 440 kmph be x km.
+  Then, distance covered at 660 kmph = ( x – 770) km.
+  Total distance covered = ( x + x – 770) km 
+     = (2x – 770) km.
+  \ 2 – 770 – 770 2 – 770 ( – 770)
+500 440 660 25 22 33x xx x xx= + ⇔ =+
+  ⇔ 66 (2 x – 770) = 25 (5 x – 1540)
+  ⇔ 7x = 12320 ⇔ x = 1760.
+  Hence, total distance covered = (2 x – 770) 
+     = (2 × 1760 – 770) km = 2750 km.
+ 113.  Let A’s speed = x km/hr.
+  Then, B’s speed = ( x + 4) km/hr.
+  Clearly, time taken by B to cover (60 + 12) i.e., 72 km
+   = Time taken by A to cover (60 – 12) i.e., 48 km
+   \ 72 4872 48 192 24 192 8.4xx x xxx= ⇒ = + ⇒ = ⇒=+
+   Hence, A’s speed = 8 km/hr.
+ 114.  Let the cyclist’s speed without wind be x km/hr and the 
+speed of the wind be y km/hr.
+590 QUANTITATIVE APTITUDE
+  Then, 132060xyxy= ⇒+=+    ...(i)
+  And, 14– 15– 60xyxy=⇒ =  ...( ii)
+  Adding ( i) and ( ii), we get : 2 x = 35 or x = 17.5.
+  Putting x = 17.5 in ( i), we get : y = 2.5.
+  Time taken to drive 17.5 km without wind = 1 hr.
+  Time taken to drive 1 km without wind  
+= 11 3hr = 60 min = 3 min.17.5 17.5 7 ×   
+ 115. Let the speeds of the train and the car be x km/hr and  
+y km/hr respectively.
+  Then, 160 600 20 7581x y xy+ =⇒ + =     ...(i) 
+  And, 240 520 1 240 520 41855 xy xy+= ⇒+=  ...( ii)
+  Multiplying ( i) by 12 and subtracting ( ii) from it, we get :
+  380 41 19 512 – 380 100.5 5 19yy= = ⇒= × = 
+  Putting y = 100 in ( i), we get : 20 3 20 11 80.44xxx+ =⇒ = ⇒ =
+  Hence, speed of car = 100 km/hr, speed of train = 80 km/hr
+ 116.  Suppose the two trawlers start from a point O and move 
+in the directions OA and OB respectively.
+  Let the speeds of the two sea trawlers be x km/hr and  
+y km/hr. respectively.
+  Then,  ×+ ×=  22
+2 11(17)22xy
+  ⇒ + = ⇒+=22
+22289 115644xyxy  ...(i)
+  And, 33 4– 10.5 – 10.5 1444 3x y xy × × = ⇒ = ×=   ...(ii)
+  Now, ( x + y)2 + (x – y)2 = 2( x2 + y2)
+  ⇒ (x + y)2 = 2 × 1156 – (14)2 = 2312 – 196 = 2116
+  ⇒ x + y = 2116 46 =  ...( iii)
+  Adding ( ii) and ( iii), we get : 2 x = 60 or x = 30.
+  Putting x = 30 in ( ii), we get : y = 16.
+  Hence, the speeds of the two sea-trawlers are 30 km/hr 
+and 16 km/hr.
+ 117.  Let C’s speed = x km/hr. Then, B’s speed = 3 x km/hr 
+and A’s speed = 6 x km/hr.
+  \ Ratio of speeds of A, B, C = 6x : 3x : x = 6 : 3 : 1.
+  Ratio of times taken = 11: :1 1:2:6 .63=
+  If C takes 6 min, then A takes 1 min.
+  If C takes 72 min, then A takes 172 min 12 min.6×=
+ 118.  Qua]ntity of water let in by the leak in 1 min
+   = 3315 1 15 4tonnes = tonnes = tonnes.12 4 12 48
+ ×    A
+O B  Quantity of water thrown out by the pumps in 1 min
+   = 12 1tonnes = tonnes.60 5
+		 	Net	 quantity	of	water	filled	in	the	ship	in	1	min
+   = 15 1 27– tonnes = tonnes.48 5 240
+  27
+240	tonnes	water	is	filled	in	1	min.
+	 	60	tonnes	water	is	filled	in	× 24060 min27
+   =1600 80= min hrs.39
+  Hence, required speed = 40km/hr (80/9)
+   ×991= 40 km/hr = km/hr = 4 km/hr.80 2 2
+ 119.  Quantity of petrol consumed in 1 hour
+   = 40 1litres10 2+  = 14 litres.2
+  Time for which the fuel lasted = 
+18hrs142
+                                ×2= 18 hrs = 4 hrs.9
+  \ Required distance = (40  × 4) km = 160 km.
+ 120.  To be 0.5 km apart, they take 1 hour.
+  To be 8.5 km apart, they take 18.5 hrs =17 hrs.0.5× 
+ 121.  Since A and B move in the same direction along the circle, 
+so	they	will	first	meet	each	other	when	there	is	a	differ -
+ence of one round between the two.
+  Relative speed of A and B = (6 – 1) = 5 rounds per hour.
+  Time taken to complete one round at this speed
+   = 1hr = 12 min.5
+ 122.	Perimeter	 of	the	field	=	2(400	+	300)	m	=	1400	m	=	1.4	km.
+  Since A and B move in the same direction, so they will 
+first	meet	each	other	when	there	is	a	difference	 of	one	
+round i.e., 1.4 km between the two.
+  Relative speed of A and B = (3 – 2.5) km/hr = 0.5 km/hr.
+  Time take to cover 1.4 km at this speed = 1.4hr0.5
+     4= 2 hr = 2 hr 48 min.5 
+	 	So	they	shall	first	cross	each	other	at	9	:	48	a.m.	and	again,	
+2 hr 48 min after 9 : 48 a.m. i.e., 12 : 36 p.m.
+  Thus, till 12 : 30 p.m. they will cross each other once.
+ 123.	Distance	 covered	by	first	person	in	time	 t
+  = 21rounds = round.84
+TIME AND DISTANCE  591
+  Distance covered by second person in time t = 3
+8 round.
+	 	Speed	of	first	person	= 	1
+4t;  
+Speed of second person = 3
+8t.
+  Since the two persons start from A and B respectively, so 
+they shall meet each other when there is a difference of 
+7
+8 round between the two.
+  Relative speed of A and B = 31 1–.84 8tt t= 
+  Time taken to cover 7
+8 round at this speed = 7878tt×=.
+ 124.  Suppose after x km from the start B catches up with A. 
+Then, the difference in the time taken by A to cover x km 
+and that taken by B to cover x km is 4 hours.
+  \	 4 or 26.7 km.4 10xxx −= =
+ 125.  Suppose the two trains meet x km from Delhi.
+  Then, 2 480.60 80xxx − =⇔=
+ 126.  Relative speed of the thief and policeman 
+     = (11 – 10) km/hr = 1 km/hr.
+  Distance covered in 6 minutes = × 16 km60
+                              1= km = 100 m.10
+  \	Distance between the thief and policeman 
+                          = (200 – 100) m = 100 m.
+ 127.  Relative speed of the car w.r.t. bus = (50 – 30) km/hr 
+     = 20 km/hr.
+  Required distance = Distance covered in 15 min at relative 
+speed = 120 km = 5 km.4×
+ 128.  Relative speed = (10 – 8) km/hr = 2 km/hr.
+  Required time = Time taken to cover 100 m at relative 
+speed
+   = 100 1 1hr = hr = 60 min = 3 min.2000 20 20  ×       
+ 129.  Suppose the thief is overtaken x hrs after 2.30 p.m.
+  Then, Distance covered by the thief in x hrs = Distance 
+covered by the owner in 1– hrs.2x
+  \	1 75 560 75 15 hrs.2 22xx x x= − ⇔ = ⇔= 
+  So, the thief is overtaken at 5 p.m.
+ 130.  Distance covered by Aryan in 5 min = (40 × 5) m = 200 m.
+  Relative speed of Rahul w.r.t. Aryan = (50 – 40) m/min
+     = 10 m/min.
+  Time taken to cover 200 m at relative speed      = 200min 20 min.10= 
+  Distance covered by the dog in 20 min = (60 × 20) m
+      = 1200 m.
+ 131.  Let the thief be caught x metres from the place where the 
+policeman started running.
+  Let the speed of the policeman and the thief be 5 y m/s 
+and 4 y m/s respectively.
+  Then, time taken by the policeman to cover x metres
+  = time taken by the thief to cover ( x – 100) m
+  ⇒	( 100)
+54x x
+yy−=  ⇒	4x = 5 ( x – 100) ⇒ x = 500.
+  So, the thief ran (500 – 100) i.e. 400 m before being caught.
+ 132.  Distance covered by A in 4 hrs = (4 × 4) km = 16 km.
+  Relative speed of B w.r.t. A = (10 – 4) km/hr = 6 km/hr.
+  Time taken to cover 16 km at relative speed
+      = 16 8hrs = hrs.63
+  Distance covered by B in 8
+3 hrs = 8 8010 km = km33  ×    
+      = 26.7 km.
+ 133.  Let the speed of the goods train be x km/hr. Then, rela -
+tive speed = (80 – x) km/hr.
+  Distance covered by goods train in 6 hrs at x km/hr
+  = Distance covered by passenger train in 4 hrs at (80 – x) 
+km/hr
+  ⇒ 6x = 4 (80 – x) ⇒ 10x = 320 ⇒ x = 32 km/hr.
+ 134.  Error = Time taken to cover 10 m at 300 m/sec
+  = 10 1sec sec 0.03 sec.300 30=≈ 
+ 135.  Clearly, the two persons would be maximum distance 
+apart when they stand in opposite directions to the point 
+at which sound is produced, and minimum distance apart 
+when they stand in the same direction.
+  \ Maximum distance between the two persons
+  = Distance covered by sound in (6 + 5) seconds,  i.e. 11 sec
+  = (300 × 11) m = 3300 m = 3.3 km.
+  And, minimum distance between the two persons
+  = Distance covered by sound in (6 – 5) sec., i.e. 1 sec
+  = 300 m = 0.3 km.
+ 136.  Let the speed of the man be x m/sec.
+  Then, Distance travelled by the man in 5 min 52 sec
+  = Distance travelled by sound in 8 sec
+  ⇔ x × 352 = 330 × 8
+  ⇔ x = 3×30 8m/sec.352
+   = 330 × 8 18× km/hr = 27 km/hr.352 5
+ 137.  To be (18 + 20) km apart, they take 1 hour.
+  To be 47.5 km apart, they take 1147.5 hrs = 1 hrs.38 4× 
+ 138.  Suppose they meet after x hours. Then,
+592 QUANTITATIVE APTITUDE
+  Distance travelled by P in x hrs + Distance travelled by 
+Q in x hrs = 10 km
+  ⇔ 3x + 2x = 10 ⇒ 5x = 10 ⇒ x = 2 hrs.
+  Distance travelled by P in 2 hrs = (3 × 2) km = 6 km.
+ 139.  Suppose they meet x hrs after 9 a.m. Then,
+  Distance travelled by car X in (x – 1) hrs + Distance trav -
+elled by car Y in x hrs = 700 km
+  ⇒ 60(x – 1) + 60 x = 700 ⇒ 120x = 760  
+⇒ x = 760 19hrs = 6 hr 20 min.120 3=
+  So, they cross each other 6 hr 20 min after 9 a.m. i.e., at 
+3 : 20 p.m.
+ 140.  Suppose the trains meet after x hrs. Then,
+  Distance covered by 1st train in x hrs  
++ Distance covered by 2nd train in 3– hrs = 232 km4x
+  ⇒ 48x + 50 3– 2324x=    
+⇒ 98x = 232 + 75 539 539hrs.2 2 196x = ⇒=
+  Required distance  
+= Distance travelled by 1st train in 539hrs.196
+  = 53948 km = 132 km.196×
+ 141.  Clearly, the two will meet when they are 726 m apart.
+  To be (4.5 + 3.75) = 8.25 km apart, they take 1 hour.
+  To be 726 m apart, they take × 100 726hrs825 1000
+    ×= 242= 60 min 5.28 min.2750
+ 142. Relative speed = (2 + 3) = 5 rounds per hour.
+  So, they cross each other 5 times in an hour and 2 times 
+in half an hour.
+  Hence, they cross each other 7 times before 9.30 a.m.
+ 143.  Time taken by the two cyclists to cover one round of the 
+track is 300
+7 sec and 300
+8 sec respectively. 
+  \ Required time = L.C.M. of 300
+7 and 300
+8 = 300 sec. 
+ 144.  Relative speed = (200 + 200) km/hr = 400 km/hr.
+  Distance covered in 1 hr 30 min 
+= 111400 200 100222×+ ×+ ×  km 
+   = (200 + 100 + 50) km = 350 km.
+  [Q speed reduces by half every half an hour]
+  Hence, distance between the trains
+                 = (425 – 350) km = 75 km.
+  Questions 145 to 147
+  Let B’s speed = x km/hr.  
+Then, A’s speed = (150% of x) km/hr = 3km/hr.2x  Clearly, A and B cross each other when A has travelled 
+for 14 hours and B for 9 hours.
+  So, distance travelled by A in 14 hrs + distance travelled 
+by B in 9 hrs = 120 km
+  ⇒ 314 9 120 30 120 4.2xx xx×+ =⇒ =⇒ = 
+  \ A’s  speed = ×34km/hr2
+          = 6 km/hr & B's speed = 4 km/hr.
+ 145.  Time taken by A to cover 120 km = 120hrs = 20 hrs.6
+  So, A will reach his destination 20 hrs after 6 a.m., i.e., at 
+2 a.m. the next day. 
+ 146.  Required difference = 120 120–46 hrs
+            = (30 – 20) hrs = 10 hrs.
+ 147.  A’s speed = 6 km/hr.
+ 148.  Let the speed of train Z be z mph.
+  Distance travelled by train X in 1 hr = x miles.
+  Relative speed of train Z w.r.t. train X = (z – x) mph.
+  To catch train X at 5 : 30 A.M., train Z will have to 
+cover x miles at relative speed in 3 hr 30 min, i.e. 7hrs.2
+  \ ( z – x) × 7 7 9 92 9.2 2 2 27 7x z xz x x=⇒ = ⇒= × = 
+ 149.  Let the speed of the second lady be x km/hr.
+	 	Then,	 speed	of	first	lady	=	(x + 2) km/hr.
+  \    24 24– 1 ( 2) 48( 2)xxxx=⇒ + =+ 
+⇒ x2 + 2x – 48 = 0 ⇒ x2 + 8x – 6x – 48 = 0
+  ⇒ x (x + 8) – 6 ( x + 8) = 0 ⇒ (x + 8) ( x – 6) = 0
+  ⇒ x = 6.
+	 	Hence,	 speed	of	first	lady	=	8	km/hr;	speed	of	second	
+lady = 6 km/hr.
+ 150.  Let the speed of the man be x km/hr.
+  Then, Distance covered by the bus in 2 min
+  = Distance covered by the man in 8 min
+  ⇒ 20 × 2 8 2 605 km/hr.60 60 3 8xx=× ⇒= × = 
+ 151.  Suppose the two men meet in n hours.
+  Then Sum of distances covered by two men in n hours = 
+76
+  ⇒ 1 134 3 3 .......... upto  terms 762 44nn+ ++ = 
+  ⇒ 9 13 12 ( – 1) 7622 4 2nnn+ ×+ ×=
+[Sum to n terms of an A.P.]
+  ⇒ 9 13 1 1– 762 22 2 2nnn++ =
+  ⇒ 96 7622 2nn n + +=
+TIME AND DISTANCE  593
+  ⇒ 229 6 1576 76224 2 4n nn nn++= ⇒ +=
+  ⇒ 30n + n2 = 304 ⇒ n2 + 30 n – 304 = 0
+  ⇒ (n + 38) ( n – 8) = 0 ⇒ n = 8.
+	 	Distance	 travelled	by	first	man	in	8	hours
+  = 98 km = 36 km.2×
+  Distance travelled by second man = (76 – 36) km = 40 km.
+  Thus, the meeting point is 36 km from R and 40 km from 
+S, i.e. (40 – 36) = 4 km nearer to R than S.
+  Hence, x = 4.
+ 152.  Let their speeds be x m/sec and y m/sec respectively.
+  Then,  120015 80 xyxy= ⇒+=+   ...(i)
+  And, 120060 – 20–xyxy=⇒ =  ..( ii)
+  Adding ( i) and ( ii), we get : 2 x = 100 or x = 50.
+  Putting x = 50 in ( i), we get : y = 30.
+  Hence, speed of slower plane = 30m/s = 0.03 km/s.
+ 153.  Let the speed of the faster and slower cyclists be x km/
+hr and y km/hr respectively,
+  Then, (–)–kr x yr kxy=⇒ =         ...( i)
+  And, ()kt x yt kxy=⇒ + =+ ...( ii)
+  From ( i) and ( ii), we have :  
+(x – y)r = (x + y)t ⇒ xr – yr = xt + yt  ⇒ xr – xt = yr + yt
+  ⇒ x (r – t) = y (r + t) .rtx
+y rt+⇒=−
+ 154.  Let the distance between points X and Y be d km.
+  Suppose the bus takes x hours to travel from X to Y.
+  Then, speed of bus = d
+x and speed of car = –2d
+x.
+  Now, sum of distances travelled by car and bus in 
+141 hrs . . hrs =33ie d
+  ⇒ 44
+3 23dddxx  ×+ ×= −    
+⇒ 4413 3( 2)xx+=− 
+⇒ 4 (x – 2) + 4 x = 3x (x – 2)
+  ⇒ 3x2 – 14 x + 8 = 0  
+⇒ 3x2 – 12 x – 2x + 8 = 0 ⇒ 3x(x – 4) – 2( x – 4) = 0
+  ⇒ (x – 4) (3 x – 2) = 0 ⇒ x = 4  2
+3x≠Q
+  \ Required time = 4 hours.
+ 155.  In the same time, they cover 110 km and 90 km respectively.
+  \ Ratio of their speeds = 110 : 90 = 11 : 9.
+ 156.  At the time of meeting, let the distance travelled by the 
+first	train	be	x km.  Then, distance covered by the second train = ( x + 120) km.
+  \ += ⇔ =+12060 50 600050 60xxxx
+         ⇔ = ⇔=10 6000 600.xx
+  So, distance between A and B = (x + x + 120) km = 1320 km.
+ 157.  Distance covered by train A from 11 a.m. to 2 p.m. i.e., 
+in 3 hrs = (60 × 3) = 180 km.
+  Relative speed = (72 – 60) km/hr = 12 km/hr.
+  Time taken to cover 180 km at relative speed
+  = 180hrs = 15 hrs.12
+  So, the two trains will meet 15 hrs after 2 p.m. i.e., at 5 
+a.m. on the next day.
+ 158.  Let the distance between stations X and Y be x km and 
+let the trains meet y hours after 7 a.m.
+  Clearly, M covers x km in 4 hrs and N covers x km in 
+(7/2) hrs.
+  \  Speed of 2kmph, Speed of  = kmph.47xxMN=
+  Distance covered by M in ( y + 2) hrs + Distance covered 
+by N in y hrs = x.
+  \	( 2) 22( 2) 14 7 47y xx yy yx++ + ×=⇔ + =
+		  ⇔ 14 14hrs 60 min. 56 min.15 15y= =× = 
+  Hence, the trains meet at 7.56 a.m.
+ 159.  Suppose the three trains meet x hours after 9 p.m.
+  Let the speed of train  C be y km/hr.
+  Distance travelled by Train A in ( x + 3) hrs = Distance 
+travelled by Train B in x hrs
+  ⇒ 60 ( x + 3) = 90 x ⇒ 30x = 180 ⇒	x = 6.
+  Also, dist. travelled by Train B in x hrs + Dist. travelled 
+by train C in x hrs = 1260 km
+  ⇒ 90x + yx = 1260 ⇒ 540 + 6 y = 1260 ⇒ 6y = 720 ⇒ y 
+= 120.
+  Hence, speed of Train C = 120 km/hr.
+160. Let the distance be x km. Then,
+  (Time taken to walk x km) + (Time taken to drive x km) 
+    = 27hrs4
+  ⇒ (Time taken to walk 2 x km) + (Time taken to drive 2 x km)
+    = 27hrs.2
+  But time taken to drive 2 x km = 19hrs.4
+  \  Time taken to walk 2 x km = 27 19– hrs24
+              = 35hrs = 8 hrs 45 min.4
+ 161.  Since 10 minutes are saved, it means that Reena’s father 
+drives from the meeting point to the station and back to 
+the meeting point in 10 min i.e. he can drive from the 
+meeting point to the station in 105 min.2= 
+594 QUANTITATIVE APTITUDE
+  But he reaches the station daily at 7 p.m. So Reena and 
+her father meet on the way at 6 : 55 p.m. Thus, Reena 
+walked for 25 min before her father picked her up. 
+ 162.  Clearly, the coachman needed 2 hours to reach the station 
+from Mr X’s house or 4 hours for the entire round trip.
+  But now he took (4 – 1) = 3 hours for the round trip.
+  Thus he went one way in 112 hrs i.e.,
+  Mr X walked for 112 hrs.
+  Distance covered in 112 hrs while walking
+  = 34 miles = 6 miles.2×
+  But this distance would have been covered by the coach -
+man in 112 – 1 hr = hr.22
+  Speed of the coachman = 16 mph = 12 mph.2÷
+  \ Distance between the house and the station
+  = Distance covered by coachman in 2 hrs
+  = (12 × 2) miles = 24 miles.
+ 163.  Let length AB = x.
+  Then, if C is the  
+position of the
+  cat, we have AC = 3.8x
+  When the cat runs towards the entrance, the train catches 
+it at the entrance. This means that when the train reaches 
+the entrance, the cat has travelled a distance of 3.8x
+  Let us now consider the case when the cat runs towards 
+the exit.
+  So, when the train reaches A, the cat reaches a point D 
+such that CD = 3.8x
+  Then, BD = 33–.88 4xx xx +=   
+  Since the train catches the cat at the exit, so the train cov -
+ers distance x (= AB) in the same time in which the cat 
+covers distance ( ).4xBD=
+  \ Required ratio = x : 4 : 1.4x=
+ 164.  On attaching 9 compartments to the engine, we have :
+  reduction in speed = k 9, = 3 k where k is a constant .
+  \ 42 – 3 k = 24 or 3 k = 18 or k = 6.
+  For the speed of the engine to be zero, let the number of 
+compartments attached be x.
+  Then, 42 – 6 0 6 42 7 49.x x xx=⇒ = ⇒ =⇒=
+  Hence, maximum number of compartments that the engine 
+can pull = (49 – 1) = 48. A CD
+B3
+8x38x28x 165.  Since A and B are 5 km apart and Ram’s speed is 5 km/
+hr, so Ram reaches B in 1 hour i.e., at 10 a.m.
+  Thus, when Ram reaches B, Shyam has travelled from 9 : 
+45 a.m. to 10 a.m. i.e. 15 min.
+  So, distance covered by Shyam when Ram reaches
+  B = 15 510 km = km.60 2×
+  Now, Ram starts travelling from B to A.
+  So, relative speed = (10 + 5) km/hr = 15 km/hr.
+  Distance between Ram and Shyam = 555 km km.22−=
+  Time taken to cover 5
+2 km at relative speed
+  = 51 1hr = hr = 10 min.2 15 6×
+  Hence, Ram and Shyam meet each other 10 minutes after 
+10 a.m. i.e., at 10 : 10 a.m.
+ 166.  Time taken by Shyam to reach B from A
+  = 51hr = hr = 30 min.10 2
+  So, Shyam reaches B at 10 : 15 a.m.
+  Now, Shyam starts travelling from B to A.
+  Distance between Ram and Shyam 
+= Distance travelled by Ram in 15 min
+  = 155 km = km.44×
+  Relative speed = (10 – 5) km/hr = 5 km/hr.
+  \ Time taken to cover 5km at 5 km/hr4  
+= 51 1hr = hr = 15 min.45 4×
+  Hence, Shyam overtakes Ram at 15 min past 10 : 15 a.m.  
+i.e., at 10 : 30 a.m. 
+ 167.  Suppose the escalator has n steps.
+  Let man’s speed be x steps per sec. and the speed of the 
+escalator be y steps per sec.
+  Then, x + y = and .30 90nnxy−=
+  Adding, we get : 2 x = 42or = .90 45 45nn nx =
+  \ Required time = 45 sec.( /45)n
+n=
+ 168.  60 leaps of the hare = 360 1 m 105 m.4×=
+  So, the hound should gain 105 m over the hare.
+  When the hound travels 3 333 2 m m,44×=  the hare 
+travels 34 1 m 7m.4×=
+  In 3 leaps of the hound, the hound gains 33 5– 7 m m.44= 
+TIME AND DISTANCE  595
+  \ Number of leaps required = 4105 3 252.5×× = 
+ 169.  Let the total distance be x km and time spent in riding 
+be y hours.
+  Then, distance covered by riding = km.3x
+  Distance covered by walking = 2km km.33xxx−=
+  Time spent in walking = (20 y) hrs.
+  Riding speed = 3km/hr = km/hr.3x
+x
+yy
+    
+  Walking speed = 2
+3km/hr = km/hr.20 30x
+x
+yy 
+  \ Required ratio = 1: 1 : 10 : 1.3 30 10xx
+yy==
+ 170.  Suppose after meeting the bus, the car travelled  x km to 
+reach Jaipur.
+  Then, it travelled x km in 11 hours.2
+  Again, it travelled back to meet the bus again in 11 hours.2
+  Now, distance travelled in 1hour km.23x=
+  The bus travelled 2– km in 3 hours.33xxx= 
+  So, it will travel x km in 3 913 hrs = hrs = 4 hrs.2 22xx××
+  Hence, the bus will reach Jaipur 
+  14 hours after 4 : 30 p.m. . . at 9 p.m.2ie
+ 171. Speed of Karan = 60kmph
+  Time = 9 hrs.
+  Distance = Speed × Time = 60 × 9 = 540 km.
+	 	\	Time taken to cover 540 km at 90 km/ph 
+   = 540
+90= 6 hours.
+ 172. Speed of bus = 72 km/ph 72 5m/sec. = 20 m/sec.18× =
+  Let distance covered by bus in 5 sec be x
+  \ Distance = Speed × Time
+  ⇒ x = 20 × 5 = 100 meter
+ 173. Let the distance covered be 2 x km.
+  Time = Distance
+Speed
+	 	Time	 taken	to	covers	the	first	half	and	second	half	of	the	
+journey in t1 and t1 hours
+  ⇒ 160at= ….(i)
+  ⇒ 245at= ….(ii)  Adding (i) and (ii) we get
+  1260 45aatt + =+
+		15 15560 45 60 4aa+= =
+	 	⇒3 4 21
+180 4aa+=
+	 	⇒	217 1804a=×
+	 	⇒	21 18013547a×==×km.
+  \ Length of total journey.
+  = 2 × 135 = 270 km.
+ 174. Speed of Ashok = 39 km/ph
+  Speed of Rahul = 47 km/ph
+  Distance between place A and B = 637 km
+                    A                             B
+  637 km
+            Ashok (8:00 am)            Rahul (10:00 am)
+  Distance covered by Ashok (from 8 am to 10 am) in  
+2 hours = 2 × 39 = 78 km
+  \ Remaining distance = 637 – 78 = 559
+  Relative speed = 39 + 47 = 86 km/ph
+  \ Time taken to travel 559 km = 559
+86= 6.5 hours
+  So, they meet at = (10 a.m.+ 6.5) hours = 4:30 pm
+ 175. 1 m/sec = 18
+5km/ph
+  Car cover 20 metres in a second 
+  \ 20 m/sec = 20 18
+5×
+ = 72 km/ph
+ 176. Distance between the Speed of P and Q 
+  = 1332−= 71322−=  km/hr .
+  So,  Distance = Speed × Time 
+  Time = 4 hours 
+	 	⇒  1422D= ×= km
+ 177.  Let the total distance be covered 3 a km
+  2 a km distance covered in 2 hours 30 minutes at the rate 
+of k km/ph.
+  According to the question
+  Speed × Time = Distance
+  ×=302260xa
+  ⇒ 1222xa×=
+  \ 522xa×=
+	 	⇒  5x = 4a ….( i)
+  Then, ‘ a’ km distance covered in 50 minutes at the rate 
+of (x + 2 ) km/ph.
+  ( )50260xa+× =
+596 QUANTITATIVE APTITUDE
+	 	⇒  (x + 2) × 5 = 6 a  ….(ii)
+  On dividing equation (ii) by (i).
+  ( )25 6
+54x a
+xa+×=
+	 	⇒  23
+2x
+x+=
+	 	⇒  3x = 2x + 4
+	 	⇒  x + 4
+  From equation (i)
+  5 × 4 = 4 a
+	 	⇒  a = 5
+  \ Total distance = 3 a = 3 × 5 = 15 km.
+ 178.  Difference between time = 1 hour
+  Distance between point AB = x km
+  According to the question
+  118 24xx−=
+  LCM of 18 and 24 = 72
+	 	⇒  43172xx−=
+	 	⇒  x = 72 km
+  Time taken at 18 km/ph to cover 72 km
+  ==72418 hours
+  \ Speed to cover 72 km in 2 hours
+  = 72362= km/ph.
+ 179.  Let the distance between school and home be = D
+  According to the given information
+  161322DD−=  minutes 
+  \ −=2 16
+5 3 60DD
+	 	⇒  6 5 16
+15 60DD−=
+	 	⇒  1615 4 km60D= ×=   
+ 180.  400km
+A B 
+ 
+  Let the speed of Kim be a and that of Om be b.
+  Distance between point A and B = 400 km
+  Then, 400 4001ab−=
+  Let, 1xa=and 1yb= 
+  400 x – 500 y = 1  ….(i)
+  Speed of km doubles and she will take lets time i.e.  
+1 hour 30 minutes than 0 meter
+  Again, 400 400 3
+22 bb−=    \ 400y – 200 x = 3
+2
+  800 y – 400 x = 3
+  Solving (i) and (ii), we get 
+  400x – 400y = 1
+  400 800 3
+400 4xy
+y−+=
+=
+  \ 41
+400 100y== km
+  \ b = 100 km
+  Now, 400 4004100 a−=
+  Or, 400
+a
+  \ a = 80 kmph.
+  181. Let distance covered be x in 15 minutes
+  Average speed Time distance
+Time taken=
+  = 650 850
+12 18+ + kmph
+  = 1500
+30kmph
+  = 50 kmph
+ 182. Speed of vehicle = 80 kmph
+  80 1000
+60× =m/min .
+  4000
+3=m/min.
+  \ Required distance x = 4000153× = 20000 meter 
+  183. According to given information 
+  2
+33 3
+4 52x
++=
+  ⇒ 23
+12 15 2xx+=
+  ⇒ 3
+6 15 2xx+=
+  ⇒ 52 3
+30 2xx+=
+  ⇒ 73
+30 2x=
+  ⇒ 14x = 90
+  ⇒ 906.414x== km.
+  184. Rani goes to school from her house = 30 minutes
+  Raja goes to school from her house = 45 minutes 
+  Required ratio = 30 : 45 = 2 : 3
+  185. Speed of John = 30 km/h
+  Speed of Max = 40 km/h
+  Distance between L and M = 650 km
+TIME AND DISTANCE  597
+Max
+40k/hJohn30k/hPM L650 km.
+  Distance travelled by John in 3 hrs. = 30 × 3 = 90 kms
+  Time taken by Max and John to travel remaining 
+  (650 – 90 = 560)
+  = 560840 30=+hours.
+  Distance travelled by  John to reach point 
+  P = 8 × 30 = 240 kms
+  Distance between P and M = 240 + 90 = 330 kms
+  186. Let the distance travelled by a car be x km.
+  First 3xkm distance cover at speed of 10 km/hr
+  Second 3xkm distance cover at speed = 20 km/hr
+  Third 3xkm distance cover at speed = 60 km/hr
+  According to given information 
+  Total time 3 10 3 20 3 60xxx=++×××
+   30 60 180xx x=++
+   63
+180x xx++=
+   10
+180 18xx==
+  Average speed = 18x
+x×
+ km/hr. = 18 km/hr
+  187. Let the speed of car be x km/hr
+  Distance = speed × time 
+  Distance = 8 x km
+  According to given information 
+  ( x + 4) × 7.5 = 8 x
+	 	⇒	 7.5x + 30 = 8 x
+	 	⇒	 8x – 7.5 x = 30
+  30 = 0.5 x
+  x = 30600.5= km/hr  Required distance = 8 × 60 = 480 km.
+ 188. Speed of thief = 10 km/hr
+  Speed of policeman = 11 km/hr
+  Relative speed of policeman with respect to thief
+  = (11 – 10) km /hr =  1 km /hr
+  Thief is noticed by a policeman from a distance of 
+200m
+  Distance covered in 6 minutes 10006 10060×= m
+  Distance between them after 6 minutes
+  = 200 – 100 = 100 m
+  189. Let total distance covered by man be x km
+  Journey covered by rail = 2
+15x
+  Journey covered by bus = 9
+20x
+  Remaining covered by Cycle = 10 km
+  \ 291 1015 20x−− =
+  LCM of 15 and 20 = 60
+  60 8 271060x−− = 
+  ⇒ 251060x= 
+  10 602425x×== km.
+ 190. Speed of Ramesh = 10 kmph
+  Ramesh will take rest four times during his journey
+  \ Required time
+  = 15 6010×× minutes + (5 × 4) minutes
+  = (30 + 20) minutes
+  = 50 minutes
+  Ramesh takes time to cover a distance of 5 kms  
+ 191. According to the question, 
+  \  50m =  20m
+  \ 1m =	 20
+50m
+  \ 1000m = 20100050× m ≡ 400 m
+EXERCISE 
+(DATA SUFFICIENCY TYPE QUESTIONS)
+Directions  (Questions 1 to 12):  Each of the questions 
+below consists of a statement and/or a question and two 
+statements numbered I and II given below it. You have 
+to decide whether the data provided in the statements 
+is/are sufficient to answer the question. Read both the 
+statements and
+Give answer (a) if the data in Statement I alone 
+are sufficient to answer the question, while the data in Statement II alone are not sufficient to answer the 
+question;
+Give answer (b) if the data in Statement II alone 
+are sufficient to answer the question, while the data in 
+Statement I alone are not sufficient to answer the question;
+Give answer (c) if the data either in Statement I or in 
+Statement II alone are sufficient to answer the question;
+598 QUANTITATIVE APTITUDE
+Give answer (d) if the data even in both Statements I 
+and II together are not sufficient to answer the question; 
+and
+Give answer (e) if the data in both Statements I and 
+II together are necessary to answer the question.
+ 1. How much time did X take to reach the destination?
+ I. The ratio between the speeds of X and Y is 3 : 4.
+ II. Y takes 36 minutes to reach the same 
+destination.  
+ 2. Shweta walked from her home to the bus stop and 
+back again. How long did it take her to make the 
+entire trip?  
+ I.  She walked from home to the bus stop at the rate 
+of 3 km/hr.
+ II. She walked back to home @ 5 km/hr.
+ 3. What is the distance between City A and City B?
+ I. Bus starting from A reaches B at 6 : 15 p.m. at 
+an average speed of 60 kmph.
+ II. Bus at an average speed of 40 kmph reaches A 
+at 4 : 35 p.m. if it starts from B exactly at noon.
+(Bank P.O., 2009)
+ 4. What is the usual speed of the train? (M.B.A., 2002)
+ I. The speed of the train is increased by 25 km/hr 
+to reach the destination 150 km away in time.
+ II. The train is late by 30 minutes.
+ 5.	 Two	towns	are	connected	 by	railway.	Can	you	find	
+the distance between them? 
+ I. The speed of mail train is 12 km/hr more than 
+that of an express train.
+ II. A mail train takes 40 minutes less than an express 
+train to cover the distance.
+ 6. Sachin jogs at a constant rate for 80 minutes along 
+the same route everyday. How long is the route?
+(M.A.T., 2006)
+ I. Yesterday, Sachin began jogging at 5 : 00 p.m.
+ II. Yesterday, Sachin had jogged 5 miles by 5 : 40 
+p.m. and 8 miles by 6 : 04 p.m. 7. The towns  A, B and C are on a straight line. Town 
+C is between A and B. The distance from A to B is 
+100 km. How far is A from C? (M.B.A., 2003)
+ I.  The distance from A to B is 25% more than the 
+distance from C to B.
+ II. The distance from A to C is 1
+4 of the distance 
+from C to B.
+ 8. What is the average speed of the car over the entire 
+distance?
+ I. The car covers the whole distance in four equal 
+stretches at speeds of 10 kmph, 20 kmph, 30 kmph 
+and 60 kmph respectively.
+ II. The total time taken is 36 minutes.
+ 9. How long will it take for a jeep to travel a distance 
+of 250 km? (M.B.A., 2005)
+ I. The relative speed of the jeep with respect to the 
+car moving in the same direction at 40 kmph is 
+50 kmph.
+ II. The car started at 3.00 a.m. in the morning.
+ 10. A car and a bus start from city A at the same time. 
+How far is the city B from city  A  ?
+ I. The car travelling at an average speed of 40 km/
+hr reaches city B at 4 : 35 p.m.
+ II. The bus reaches city B at 6 : 15 p.m. at an average 
+speed of 60 km/hr.
+11. Two cars pass each other in opposite directions. How 
+long would they take to be 500 km apart?
+ I. The sum of their speeds is 135 km/hr.
+ II. The difference of their speeds is 25 km/hr.
+12. Jacob’s house is 60 miles from the town. On Sunday, 
+he went to town and returned home. How long did 
+the entire trip take?
+ I. He travelled at a uniform rate for the round trip 
+of 30 miles per hour.
+ II. If Jacob travelled 10 miles per hour faster, it 
+would have taken 3
+4 of the time for the round 
+trip.
+  ANSWERS
+ 1. (e) 2. (d) 3. (b) 4. (e) 5. (d) 6. (b) 7. (c) 8. (a) 9. (a) 10. (e)
+ 11. (a) 12. (c)
+SOLUTIONS
+ 1.  I. If Y takes 3 min, then X takes 4 min.
+   II. If Y takes 36 min, then X takes 436 min 48 min.3×=
+  Thus, I and II together give the answer. 
+  \	Correct answer is ( e). 2. Since the distance between the house and the bus stop is 
+not given, the duration of the trip cannot be calculated.
+  \ Correct answer is ( d).
+ 3. I. Only the reaching time is given. So, the duration of the 
+journey and hence the distance between City A and City 
+B cannot be calculated.
+TIME AND DISTANCE  599
+  II. Required distance = 35 140 4 km 183 km.60 3×=
+  \ II alone gives the answer. \ Correct answer is ( b).
+ 4. Let the usual speed of the train be x kmph.
+  Time taken to cover 150 km at usual speed = 150hrs.x
+   I. Time taken at increased speed =  150hrs.( 25)x+
+   II. 150 150 30=( 25) 60 xx−+ ⇔ 11 1=( 25) 300xx−+
+  ⇔ [(x + 25) – x] × 300 = x(x + 25)
+  ⇔ x2 + 25 x – 7500 = 0 ⇔ (x + 100) ( x – 75) = 0
+  ⇔ x = 75.
+    Thus, I and II together give the answer.
+   \ Correct answer is ( e).
+ 5. Let the distance between the two stations be x km.
+   I. Let the speed of the express train be y km/hr.
+    Then, speed of the mail train = ( y + 12) km/hr.
+   II. 40.( 12) 60xx
+yy−=+
+    Thus, even I and II together do not give x.
+   \ Correct answer is ( d).
+ 6. From II, we have :
+  Distance covered by Sachin from 5 : 40 p.m. to 6 : 04 p.m 
+i.e., in 24 min = 3 miles.
+  \ Length of the route = Distance covered in 80 min
+  = 380 miles = 10 miles.24× 
+  So, II alone gives the answer while I alone does not.
+  \ Correct answer is ( b).
+ 7.  Let AC = x km.
+  Then, CB = (100 – x)km
+   I. AB = 125% of CB
+    ⇔ =× ⇔125100 (100 – ) 100 –100xx
+            ×= = ⇔=100 10080 20 km.125x
+    \ AC = 20 km.
+    Thus, I alone gives the answer.   II. ⇔ ⇔ = ⇔=11= = (100 – ) 5 100 20.44AC CB x x x x
+    \ AC = 20 km.
+    Thus, II alone gives the answer.
+    \ Correct answer is ( c).
+ 8. Let the whole distance be 4 x km.
+   I. Total time taken
+    = ( 632 ) 12.10 20 30 60 60 60 5xxx x x x x x xx +++ +++ = = = 
+    \ Speed = Distance 4kmph = 20 km/hr.Time ( /5)x
+x=
+    \	I	alone	is	sufficient	to	answer	the	question.
+   II. alone does not give the answer.
+    \ Correct answer is ( a).
+ 9. I. Speed of the jeep = (40 + 50) kmph = 90 kmph.
+    \	Required time = 250 25 7hrs = hrs = 2 hrs.90 9 9
+  So, I alone gives the answer while II alone does not.
+   \  Correct answer is ( a).
+10 . Let AB = x km. From I and II, we get :
+       40–140 60 60xx=  [(6 : 15 p.m.) – (4 : 35 p.m.)
+        = 1 hr 40 min]
+  ⇔ 100–.40 60 60xx=  This gives x.
+  \ Correct answer is ( e).
+ 11. I. gives, relative speed = 135 km/hr.
+  \  Time taken = 500hrs.135
+  II.  does not give the relative speed.
+  \  I alone gives the answer and II is irrelevant.
+  \	 Correct answer is ( a).
+12. I. Time taken for the round trip = 120
+30 hrs = 4 hrs.
+   II. Let the time taken for the round trip be x hours.
+  Then, 120 120 160 120– 10 – 103
+4x xxx=⇔ =
+  ⇔ 10x = 40 ⇔ x = 4.
+  Thus, I alone or II alone gives the answer.
+  \	Correct answer is ( c).

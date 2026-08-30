@@ -1,0 +1,2586 @@
+{
+  "num": 5,
+  "title": "Square Roots and Cube Roots",
+  "section": "Arithmetical Ability",
+  "theory": "180IMPORTANT FACTS AND FORMULAE\nI. Square Root: If x2 = y, we say that the square root of y is x and we write, . yx=\nThus, 4 2, 9 3, 196 14.== =\nII. Cube Root: The cube root of a given number x is the number whose cube is x. We denote the cube root of\nx by 3.x\nThus, 33 33 8 222 2 , 3 4 3 777 7 e t c .= ×× = = ×× =\nNote:\n1. xy x y=× 2. .y xy xxx\nyy y yy= =×=",
+  "formulas": [
+    "I. Square Root: If x2 = y, we say that the square root of y is x and we write, . yx=",
+    "Thus, 4 2, 9 3, 196 14.== =",
+    "Thus, 33 33 8 222 2 , 3 4 3 777 7 e t c .= ×× = = ×× =",
+    "1. xy x y=× 2. .y xy xxx",
+    "yy y yy= =×="
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Evaluate 6084 by factorization method.",
+      "solution": "Method: Express the given number as the product of prime factors. Now, take the\nproduct of these prime factors choosing one out of every pair of the same primes. This\nproduct gives the square root of the given number.\nThus, resolving 6084 into prime factors, we get:\n6084 = 22 × 32 × 132\n∴ 6084 = (2 × 3 × 13) = 78."
+    },
+    {
+      "num": 2,
+      "question": "Find the square root of 1471369.",
+      "solution": "Method: In the given number, mark off the digits in pairs starting from the\nunit’s digit. Each pair and the remaining one digit is called a period.\nNow, 12 = 1. On subtracting, we get 0 as remainder.\nNow, bring down the next period i.e., 47.\nNow, trial divisor is 1 × 2 = 2 and trial dividend is 47.\nSo, we take 22 as divisor and put 2 as quotient.\nThe remainder is 3.\nNext, we bring down the next period which is 13.\nNow, trial divisor is 12 × 2 = 24 and trial dividend is 313. So, we take 241 as\ndividend and 1 as quotient.\nThe remainder is 72.\nBring down the next period i.e., 69.\nNo w, the trial divisor is 121 × 2 = 242 and the trial dividend is 7269. So, we take 3 as quotient and 2423\nas divisor. The remainder is then zero.\nHence, 1471369 1213. ="
+    },
+    {
+      "num": 3,
+      "question": "Evaluate: . 248 + 52 + 144 (P.C.S., 2009)",
+      "solution": "Given expression = + += +248 52 12 248 64 = += =248 8 256 16. 5 Square Roots and Cube Roots\n2 6084\n2 3042\n3 1521\n3 507\n13 169\n1 147 13 69 ( 1213\n22 4 7\n44 241 313\n241 2423 7269\n×"
+    },
+    {
+      "num": 4,
+      "question": "Simplify : 112 576 256××.12 8 196",
+      "solution": "Given expression = ××112 24 16\n14 12 8 = 8 × 2 × 2 = 32."
+    },
+    {
+      "num": 5,
+      "question": "If a * b * c = (a + 2) (b + 3),c+1 then find the value of 6 * 15 * 3.",
+      "solution": "6 * 15 * 3 = ++ ×= = ==+(6 2) (15 3) 8 18 144 123.31 4 4 4"
+    },
+    {
+      "num": 6,
+      "question": "Find the value of 91.16",
+      "solution": "9 25 25 5 11 === = 1 .16 16 4 4 16"
+    },
+    {
+      "num": 7,
+      "question": "What is the square root of 0.0009?",
+      "solution": "9 930.0009 0.03.10000 100 10000=== ="
+    },
+    {
+      "num": 8,
+      "question": "Evaluate 175.2976.",
+      "solution": "Method: We make even number of decimal places by affixing a zero, if\nnecessary. Now, we mark off periods and extract the square root as shown.\n∴ 175.2976 13.24. ="
+    },
+    {
+      "num": 9,
+      "question": "What will come in place of question mark in each of the following questions ?\n(i) 32.4=2? (ii) 286.49 + 5 + (?) = 12.3",
+      "solution": "(i) Let 32.42.x= Then, 32.44 4 32.4 8.1. xxx=⇔ = ⇔=\n( ii) Let 286.49 5 12.3. x ++ =\nThen, 9.3 + 225 12.3 5xx+= ⇔ + = 12.3 – 9.3 = 3\n225 9 9 5 4 4 2. xx x ⇔ + = ⇔ =−= ⇔ = ="
+    },
+    {
+      "num": 10,
+      "question": "Find the value of 0.289.0.00121 (IGNOU, 2003)",
+      "solution": "0.289 0.28900 28900 170.0.00121 0.00121 121 11= =="
+    },
+    {
+      "num": 11,
+      "question": "If 841 = 29, then find the value of 841 + 8.41 + 0.0841 + 0.000841. (M.B.A., 2006)",
+      "solution": "Given expression = 246841 841 841841\n10 10 10+++ = 23841 841 84184110 10 10+++\n= 29 29 292910 100 1000++ + = 29 + 2.9 + 0.29 + 0.029 = 32.219."
+    },
+    {
+      "num": 12,
+      "question": "If x 131+ = ,144 12 then find the value of x.1 175.2976 (1 3 . 2 4\n23 75\n262 629\n2644 10576\n10576\n×\n182 QUANTITATIVE APTITUDE",
+      "solution": "131144 12x+= ⇒ 213 169 16911144 12 144 144 144xx  + = = ⇒ =−  \n⇒ 2525.144 144xx = ⇒="
+    },
+    {
+      "num": 13,
+      "question": "Simplify : –– .\n––– – –1 111 1+ + ... +\n100 99 99 98 98 97 97 96 2 1 (Section Officers’, 2005)",
+      "solution": "Given expression\n= 100 99 99 98 98 97 1 11\n100 99 100 99 99 98 99 98 98 97 98 97+++× −×+×\n− +−+ −+\n97 96 2 1 11...\n97 96 97 96 2 1 2 1++− × ++ ×\n− + −+\n= 100 99 99 98 98 97 97 96 2 1...(100 99) (99 98) (98 97) (97 96) (2 1)++++ +− + − ++−−−− −\n= ( 100 99) ( 99 98) ( 98 97 ) ( 97 96) ... ( 2 1) +−+++−++ + +\n= 100 1 10 1 11.+ = +="
+    },
+    {
+      "num": 14,
+      "question": "Find the sum : –\n–11 13+ + .\n33 + 33 3 (S.S.C., 2007)",
+      "solution": "11 1333 33 3++ −\n+− = 33 33 13 1 13\n3 33 33 33 33 3−++ × +×−×\n+−−+\n= 3 33 3333 (9 3) (9 3)−+++ −−−=3 33 33336 6−+++ −\n= 1 8 2 3 33 33 183.66+ +− −−=="
+    },
+    {
+      "num": 15,
+      "question": "Find the value of 3 upto three places of decimal.",
+      "solution": "1 3.000000 ( 1.732\n27 200\n343 1100\n3462 7100\n6924 ∴ 3 = 1.732."
+    },
+    {
+      "num": 16,
+      "question": "If 3 = 1.732, find the value of 1192 – 48 – 752 correct to 3 places of decimal. (S.S.C., 2004)",
+      "solution": "11 1192 48 75 64 3 16 3 25 3 8 3 4 3 5 322 2− − = ×− ×− × = −× −\n= 3 3 2 3 3 1.732. − =="
+    },
+    {
+      "num": 17,
+      "question": "If 0.05 × 0.5 × a = 0.5 × 0.05 × b , then find the value of a.b (M.B.A., 2006)",
+      "solution": "Clearly, we have: 0.5 0.05 0.5 0.05 0.5 0.05\n0.05 0.5 0.05 0.5aa\nb b× × ××= ⇒=× ×= 0.5 × 0.05 = 0.025."
+    },
+    {
+      "num": 18,
+      "question": "Evaluate : 9.5 × .0085 × 18.9..0017 × 1.9 × 0.021",
+      "solution": "Given exp. = 9.5 .0085 18.900..0017 1.9 0.021××\n××\nNow, since the sum of decimal places in the numerator and denominator under the radical sign is the\nsame, we remove the decimal.\n∴ Given exp. = 95 85 189005 5 900 5 30 150.17 19 21××= ×× = × =××"
+    },
+    {
+      "num": 19,
+      "question": "Simplify : –.22 2([ 12.1) (8.1) ] ÷ [(0.25) + (0.25) (19.95)] (C.B.I., 2003)",
+      "solution": "Given exp. = (12.1 8.1) (12.1 8.1) 20.2 4\n(0.25) (0.25 19.95) 0.25 20.2+− ×=+× = 4 40016 4.0.25 25= =="
+    },
+    {
+      "num": 20,
+      "question": "If x = –221 + 2 and y = 1 2 , find the value of (x + y ).",
+      "solution": "x2 + y2 = 2 2 22(1 2) (1 2) 2 [(1) ( 2) ] 2 3 6.+ + − = + =×="
+    },
+    {
+      "num": 21,
+      "question": "Evaluate 0.9 upto 3 places of decimal.",
+      "solution": "9 0.900000 ( 0.948\n184 900\n1888 16400\n15104 ∴ 0.9 0.948.="
+    },
+    {
+      "num": 22,
+      "question": "Find the square root of ..\n0.1",
+      "solution": "110.1 0.333 0.3.93= == = "
+    },
+    {
+      "num": 23,
+      "question": "If 15 = 3.88, find the value of 5.3",
+      "solution": "53 5 15 3.881.2933..... 1.293.3 33 3 3×= === =×"
+    },
+    {
+      "num": 24,
+      "question": "Find the least square number which is exactly divisible by 10 , 12, 15 and 18.",
+      "solution": "L.C.M. of 10, 12, 15, 18 = 180. Now, 180 = 2 × 2 × 3 × 3 × 5 = 22 × 32 × 5.\nTo make it a perfect square, it must be multiplied by 5.\n∴ Required number = (22 × 32 × 52) = 900."
+    },
+    {
+      "num": 25,
+      "question": "Find the greatest number of five digits which is a perfect square.",
+      "solution": "Greatest number of 5 digits is 99999.\n3 9 99 99 ( 316\n61 99\n626 3899\n∴ Required number = (99999 – 143) = 99856.\n184 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 26,
+      "question": "Find the smallest number that must be added to 1780 to make it a perfect square.",
+      "solution": "4 1780 ( 42\n82 180\n∴ Number to be added = (43)2 – 1780 = 1849 – 1780 = 69."
+    },
+    {
+      "num": 27,
+      "question": "If 2 = 1.4142, find the value of 2.\n(2 + 2)",
+      "solution": "(2 2 ) 2 2 2 2 ( 2 1) 22\n(4 2) 2 (2 2) (2 2) (2 2)− −−=×==− ++− = ( 2 1) − = (1.4142 – 1)\n= 0.4142."
+    },
+    {
+      "num": 28,
+      "question": "If x = –\n– \n   5+ 3 5 3and y = ,\n5 3 5+ 3 find the value of (x2 + y2).",
+      "solution": "x = 2( 5 3) ( 5 3) ( 5 3) 5 3 2 154 15.(5 3) 2 ( 5 3) ( 5 3)+ + + ++× = = =+− −+\ny = 2( 5 3) ( 5 3) ( 5 3) 5 3 2 154 15.(5 3) 2 ( 5 3) ( 5 3)− − − +−× = = =−− +−\n∴ x2 + y2 = 2 22 2(4 15) (4 15) 2 [(4) ( 15) ] 2 31 62.+ + − = + =× ="
+    },
+    {
+      "num": 29,
+      "question": "Find the value of: 6 + 6 + 6 + .... (S.S.C., 2006)",
+      "solution": "Let 666+++  = x.\nThen, 6x+ = x ⇔ 6 + x = x2 ⇒ x2 – x – 6 = 0 ⇔ x2 – 3x + 2x – 6 = 0\n⇔ x (x – 3) + 2 ( x – 3) = 0 ⇔ (x – 3) ( x + 2) = 0 ⇔ x = 3. [Q x ≠ – 2]\nHence, 666+++  = 3."
+    },
+    {
+      "num": 30,
+      "question": "Find the cube root of 2744.",
+      "solution": "Method : Resolve the given number as the product of prime factors and take the\nproduct of prime factors, choosing one out of three of the same prime factors.\nResolving 2744 as the product of prime factors, we get :\n2744 = 23 × 73.\n∴ 32744 = 2 × 7 = 14."
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 24,
+      "question": "The digit in the unit’s place in the square root of\n15876 is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "Which of the following is closest to 3?\n(S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "1.69"
+        ],
+        [
+          "b",
+          "173"
+        ],
+        [
+          "c",
+          "1.75"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 26,
+      "question": "How many two-digit numbers satisfy this property: The\nlast digit (unit’s digit) of the square of the two-digit\nnumber is 8?",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 27,
+      "question": "What percentage of the numbers from 1 to 50 have\nsquares that end in the digit 1? (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "11"
+        ],
+        [
+          "e",
+          "20"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 28,
+      "question": "While solving a mathematical problem, Samidha\nsquared a number and then subtracted 25 from it\nrather than the required i.e., first subtracting 25 from\nthe number and then squaring it. But she got the\nright answer. What was the given number?\n(Bank P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "13"
+        ],
+        [
+          "b",
+          "38"
+        ],
+        [
+          "c",
+          "48"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 29,
+      "question": "How many perfect squares lie between 120 and\n300? (S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "7"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 32,
+      "question": "R is a positive number. It is multiplied by 8 and\nthen squared. The square is now divided by 4 and\nthe square root is taken. The result of the square\nroot is Q. What is the value of Q? (SNAP, 2010)",
+      "options": [
+        [
+          "a",
+          "3R"
+        ],
+        [
+          "b",
+          "4R"
+        ],
+        [
+          "c",
+          "7R"
+        ],
+        [
+          "d",
+          "9R"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 33,
+      "question": "The smallest natural number which is a perfect\nsquare and which ends in 3 identical digits lies\nbetween",
+      "options": [
+        [
+          "a",
+          "1000 and 2000"
+        ],
+        [
+          "b",
+          "2000 and 3000"
+        ],
+        [
+          "c",
+          "3000 and 4000"
+        ],
+        [
+          "d",
+          "4000 and 5000\n 34. 212\n2+ is equal to   (S.S.C., 2005)"
+        ],
+        [
+          "a",
+          "122"
+        ],
+        [
+          "b",
+          "132"
+        ],
+        [
+          "c",
+          "142"
+        ],
+        [
+          "d",
+          "152"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 35,
+      "question": "If the product of four consecutive natural numbers\nincreased by a natural number p, is a perfect square,\nthen the value of p is (C.P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 36,
+      "question": "What is the square root of 0.16?",
+      "options": [
+        [
+          "a",
+          "0.004"
+        ],
+        [
+          "b",
+          "0.04"
+        ],
+        [
+          "c",
+          "0.4"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 37,
+      "question": "The value of 0.000441 is (S.S.C., 2002)",
+      "options": [
+        [
+          "a",
+          "0.00021"
+        ],
+        [
+          "b",
+          "0.0021"
+        ],
+        [
+          "c",
+          "0.021"
+        ],
+        [
+          "d",
+          "0.21\n 38. 0.00004761  equals  (C.B.I., 2003)"
+        ],
+        [
+          "a",
+          "0.00069"
+        ],
+        [
+          "b",
+          "0.0069"
+        ],
+        [
+          "c",
+          "0.0609"
+        ],
+        [
+          "d",
+          "0.069\n 39. 21.5 0.0225 ? ×=   (Bank P.O., 2002)"
+        ],
+        [
+          "a",
+          "0.0375"
+        ],
+        [
+          "b",
+          "0.3375"
+        ],
+        [
+          "c",
+          "3.275"
+        ],
+        [
+          "d",
+          "32.75\n 40. 0.01 0.0064 ? +="
+        ],
+        [
+          "a",
+          "0.03"
+        ],
+        [
+          "b",
+          "0.3"
+        ],
+        [
+          "c",
+          "0.42"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 41,
+      "question": "The value of +++ 0.01 0.81 1.21 0.0009 is\n(S.S.C., 2002)",
+      "options": [
+        [
+          "a",
+          "2.03"
+        ],
+        [
+          "b",
+          "2.1"
+        ],
+        [
+          "c",
+          "2.11"
+        ],
+        [
+          "d",
+          "2.13\n\n 42. .0025 2.25 .0001 ? ×× ="
+        ],
+        [
+          "a",
+          ".000075"
+        ],
+        [
+          "b",
+          ".0075"
+        ],
+        [
+          "c",
+          ".075"
+        ],
+        [
+          "d",
+          "None of these\n 43. 1.5625 ? =  (S.B.I.P.O., 2003)"
+        ],
+        [
+          "a",
+          "1.05"
+        ],
+        [
+          "b",
+          "1.25"
+        ],
+        [
+          "c",
+          "1.45"
+        ],
+        [
+          "d",
+          "1.55"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 44,
+      "question": "If .00000676 .0026, = the square root of 67,60,000\nis:",
+      "options": [
+        [
+          "a",
+          "1\n26"
+        ],
+        [
+          "b",
+          "26"
+        ],
+        [
+          "c",
+          "260"
+        ],
+        [
+          "d",
+          "2600"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 45,
+      "question": "If 18225 135, = then the value of\n++ + ( 182.25 1.8225 0.018225 0.00018225) is",
+      "options": [
+        [
+          "a",
+          "1.49985"
+        ],
+        [
+          "b",
+          "14.9985"
+        ],
+        [
+          "c",
+          "149.985"
+        ],
+        [
+          "d",
+          "1499.85"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 46,
+      "question": "If 4096 64, = then the value of\n40.96 0.4096 0.004096 0.00004096 ++ + up to\ntwo places of decimals is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "7.09"
+        ],
+        [
+          "b",
+          "7.10"
+        ],
+        [
+          "c",
+          "7.11"
+        ],
+        [
+          "d",
+          "7.12"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 48,
+      "question": "If 52 169,289 x= the value of x is",
+      "options": [
+        [
+          "a",
+          "52"
+        ],
+        [
+          "b",
+          "58"
+        ],
+        [
+          "c",
+          "62"
+        ],
+        [
+          "d",
+          "68"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 49,
+      "question": "For what value of * the statement **\n15 135  \n    = 1\nis true? (S.S.C., 2002)",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "25"
+        ],
+        [
+          "c",
+          "35"
+        ],
+        [
+          "d",
+          "45"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 50,
+      "question": "Which number should replace both the question\nmarks in the following equation? (Bank P.O., 2008)\n? 111\n1776 ?=",
+      "options": [
+        [
+          "a",
+          "343"
+        ],
+        [
+          "b",
+          "414"
+        ],
+        [
+          "c",
+          "644"
+        ],
+        [
+          "d",
+          "543"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 51,
+      "question": "Which number can replace both the question marks\nin the equation 14? 2.? 32=",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "172"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 52,
+      "question": "What should come in place of both the question\nmarks in the equation ? 162.? 128=",
+      "options": [
+        [
+          "a",
+          "12"
+        ],
+        [
+          "b",
+          "14"
+        ],
+        [
+          "c",
+          "144"
+        ],
+        [
+          "d",
+          "196"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 53,
+      "question": "If ,xxxxyy+= where x and y are positive real\nnumbers, then y is equal to (Hotel Mgmt, 2010)",
+      "options": [
+        [
+          "a",
+          "x + 1"
+        ],
+        [
+          "b",
+          "x – 1"
+        ],
+        [
+          "c",
+          "x2 + 1"
+        ],
+        [
+          "d",
+          "x2 – 1"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 54,
+      "question": "The number 2564 × 6425 is the square of a natural\nnumber n. The sum of the digits of n is\n(A.A.O. Exam., 2010)",
+      "options": [
+        [
+          "a",
+          "7"
+        ],
+        [
+          "b",
+          "14"
+        ],
+        [
+          "c",
+          "21"
+        ],
+        [
+          "d",
+          "28"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 55,
+      "question": "If 0.13 ÷ p2 = 13, then p equals",
+      "options": [
+        [
+          "a",
+          "0.01"
+        ],
+        [
+          "b",
+          "0.1"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 56,
+      "question": "What number should be divided by 0.25 to give\nthe result as 25? (C.B.I., 2003)",
+      "options": [
+        [
+          "a",
+          "12.5"
+        ],
+        [
+          "b",
+          "25"
+        ],
+        [
+          "c",
+          "50"
+        ],
+        [
+          "d",
+          "125"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 57,
+      "question": "If 3n= 729, then the value of n is\n(Section Officers, 2003)",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "12"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 58,
+      "question": "If 18 14 x ×× = 84, then x equals",
+      "options": [
+        [
+          "a",
+          "22"
+        ],
+        [
+          "b",
+          "24"
+        ],
+        [
+          "c",
+          "28"
+        ],
+        [
+          "d",
+          "32\n 59. 328 ? 14264+=  of 2872"
+        ],
+        [
+          "a",
+          "576"
+        ],
+        [
+          "b",
+          "676"
+        ],
+        [
+          "c",
+          "1296"
+        ],
+        [
+          "d",
+          "1444\n 60. ? 54\n169 39="
+        ],
+        [
+          "a",
+          "108"
+        ],
+        [
+          "b",
+          "324"
+        ],
+        [
+          "c",
+          "2916"
+        ],
+        [
+          "d",
+          "4800"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 61,
+      "question": "If 441 x÷ = 0.02, then the value of x is",
+      "options": [
+        [
+          "a",
+          "0.1764"
+        ],
+        [
+          "b",
+          "1.764"
+        ],
+        [
+          "c",
+          "1.64"
+        ],
+        [
+          "d",
+          "2.64\n 62. .01960.2?="
+        ],
+        [
+          "a",
+          "0.49"
+        ],
+        [
+          "b",
+          "0.7"
+        ],
+        [
+          "c",
+          "4.9"
+        ],
+        [
+          "d",
+          "None of these\n 63. 0.0169 ? 1.3 ×=   (Hotel Management, 2001)"
+        ],
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "100"
+        ],
+        [
+          "c",
+          "1000"
+        ],
+        [
+          "d",
+          "None of these\n188 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 64,
+      "question": "If 1369 .0615 x ++ = 37.25, then x is equal to",
+      "options": [
+        [
+          "a",
+          "10– 1"
+        ],
+        [
+          "b",
+          "10– 2"
+        ],
+        [
+          "c",
+          "10– 3"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 65,
+      "question": "If ( 1) ( 2) 7,xy− += x and y being positive whole\nnumbers, then the values of x and y respectively\nare",
+      "options": [
+        [
+          "a",
+          "8, 5"
+        ],
+        [
+          "b",
+          "15, 12"
+        ],
+        [
+          "c",
+          "22, 19"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 66,
+      "question": "If ××= ××.04 .4 .004 .4 , then isaabb",
+      "options": [
+        [
+          "a",
+          "16 × 10– 3"
+        ],
+        [
+          "b",
+          "16 × 10– 4"
+        ],
+        [
+          "c",
+          "16 × 10– 5"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 67,
+      "question": "Three-fifth of the square of a certain number is\n126.15. What is the number?",
+      "options": [
+        [
+          "a",
+          "14.5"
+        ],
+        [
+          "b",
+          "75.69"
+        ],
+        [
+          "c",
+          "145"
+        ],
+        [
+          "d",
+          "210.25\n 68. 0.361?0.00169="
+        ],
+        [
+          "a",
+          "1.9\n13"
+        ],
+        [
+          "b",
+          "19"
+        ],
+        [
+          "c",
+          "1.9\n130"
+        ],
+        [
+          "d",
+          "190\n\n 69. 48.4\n0.289 is equal to   (S.S.C., 2004)"
+        ],
+        [
+          "a",
+          "5117"
+        ],
+        [
+          "b",
+          "11217"
+        ],
+        [
+          "c",
+          "161217"
+        ],
+        [
+          "d",
+          "712917"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 70,
+      "question": "If 141,169 13x+= then x is equal to",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "13"
+        ],
+        [
+          "c",
+          "27"
+        ],
+        [
+          "d",
+          "None of these\n 71. 551 1,729 27x+ =+  then the value of x is \n    (C.D.S., 2003)"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "7\n 72. 43–?34=  (R.R.B., 2005)"
+        ],
+        [
+          "a",
+          "43\n6"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "1–"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 73,
+      "question": "The value of 2 upto three places of decimal is",
+      "options": [
+        [
+          "a",
+          "1.410"
+        ],
+        [
+          "b",
+          "1.412"
+        ],
+        [
+          "c",
+          "1.413"
+        ],
+        [
+          "d",
+          "1.414  74. (2 27 75 12) −+  is equal to"
+        ],
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "23"
+        ],
+        [
+          "c",
+          "33"
+        ],
+        [
+          "d",
+          "43"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 75,
+      "question": "By how much does 12 18 exceed 3 2 ?++",
+      "options": [
+        [
+          "a",
+          "2 43−"
+        ],
+        [
+          "b",
+          "3 22+"
+        ],
+        [
+          "c",
+          "2( 3 2) −"
+        ],
+        [
+          "d",
+          "3( 3 2) −\n 76. 24 216?\n96+="
+        ],
+        [
+          "a",
+          "26"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "62"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 77,
+      "question": "The value of 80 112\n45 63−\n− is",
+      "options": [
+        [
+          "a",
+          "3\n4"
+        ],
+        [
+          "b",
+          "113"
+        ],
+        [
+          "c",
+          "719"
+        ],
+        [
+          "d",
+          "314"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 78,
+      "question": "If 3 5 125 17.88, += then what will be the value\nof 80 6 5 ?+",
+      "options": [
+        [
+          "a",
+          "13.41"
+        ],
+        [
+          "b",
+          "20.46"
+        ],
+        [
+          "c",
+          "21.66"
+        ],
+        [
+          "d",
+          "22.35\n 79. ×50 98 is equal to"
+        ],
+        [
+          "a",
+          "63.75"
+        ],
+        [
+          "b",
+          "65.95"
+        ],
+        [
+          "c",
+          "70"
+        ],
+        [
+          "d",
+          "70.25"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 81,
+      "question": "The approximate value of 3 12 2 21\n2 28 98÷ is\n(Section Officers, 2003)",
+      "options": [
+        [
+          "a",
+          "1.0605"
+        ],
+        [
+          "b",
+          "1.0727"
+        ],
+        [
+          "c",
+          "1.6007"
+        ],
+        [
+          "d",
+          "1.6026\n 82. 110.25 0.01 0.0025 – 420.25 ×÷  equals\n    (SNAP, 2010)"
+        ],
+        [
+          "a",
+          "0.50"
+        ],
+        [
+          "b",
+          "0.64"
+        ],
+        [
+          "c",
+          "0.73"
+        ],
+        [
+          "d",
+          "0.75\n 83. .081 .484\n.0064 6.25×\n× is equal to"
+        ],
+        [
+          "a",
+          "0.9"
+        ],
+        [
+          "b",
+          "0.99"
+        ],
+        [
+          "c",
+          "9"
+        ],
+        [
+          "d",
+          "99\n\n 84. 0.204 42\n0.07 3.4×\n× is equal to"
+        ],
+        [
+          "a",
+          "1\n6"
+        ],
+        [
+          "b",
+          "0.06"
+        ],
+        [
+          "c",
+          "0.6"
+        ],
+        [
+          "d",
+          "6\n 85. 0.081 0.324 4.624\n1.5625 0.0289 72.9 64××\n× ×× is equal to"
+        ],
+        [
+          "a",
+          "0.024"
+        ],
+        [
+          "b",
+          "0.24"
+        ],
+        [
+          "c",
+          "2.4"
+        ],
+        [
+          "d",
+          "24\n 86. 9.5 .085\n.0017 .19×\n× equals"
+        ],
+        [
+          "a",
+          ".05"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "50"
+        ],
+        [
+          "d",
+          "500"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 87,
+      "question": "The value of 22 2\n22 2(0.03) (0.21) (0.065)\n(0.003) (0.021) (0.0065)++\n++ is\n(S.S.C., 2002)",
+      "options": [
+        [
+          "a",
+          "0.1"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "102"
+        ],
+        [
+          "d",
+          "103"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 88,
+      "question": "The square root of (7 3 5) (7 3 5)+− is (S.S.C., 2004)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "35\n 89. 213\n3−  simplifies to"
+        ],
+        [
+          "a",
+          "3\n4"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "4\n3"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 90,
+      "question": "If a = 0.1039, then the value of 24 4 13aa a− ++\nis (C.B.I., 2003)",
+      "options": [
+        [
+          "a",
+          "0.1039"
+        ],
+        [
+          "b",
+          "0.2078"
+        ],
+        [
+          "c",
+          "1.1039"
+        ],
+        [
+          "d",
+          "2.1039"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 91,
+      "question": "The square root of 3\n2 (0.75)[0.75 (0.75) 1]1 0.75++ +− is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 92,
+      "question": "If 3a = 4b = 6c and a + b + c = 22227 29, then abc++\nis",
+      "options": [
+        [
+          "a",
+          "3 29"
+        ],
+        [
+          "b",
+          "81"
+        ],
+        [
+          "c",
+          "87"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 93,
+      "question": "The square root of 0.4 is (S.S.C., 2004)",
+      "options": [
+        [
+          "a",
+          "0.6"
+        ],
+        [
+          "b",
+          "0.7"
+        ],
+        [
+          "c",
+          "0.8"
+        ],
+        [
+          "d",
+          "0.9 94. Which one of the following numbers has rational \nsquare root?"
+        ],
+        [
+          "a",
+          "0.4"
+        ],
+        [
+          "b",
+          "0.09"
+        ],
+        [
+          "c",
+          "0.9"
+        ],
+        [
+          "d",
+          "0.025"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 95,
+      "question": "The value of 0.4 is",
+      "options": [
+        [
+          "a",
+          "0.02"
+        ],
+        [
+          "b",
+          "0.2"
+        ],
+        [
+          "c",
+          "0.51"
+        ],
+        [
+          "d",
+          "0.63\n 96. 0.2 ?=  (R.R.B., 2007)"
+        ],
+        [
+          "a",
+          "0.02"
+        ],
+        [
+          "b",
+          "0.2"
+        ],
+        [
+          "c",
+          "0.447"
+        ],
+        [
+          "d",
+          "0.632"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 97,
+      "question": "The value of 0.121 is",
+      "options": [
+        [
+          "a",
+          "0.011"
+        ],
+        [
+          "b",
+          "0.11"
+        ],
+        [
+          "c",
+          "0.347"
+        ],
+        [
+          "d",
+          "1.1"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 98,
+      "question": "The value of 0.064 is",
+      "options": [
+        [
+          "a",
+          "0.008"
+        ],
+        [
+          "b",
+          "0.08"
+        ],
+        [
+          "c",
+          "0.252"
+        ],
+        [
+          "d",
+          "0.8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 99,
+      "question": "The value of 0.16\n0.4 is (IGNOU, 2003)",
+      "options": [
+        [
+          "a",
+          "0.02"
+        ],
+        [
+          "b",
+          "0.2"
+        ],
+        [
+          "c",
+          "0.63"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 100,
+      "question": "The value of 1 0.01\n1 0.1+\n− is close to",
+      "options": [
+        [
+          "a",
+          "0.6"
+        ],
+        [
+          "b",
+          "1.1"
+        ],
+        [
+          "c",
+          "1.6"
+        ],
+        [
+          "d",
+          "1.7"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 101,
+      "question": "The square root of 535.9225 is (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "23.15"
+        ],
+        [
+          "b",
+          "23.45"
+        ],
+        [
+          "c",
+          "24.15"
+        ],
+        [
+          "d",
+          "28.25"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 102,
+      "question": "If 5 = 2.236, then the value of 1\n5 is",
+      "options": [
+        [
+          "a",
+          ".367"
+        ],
+        [
+          "b",
+          ".447"
+        ],
+        [
+          "c",
+          ".745"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 103,
+      "question": "If 24 = 4.899, the value of 8\n3 is",
+      "options": [
+        [
+          "a",
+          "0.544"
+        ],
+        [
+          "b",
+          "1.333"
+        ],
+        [
+          "c",
+          "1.633"
+        ],
+        [
+          "d",
+          "2.666"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 104,
+      "question": "If 6 = 2.449, then the value of 32\n23 is",
+      "options": [
+        [
+          "a",
+          "0.6122"
+        ],
+        [
+          "b",
+          "0.8163"
+        ],
+        [
+          "c",
+          "1.223"
+        ],
+        [
+          "d",
+          "1.2245"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 105,
+      "question": "If 5 = 2.236, then the value of 5 101252 5−+\nis equal to",
+      "options": [
+        [
+          "a",
+          "5.59"
+        ],
+        [
+          "b",
+          "7.826"
+        ],
+        [
+          "c",
+          "8.944"
+        ],
+        [
+          "d",
+          "10.062\n190 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 106,
+      "question": "If 2 * 3 = 13 and 3 * 4 = 5, then the value of\n5 * 12 is",
+      "options": [
+        [
+          "a",
+          "17"
+        ],
+        [
+          "b",
+          "29"
+        ],
+        [
+          "c",
+          "12"
+        ],
+        [
+          "d",
+          "13"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 107,
+      "question": "If 1537 * is a perfect square, then the digit which\nreplaces * is (Hotel Management, 2007)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 108,
+      "question": "The smallest perfect square that is divisible by 7!\nis (I.I.F.T., 2010)",
+      "options": [
+        [
+          "a",
+          "19600"
+        ],
+        [
+          "b",
+          "44100"
+        ],
+        [
+          "c",
+          "176400"
+        ],
+        [
+          "d",
+          "705600"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 109,
+      "question": "The least perfect square number divisible by 3, 4,\n5, 6 and 8 is",
+      "options": [
+        [
+          "a",
+          "900"
+        ],
+        [
+          "b",
+          "1200"
+        ],
+        [
+          "c",
+          "2500"
+        ],
+        [
+          "d",
+          "3600"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 110,
+      "question": "The least perfect square, which is divisible by each\nof 21, 36 and 66, is",
+      "options": [
+        [
+          "a",
+          "213444"
+        ],
+        [
+          "b",
+          "214344"
+        ],
+        [
+          "c",
+          "214434"
+        ],
+        [
+          "d",
+          "231444"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 111,
+      "question": "The least number by which 294 must be multiplied\nto make it a perfect square, is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "24"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 112,
+      "question": "Find the smallest number by which 5808 should be\nmultiplied so that the product becomes a perfect\nsquare.",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "7"
+        ],
+        [
+          "d",
+          "11"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 113,
+      "question": "The least number by which 1470 must be divided\nto get a number which is a perfect square, is",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "15"
+        ],
+        [
+          "d",
+          "30"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 114,
+      "question": "What is the smallest number to be subtracted from\n549162 in order to make it a perfect square?",
+      "options": [
+        [
+          "a",
+          "28"
+        ],
+        [
+          "b",
+          "36"
+        ],
+        [
+          "c",
+          "62"
+        ],
+        [
+          "d",
+          "81"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 115,
+      "question": "What is the least number which should be subtracted\nfrom 0.000326 to make it a perfect square?",
+      "options": [
+        [
+          "a",
+          "0.000002"
+        ],
+        [
+          "b",
+          "0.000004"
+        ],
+        [
+          "c",
+          "0.02"
+        ],
+        [
+          "d",
+          "0.04"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 116,
+      "question": "What is the least number to be added to 7700 to\nmake it a perfect square?",
+      "options": [
+        [
+          "a",
+          "77"
+        ],
+        [
+          "b",
+          "98"
+        ],
+        [
+          "c",
+          "131"
+        ],
+        [
+          "d",
+          "221"
+        ],
+        [
+          "e",
+          "None of these  (Bank Recruitment, 2008)"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 117,
+      "question": "The smallest number to be added to 680621 to make\nthe sum a perfect square is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "8  118. The greatest four-digit perfect square number is"
+        ],
+        [
+          "a",
+          "9000"
+        ],
+        [
+          "b",
+          "9801"
+        ],
+        [
+          "c",
+          "9900"
+        ],
+        [
+          "d",
+          "9981"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 119,
+      "question": "The least number of 4 digits which is a perfect\nsquare is",
+      "options": [
+        [
+          "a",
+          "1000"
+        ],
+        [
+          "b",
+          "1016"
+        ],
+        [
+          "c",
+          "1024"
+        ],
+        [
+          "d",
+          "1036"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 120,
+      "question": "The sum of 18 consecutive natural numbers is a\nperfect square. What is the smallest possible value\nof this sum? (A.A.O. Exam, 2009)",
+      "options": [
+        [
+          "a",
+          "169"
+        ],
+        [
+          "b",
+          "225"
+        ],
+        [
+          "c",
+          "289"
+        ],
+        [
+          "d",
+          "441\n 121. + ++ +++23 · 223 · 2223  \n  ++ · 2 – 223  is equal to"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 124,
+      "question": "Determine the value of\n111 1.\n1 2 2 3 3 4 120 121+ + ++\n+++ +\n(M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "8"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "120"
+        ],
+        [
+          "d",
+          "12 2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 125,
+      "question": "The expression 111–\n1 3 1– 3+\n+ equals\n(M.B.A., 2011)",
+      "options": [
+        [
+          "a",
+          "1– 3"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "–3"
+        ],
+        [
+          "d",
+          "3\n 126. 1122\n2 2 22\n++ ++−  simplifies to \n    (M.B.A., 2007)"
+        ],
+        [
+          "a",
+          "22−"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "22+"
+        ],
+        [
+          "d",
+          "22"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 127,
+      "question": "What is the value of 1 23–?\n53 35 33+\n+++\n(I.I.F.T., 2005)",
+      "options": [
+        [
+          "a",
+          "1–2"
+        ],
+        [
+          "b",
+          "0"
+        ],
+        [
+          "c",
+          "1\n2"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 128,
+      "question": "If 2 = 1.4142, the value of 7\n(3 2)+ is (R.R.B., 2005)",
+      "options": [
+        [
+          "a",
+          "1.5858"
+        ],
+        [
+          "b",
+          "3.4852"
+        ],
+        [
+          "c",
+          "3.5858"
+        ],
+        [
+          "d",
+          "4.4142\n 129. 32 43 6?\n63 62 81 2\n−− = −−−   \n  (Teachers’ Exam, 2010)"
+        ],
+        [
+          "a",
+          "32−"
+        ],
+        [
+          "b",
+          "32+"
+        ],
+        [
+          "c",
+          "53"
+        ],
+        [
+          "d",
+          "1\n 130. 75\n75+\n− is equal to"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "6 35−"
+        ],
+        [
+          "d",
+          "6 35+"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 131,
+      "question": "If 5 233,\n7 43ab+=+\n+ then (R.R.B., 2010)",
+      "options": [
+        [
+          "a",
+          "a = – 11, b = – 6"
+        ],
+        [
+          "b",
+          "a = – 11, b = 6"
+        ],
+        [
+          "c",
+          "a = 11, b = – 6"
+        ],
+        [
+          "d",
+          "a = 6, b = 11"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 132,
+      "question": "If 2 = 1.414, the square root of 21\n21−\n+ is nearest\nto",
+      "options": [
+        [
+          "a",
+          "0.172"
+        ],
+        [
+          "b",
+          "0.414"
+        ],
+        [
+          "c",
+          "0.586"
+        ],
+        [
+          "d",
+          "1.414"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 135,
+      "question": "If x = 5 3 5– 3and = ,\n5– 3 5 3y+\n+ then ( x + y)\nequals (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "2( 5 3) +"
+        ],
+        [
+          "b",
+          "2 15"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "16\n 136. 2 (2 3) 2 (2 – 3)\n3 ( 3 1) 3 ( 3 – 1)+×\n+ is equal to  (C.P.O., 2006)"
+        ],
+        [
+          "a",
+          "32"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "2\n3"
+        ],
+        [
+          "d",
+          "1\n\n 137. 12\n3 5 22++ is equal to   (S.S.C., 2007)"
+        ],
+        [
+          "a",
+          "1 – 5 2 10 ++"
+        ],
+        [
+          "b",
+          "1 5 2 – 10++"
+        ],
+        [
+          "c",
+          "1 5 – 2 10++"
+        ],
+        [
+          "d",
+          "1 –5 –2 1 0 +\n 138. 11\n2 3– 5 2– 3– 5++  in simplified form \nequals  (S.S.C., 2005)"
+        ],
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 139,
+      "question": "If x = (7 – 4 3), then the value of 1xx+ is",
+      "options": [
+        [
+          "a",
+          "33"
+        ],
+        [
+          "b",
+          "83"
+        ],
+        [
+          "c",
+          "14"
+        ],
+        [
+          "d",
+          "14 8 3+"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 140,
+      "question": "If x = 2\n213 8, then x\nx++ is equal to (S.S.C., 2007)",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "34"
+        ],
+        [
+          "c",
+          "36"
+        ],
+        [
+          "d",
+          "38"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 141,
+      "question": "If a = 3 2 3– 2,,\n3– 2 3 2b+=\n+ then the value of\na2+ b2would be (M.B.A., 2008)",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "98"
+        ],
+        [
+          "c",
+          "99"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 142,
+      "question": "If a = +−=\n−+51 51and , the value\n51 51b\n++\n−+22\n22ofa ab b\na ab b is",
+      "options": [
+        [
+          "a",
+          "3\n4"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "3\n5"
+        ],
+        [
+          "d",
+          "53\n192 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 143,
+      "question": "If x = 111+++ ∞  then the positive value of\nx is (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "71\n2+"
+        ],
+        [
+          "b",
+          "61\n2+"
+        ],
+        [
+          "c",
+          "51\n2+"
+        ],
+        [
+          "d",
+          "31\n2+\n 144. 222+++  is equal to  (S.S.C., 2005)"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "1.5"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "2.5"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 145,
+      "question": "If a = 333 ,+++  then which of the\nfollowing is true? (M.B.A., 2007)",
+      "options": [
+        [
+          "a",
+          "2 < a < 3"
+        ],
+        [
+          "b",
+          "a > 3"
+        ],
+        [
+          "c",
+          "3 < a < 4"
+        ],
+        [
+          "d",
+          "a = 3\n 146. 3 3–2.\n3 – 3–xx\nxx++=\n+ Then x is equal to  (S.S.C., 2010)"
+        ],
+        [
+          "a",
+          "5\n7"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "5\n12"
+        ],
+        [
+          "d",
+          "12"
+        ]
+      ],
+      "answer": "a"
+    }
+  ],
+  "total_examples_parsed": 31,
+  "total_questions_parsed": 102,
+  "total_answered": 102
+}

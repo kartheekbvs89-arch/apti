@@ -1,0 +1,824 @@
+{
+  "num": 19,
+  "title": "Boats and Streams",
+  "section": "Arithmetical Ability",
+  "theory": "60019 Boats and Streams\nIMPORTANT FACTS AND FORMULAE\nI. In water, the direction along the stream is called downstream. And, the direction against the stream is\ncalled upstream.\nII. If the speed of a boat in still water is u km/hr and the speed of the stream is v km/hr, then :\nSpeed downstream = (u + v) km/hr\nSpeed upstream = (u – v) km/hr\nIII. If the speed downstream is a km/hr and the speed upstream is b km/hr, then :\nSpeed in still water = +1( ) km/hr2ab\nRate of stream = 1( – ) km/hr2ab\nIV. Suppose a man can swim in still water at the rate of u km/hr, the speed of current/stream is v km/hr\nand the man wishes to cross the stream (of width x metres) straight along its width, then time taken to\ncross the river is the same as time taken to swim x metres at u km/hr.\n[ Note : This is because the stream sways the man such that both the distance and the effective velocity\nincrease and the time taken to cross the river remains unaffected.]\nV. A man can swim directly across a stream of width x km in t hours when there is no current and in t ′\nhours when there is a current. Then, the rate of the current is\n\n′ 2211– km/hr. x\ntt",
+  "formulas": [
+    "Speed downstream = (u + v) km/hr",
+    "Speed upstream = (u – v) km/hr",
+    "Speed in still water = +1( ) km/hr2ab",
+    "Rate of stream = 1( – ) km/hr2ab"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "The speed of a boat when travelling downstream is 32 km/hr, whereas when travelling upstream it is 28\nkm/hr, what is the speed of the boat in still water and the speed of the stream? (S.B.I.P.O., 2010)",
+      "solution": "Speed of boat in still water = 1(32 28) km/hr = 30 km/hr.2+\nSpeed of stream = 1(32 – 28) km/hr = 2 km/hr.2"
+    },
+    {
+      "num": 2,
+      "question": "A man takes 3 hours 45 minutes to row a boat 15 km downstream of a river and 2 hours 30 minutes to\ncover a distance of 5 km upstream. Find the speed of the river current in km / hr.",
+      "solution": "Rate downstream = 15 4km/hr 15 km/hr 4 km/hr.3 1534  =× = \nRate upstream = 52km/hr 5 km/hr 2 km/hr.1 522  =× = \n∴ Speed of current = 1(4 2) km/hr 1 km/hr.2−="
+    },
+    {
+      "num": 3,
+      "question": "The speed of a motor boat is that of the current of water as 36 : 5. The boat goes along with the current in\n5 hours 10 minutes. How much time will it take to come back? (S.S.C., 2007)",
+      "solution": "Let the speed of the motor boat and that of the current be 36 x km/hr and 5 x km/hr respectively.\nThen, speed downstream = (36 x + 5x) km/hr = 41 x km/hr.\nSpeed upstream = (36 x – 5x) km/hr = 31 x km/hr.\nLet the distance be d km.\nThen, 31 41 10 1 31 127155 .41 60 6 6 6 6dxdxx×= = = ⇒= = \n∴ Time taken while coming back = 1271 1hrs31 6 31dx\nxx=× = 41 5hrs 6 hrs66=\n= 6 hrs 50 min."
+    },
+    {
+      "num": 4,
+      "question": "A man can row 6 km/hr in still water. It takes him twice as long to row up as to row down the river. Find\nthe rate of stream. (A.T.M.A., 2007)",
+      "solution": "Let man’s rate upstream be x km/hr.\nThen, his rate downstream = 2 x km/hr.\n∴ Rate in still water = 13( 2 ) km/hr km/hr.22xxx+=\nSo, 36 or 4.2xx ==\n∴ Rate upstream = 4 km/hr, Rate downstream = 8 km/hr.\nHence, rate of stream = 1(8 – 4) km/hr 2 km/hr.2="
+    },
+    {
+      "num": 5,
+      "question": "There is a road beside a river. Two friends started from a place A , moved to a temple situated at another\nplace B and then returned to A again. One of them moves on a cycle at a speed of 12 km / hr, while the\nother sails on a boat at a speed of 10 km / hr. If the river flows at the speed of 4 km / hr, which of the two\nfriends will return to place A first?",
+      "solution": "Clearly, the cyclist moves both ways at a speed of 12 km/hr.\nSo, average speed of the cyclist = 12 km/hr.\nThe boat sailor moves downstream @ (10 + 4) i.e., 14 km/hr and upstream @ (10 – 4) i.e., 6 km/hr.\nSo, average speed of the boat sailor = 2 14 6 42km/hr km/hr14 6 5××=+ \n= 8.4 km/hr.\nSince the average speed of the cyclist is greater, he will return to A first."
+    },
+    {
+      "num": 6,
+      "question": "A man can row 17 kmph2 in still water. If in a river running at 1.5 km an hour , it takes him 50 minutes\nto row to a place and back , how far off is the place? (P.C.S., 2009)",
+      "solution": "Speed downstream = (7.5 + 1.5) kmph = 9 kmph;\nSpeed upstream = (7.5 – 1.5) kmph = 6 kmph.\nLet the required distance be x km. Then,\n50 52 3 18 5 15 3.9 6 60 6xxxx x x+ =⇔+ = × ⇔=⇔ = \nHence, the required distance is 3 km."
+    },
+    {
+      "num": 7,
+      "question": "A boat goes 8 km upstream and then returns. Total time taken is 4 hrs 16 minutes. If the velocity of current\nis 1 km/hr, find the actual velocity of the boat. (Hotel Management, 2007)",
+      "solution": "Let the actual velocity of the boat be x km/hr. Then,\nSpeed downstream = ( x + 1) km/hr; Speed upstream = ( x – 1) km/hr.\n∴ 8 8 16 4 64441 – 1 60 15 15xx+ ===+ ⇔ ( – 1) ( 1) 8\n( 1) ( – 1) 15xx\nxx++=+ ⇔ 30x = 8 ( x2 – 1)\n⇔ 4x2 – 15 x – 4 = 0 ⇔ 4x2 – 16 x + x – 4 = 0 ⇔ 4x (x – 4) + ( x – 4) = 0\n⇔ (x – 4) (4 x + 1) = 0 ⇔ x = 4.\nHence, actual velocity of the boat = 74 km/hr.\n602 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 8,
+      "question": "A boatman rows to a place 45 km distant and back in 20 hours. He finds that he can row 12 km with the\nstream in the same time as 4 km against the stream. Find the speed of the stream. (M.A.T., 2007)",
+      "solution": "Suppose he moves 12 km downstream in x hours. Then,\nSpeed downstream = 12km/hr,x Speed upstream = 4km/hrx\n∴ 45 45 20 4 4 420 .(12/ ) (4/ ) 12 4 45 9 3 9 3xx xxxx+ = ⇒ + ==⇒=⇒ =\nSo, Speed downstream = 312 km/hr 9 km/hr,4×=\nSpeed upstream = 34 km/hr 3 km/hr.4×=\n∴ Speed of the stream = 1(9 – 3) km/hr 3 km/hr.2="
+    },
+    {
+      "num": 9,
+      "question": "A man can row 40 km upstream and 55 km downstream in 13 hours. Also , he can row 30 km upstream and\n44 km downstream in 10 hours. Find the speed of the man in still water and the speed of the current.",
+      "solution": "Let rate upstream = x km/hr and rate downstream = y km/hr.\nThen, 40 55 30 4413 ...( ) and 10 ixy xy+= += ...( ii)\nMultiplying ( ii) by 4 and ( i) by 3 and subtracting, we get : 111 or 11. yy==\nSubstituting y = 11 in ( i), we get : x = 5.\n∴ Rate in still water = 1(11 5) kmph 8 kmph.2+=\nRate of current = 1(11 5) kmph 3 kmph.2−="
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "A boat goes 8 km in one hour along the stream and\n2 km in one hour against the stream. The speed in\nkm/hr of the stream is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 2,
+      "question": "In one hour, a boat goes 11 km along the stream\nand 5 km against the stream. The speed of the boat\nin still water (in km/hr) is (B.Ed Entrance, 2009)",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 3,
+      "question": "A man rows downstream 32 km and 14 km upstream.\nIf he takes 6 hours to cover each distance, then the\nvelocity (in kmph) of the current is (R.R.B., 2008)",
+      "options": [
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "112"
+        ],
+        [
+          "d",
+          "2 4. A boatman rows 1 km in 5 minutes, along the stream \nand 6 km in 1 hour against the stream. The speed \nof the stream is  (S.S.C., 2010)"
+        ],
+        [
+          "a",
+          "3 kmph"
+        ],
+        [
+          "b",
+          "6 kmph"
+        ],
+        [
+          "c",
+          "10 kmph"
+        ],
+        [
+          "d",
+          "12 kmph"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 5,
+      "question": "A boat takes half time in moving a certain distance\ndownstream than upstream. What is the ratio\nbetween the rate in still water and the rate of\ncurrent? (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "1 : 2"
+        ],
+        [
+          "b",
+          "2 : 1"
+        ],
+        [
+          "c",
+          "1 : 3"
+        ],
+        [
+          "d",
+          "3 : 1"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 6,
+      "question": "If a man goes 18 km downstream in 4 hours and\nreturns against the stream in 12 hours, then the\nspeed of the stream in km/hr is (S.S.C., 2008)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "1.5"
+        ],
+        [
+          "c",
+          "1.75"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 7,
+      "question": "A boatman goes 2 km against the current of the\nstream in 1 hour and goes 1 km along the current\nin 10 minutes. How long will it take to go 5 km in\nstationary water?",
+      "options": [
+        [
+          "a",
+          "40 minutes"
+        ],
+        [
+          "b",
+          "1 hour"
+        ],
+        [
+          "c",
+          "1 hr 15 min"
+        ],
+        [
+          "d",
+          "1 hr 30 min"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 8,
+      "question": "A man can row 3\n4 of a km against the stream in\n1114 minutes and returns in 172 minutes. Find the\nspeed of the man in still water. (M.A.T., 2008)",
+      "options": [
+        [
+          "a",
+          "3 km/hr"
+        ],
+        [
+          "b",
+          "4 km/hr"
+        ],
+        [
+          "c",
+          "5 km/hr"
+        ],
+        [
+          "d",
+          "6 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 9,
+      "question": "A boat, while going downstream in a river covered a\ndistance of 50 miles at an average speed of 60 miles\nper hour. While returning, because of the water\nresistance, it took 1 hour 15 minutes to cover the\nsame distance. What was the average speed during\nthe whole journey? (M.A.T., 2004)",
+      "options": [
+        [
+          "a",
+          "40 mph"
+        ],
+        [
+          "b",
+          "48 mph"
+        ],
+        [
+          "c",
+          "50 mph"
+        ],
+        [
+          "d",
+          "55 mph"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 10,
+      "question": "A man swimming in a stream which flows\n112 km/hr finds that in a given time he can swim\ntwice as far with the stream as he can against it. At\nwhat rate does he swim? (M.A.T., 2008)",
+      "options": [
+        [
+          "a",
+          "142 km/hr"
+        ],
+        [
+          "b",
+          "152 km/hr"
+        ],
+        [
+          "c",
+          "172 km/hr"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 11,
+      "question": "A boat running upstream takes 8 hours 48 minutes\nto cover a certain distance, while it takes 4 hours to\ncover the same distance running downstream. What\nis the ratio between the speed of the boat and speed\nof the water current respectively ?",
+      "options": [
+        [
+          "a",
+          "2 : 1"
+        ],
+        [
+          "b",
+          "3 : 2"
+        ],
+        [
+          "c",
+          "8 : 3"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 12,
+      "question": "If a boat goes 7 km upstream in 42 minutes and the\nspeed of the stream is 3 kmph, then the speed of\nthe boat in still water is : (Bank Rec., 2010)",
+      "options": [
+        [
+          "a",
+          "4.2 km/hr"
+        ],
+        [
+          "b",
+          "9 km/hr"
+        ],
+        [
+          "c",
+          "13 km/hr"
+        ],
+        [
+          "d",
+          "21 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 13,
+      "question": "A man’s speed with the current is 15 km / hr and\nthe speed of the current is 2.5 km / hr. The man’s\nspeed against the current is :",
+      "options": [
+        [
+          "a",
+          "8.5 km/hr"
+        ],
+        [
+          "b",
+          "9 km/hr"
+        ],
+        [
+          "c",
+          "10 km/hr"
+        ],
+        [
+          "d",
+          "12.5 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 16,
+      "question": "Speed of a boat in standing water is 9 kmph and\nthe speed of the stream is 1.5 kmph. A man rows\nto a place at a distance of 105 km and comes back\nto the starting point. The total time taken by him\nis :",
+      "options": [
+        [
+          "a",
+          "16 hours"
+        ],
+        [
+          "b",
+          "18 hours"
+        ],
+        [
+          "c",
+          "20 hours"
+        ],
+        [
+          "d",
+          "24 hours"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 17,
+      "question": "The speed of a boat in still water is 15 km / hr and\nthe rate of current is 3 km / hr. The distance travelled\ndownstream in 12 minutes is :",
+      "options": [
+        [
+          "a",
+          "1.2 km"
+        ],
+        [
+          "b",
+          "1.8 km"
+        ],
+        [
+          "c",
+          "2.4 km"
+        ],
+        [
+          "d",
+          "3.6 km"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 18,
+      "question": "A man can row at 5 kmph in still water. If the\nvelocity of current is 1 kmph and it takes him 1\nhour to row to a place and come back, how far is\nthe place? (S.S.C., 2004)",
+      "options": [
+        [
+          "a",
+          "2.4 km"
+        ],
+        [
+          "b",
+          "2.5 km"
+        ],
+        [
+          "c",
+          "3 km"
+        ],
+        [
+          "d",
+          "3.6 km"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 19,
+      "question": "A boat takes 19 hours for travelling downstream\nfrom point A to point B and coming back to a point\nC midway between A and B. If the velocity of the\nstream is 4 kmph and the speed of the boat in still\nwater is 14 kmph, what is the distance between A\nand B?",
+      "options": [
+        [
+          "a",
+          "160 km"
+        ],
+        [
+          "b",
+          "180 km"
+        ],
+        [
+          "c",
+          "200 km"
+        ],
+        [
+          "d",
+          "220 km"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 20,
+      "question": "P, Q and R are three towns on a river which flows\nuniformly. Q is equidistant from P and R. I row from\nP to Q and back in 10 hours and I can row from P\nto R in 4 hours. Compare the speed of my boat in\nstill water with that of the river. (M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "4 : 3"
+        ],
+        [
+          "b",
+          "5 : 3"
+        ],
+        [
+          "c",
+          "6 : 5"
+        ],
+        [
+          "d",
+          "7 : 3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 21,
+      "question": "A man can row 19 kmph3 in still water and finds\nthat it takes him thrice as much time to row up than\nas to row down the same distance in the river. The\nspeed of the current is :",
+      "options": [
+        [
+          "a",
+          "13 km/hr3"
+        ],
+        [
+          "b",
+          "13 km/hr9"
+        ],
+        [
+          "c",
+          "24 km/hr3"
+        ],
+        [
+          "d",
+          "14 km/hr2\n604 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 22,
+      "question": "A boat takes 8 hours to cover a distance while travelling\nupstream, whereas while travelling downstream\nit takes 6 hours. If the speed of the current is\n4 kmph, what is the speed of the boat in still\nwater? (Bank P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "12 kmph"
+        ],
+        [
+          "b",
+          "16 kmph"
+        ],
+        [
+          "c",
+          "28 kmph"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 23,
+      "question": "A motor boat can travel at 10 km/hr in still water.\nIt travelled 91 km downstream in a river a then\nreturned taking altogether 20 hours. Find the rate\nof flow of the river. (M.A.T., 2008)",
+      "options": [
+        [
+          "a",
+          "3 km/hr"
+        ],
+        [
+          "b",
+          "5 km/hr"
+        ],
+        [
+          "c",
+          "6 km/hr"
+        ],
+        [
+          "d",
+          "8 km/hr"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 24,
+      "question": "The speed of a boat in still water is 10 km / hr. If it\ncan travel 26 km downstream and 14 km upstream\nin the same time, the speed of the stream is :",
+      "options": [
+        [
+          "a",
+          "2 km/hr"
+        ],
+        [
+          "b",
+          "2.5 km/hr"
+        ],
+        [
+          "c",
+          "3 km/hr"
+        ],
+        [
+          "d",
+          "4 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "A boat takes 90 minutes less to travel 36 miles\ndownstream than to travel the same distance\nupstream. If the speed of the boat in still water is\n10 mph, the speed of the stream is :",
+      "options": [
+        [
+          "a",
+          "2 mph"
+        ],
+        [
+          "b",
+          "2.5 mph"
+        ],
+        [
+          "c",
+          "3 mph"
+        ],
+        [
+          "d",
+          "4 mph"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 26,
+      "question": "A man rows to a place 48 km distant and back in\n14 hours. He finds that he can row 4 km with the\nstream in the same time as 3 km against the stream.\nThe rate of the stream is : (M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "1 km / hr"
+        ],
+        [
+          "b",
+          "1.5 km / hr"
+        ],
+        [
+          "c",
+          "1.8 km / hr"
+        ],
+        [
+          "d",
+          "3.5 km / hr"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 27,
+      "question": "A boat covers 24 km upstream and 36 km downstream\nin 6 hours while it covers 36 km upstream and\n24 km downstream in 16 hours.2 The velocity of the\ncurrent is",
+      "options": [
+        [
+          "a",
+          "1 km/hr"
+        ],
+        [
+          "b",
+          "1.5 km/hr"
+        ],
+        [
+          "c",
+          "2 km/hr"
+        ],
+        [
+          "d",
+          "2.5 km/hr"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 28,
+      "question": "A boat goes 30 km upstream and 44 km downstream\nin 10 hours. In 13 hours, it can go 40 km upstream\nand 55 km downstream. The speed of the boat in\nstill water is (I.I.F.T., 2008)",
+      "options": [
+        [
+          "a",
+          "3 km/hr"
+        ],
+        [
+          "b",
+          "4 km/hr"
+        ],
+        [
+          "c",
+          "8 km/hr"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 29,
+      "question": "At his usual rowing rate, Rahul can travel 12 miles\ndownstream in a certain river in 6 hours less than\nit takes him to travel the same distance upstream.\nBut if he could double his usual rowing rate for his\n24-mile round trip, the downstream 12 miles would\nthen take only one hour less than the upstream 12 miles. What is the speed of the current in miles per\nhour ? (M.A.T., 2001)",
+      "options": [
+        [
+          "a",
+          "11\n3"
+        ],
+        [
+          "b",
+          "213"
+        ],
+        [
+          "c",
+          "123"
+        ],
+        [
+          "d",
+          "223"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 30,
+      "question": "A man can swim in still water at a rate of 4 km/\nhr. The width of the river is 1 km. How long will\nhe take to cross the river straight, if the speed of\nthe current is 3 km/hr? (R.R.B., 2009)",
+      "options": [
+        [
+          "a",
+          "10 min"
+        ],
+        [
+          "b",
+          "15 min"
+        ],
+        [
+          "c",
+          "18 min"
+        ],
+        [
+          "d",
+          "20 min"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 31,
+      "question": "A man wishes to cross a river perpendicularly. In\nstill water he takes 4 minutes to cross the river, but\nin flowing river he takes 5 minutes. If the river is\n100 metres wide, the velocity of the flowing water\nof the river is (M.A.T., 2004)",
+      "options": [
+        [
+          "a",
+          "10 m/min"
+        ],
+        [
+          "b",
+          "15 m/min"
+        ],
+        [
+          "c",
+          "20 m/min"
+        ],
+        [
+          "d",
+          "30 m/min"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 32,
+      "question": "A man can row upstream at 10 kmph and downstream\nat 18 kmph. Find the man’s rate in still water?\n[Indian Railways Gr. ‘D’ Exam, 2014]",
+      "options": [
+        [
+          "a",
+          "14 kmph"
+        ],
+        [
+          "b",
+          "4 kmph"
+        ],
+        [
+          "c",
+          "12 kmph"
+        ],
+        [
+          "d",
+          "10 kmph"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 33,
+      "question": "A man takes 2.2 times as long to row a distance\nupstream as to row the same distance downstream.\nIf he can row 55 km downstream in 2 hours 30\nminutes, what is the speed of the boat in still water?\n[IBPS—RRB Officers Gr. ‘B’ Exam, 2015]",
+      "options": [
+        [
+          "a",
+          "40 km/h"
+        ],
+        [
+          "b",
+          "8 km/h"
+        ],
+        [
+          "c",
+          "16 km/h"
+        ],
+        [
+          "d",
+          "24 km/h"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 34,
+      "question": "Boat A travels downstream from Point X to Point\nY in 3 hours less than the time taken by Boat B to\ntravel upstream from Point Y to Point Z. The distance\nbetween X and Y is 20 km, which is half of the\ndistance between Y and Z. The speed of Boat B in\nstill water is 10 km/h and the speed of Boat A in\nstill water is equal to the speed of Boat B upstream.\nWhat is the speed of Boat A in still water? (Consider\nthe speed of the current to be the same.)\n[RBI Gr. ‘B’ (Phase I) Exam, 2015]",
+      "options": [
+        [
+          "a",
+          "10 km/h"
+        ],
+        [
+          "b",
+          "16 km/h"
+        ],
+        [
+          "c",
+          "12 km/h"
+        ],
+        [
+          "d",
+          "8 km/h"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 35,
+      "question": "The speed of the boat in still water is 5 times that\nof the current, it takes 1.1 hours to row to point B\nform point A downstream. The distance between\npoint A and point B is 13.2km. How much distance\n(in km) will it cover in 312 minutes upstream?\n[IBPS—Bank Spl. Officer (IT) Exam, 2015]",
+      "options": [
+        [
+          "a",
+          "43.2"
+        ],
+        [
+          "b",
+          "48"
+        ],
+        [
+          "c",
+          "41.6"
+        ],
+        [
+          "d",
+          "44.8"
+        ]
+      ],
+      "answer": "c"
+    }
+  ],
+  "total_examples_parsed": 9,
+  "total_questions_parsed": 32,
+  "total_answered": 32
+}

@@ -1,0 +1,348 @@
+{
+  "num": 33,
+  "title": "Banker's Discount",
+  "section": "Arithmetical Ability",
+  "theory": "86633 Banker‘s Discount",
+  "formulas": [],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "A bill for ` 6000 is drawn on July 14 at 5 months. It is discounted on 5th October at 10%. Find the banker’s\ndiscount , true discount , banker’s gain and the money that the holder of the bill receives.",
+      "solution": "Face value of the bill = ` 6000.\nDate on which the bill was drawn = July 14 at 5 months.\nNominally due date = December 14. Legally due date = December 17.\nDate on which the bill was discounted = October 5.\nUnexpired time : Oct. Nov. Dec.\n26 + 30 + 17 = 73 days = 1year.5\n\\ B.D. = S.I. on ` 6000 for 1 11year = 6000 10 120.5 5 100× ×× = ``IMPORTANT CONCEPTS\nI. Banker’s Discount : Suppose a merchant A buys goods worth, say ` 10,000 from another merchant B at a\ncredit of say 5 months. Then, B prepares a bill, called the bill of exchange. A signs this bill and allows B to\nwithdraw the amount from his bank account after exactly 5 months.\nThe date exactly after 5 months is called nominally due date. Three days (known as grace days ) are added to\nit to get a date, known as legally due date.\nSuppose B wants to have the money before the legally due date. Then he can have the money from the\nbanker or a broker, who deducts S.I. on the face value (i.e., ` 10,000 in this case) for the period from the\ndate on which the bill was discounted ( i.e., paid by the banker) and the legally due date. This amount is\nknown as Banker’s Discount (B.D. )\nThus, B.D. is the S.I. on the face value for the period from the date on which the bill was discounted and the legally\ndue date.\nII. Banker’s Gain (B.G.) = (B.D.) – (T.D.) for the unexpired time.\nNote : When the date of the bill is not given, grace days are not to be added.\nIMPORTANT FORMULAE\n1. B.D. = S.I. on bill for unexpired time.\n2. B.G. = (B.D.) – (T.D.) = S.I. on T.D. = 2(T.D.).P.W.\n3. T.D. = P.W. B.G. ×\n4. T.D. = Amount Rate Time.100×× \n 5. T.D. = Amount Rate Time.100 + (Rate Time) ××\n× \n6. Amount = B.D. T.D..B.D. T.D. ×\n−  7. T.D. = B.G. 100.Rate Time ×\n× \nBANKER’S DISCOUNT 867\nT.D. = 16000 1012000 5117.64.102 1100 105××  ==  +×  ` ``\n\\ B.G. = (B.D.) – (T.D.) = ` (120 – 117.64) = ` 2.36.\nMoney received by the holder of the bill = ` (6000 – 120) = ` 5880."
+    },
+    {
+      "num": 2,
+      "question": "If the true discount on a certain sum due 6 months hence at 15% is ` 120, what is the banker’s discount on\nthe same sum for the same time and at the sa me rate ?",
+      "solution": "B.G. = S.I. on T.D. = 11120 15 9.2 100× ×× = ``\n\\ (B.D.) – (T.D.) = ` 9.\n\\ B.D. = ` (120 + 9) = ` 129."
+    },
+    {
+      "num": 3,
+      "question": "The banker’s discount on ` 1800 at 12% per annum is equal to the true discount on ` 1872 for the same time\nat the same rate. Find the time.",
+      "solution": "S.I. on ` 1800 = T.D. on ` 1872.\n\\ P.W. of ` 1872 is ` 1800.\n\\ ` 72 is S.I. on ` 1800 at 12%.\n\\ Time = 100 72 1year year 4 months.12 1800 3 ×== × "
+    },
+    {
+      "num": 4,
+      "question": "The banker’s discount and the true discount on a sum of money due 8 months hence are ` 120 and ` 110\nrespectively. Find the sum and the rate percent.",
+      "solution": "Sum = B.D. T.D. 120 1101320.B.D. T.D. 120 110   ××==   −−   ``\nSince B.D. is S.I. on sum due, so S.I. on ` 1320 for 8 months is ` 120.\n\\ Rate = 100 120 7% 13 %.2 1113203× =\n ×"
+    },
+    {
+      "num": 5,
+      "question": "The present worth of a bill due sometime hence is ` 1100 and the true discount on the bill is ` 110. Find\nthe banker’s discount and the banker’s gain.",
+      "solution": "T.D. = P.W. B.G. ×\n\\ B.G. = 2110 110 (T.D.)11.P.W. 1100× ==``\n\\ B.D. = (T.D. + B.G.) = ` (110 + 11) = ` 121."
+    },
+    {
+      "num": 6,
+      "question": "The banker’s discount on ` 1650 due a certain time hence is ` 165. Find the true discount and the banker’s\ngain.",
+      "solution": "Sum = B.D. T.D. B.D. T.D..B.D. T.D. B.G.××=−\n\\ T.D. Sum 1650 10.B.G. B.D. 165 1===\nThus, if B.G. is Re 1, T.D. = ` 10.\nIf B.D. is ` 11, T.D. = ` 10. If B.D. is ` 165, T.D. = 10165 150.11×= ``\nAnd, B.G. = ` (165 – 150) = ` 15."
+    },
+    {
+      "num": 7,
+      "question": "What rate percent does a man get for his money when in discounting a bill due 10 months hence , he deducts\n10% of the amount of the bill?\n868 QUANTITATIVE APTITUDE",
+      "solution": "Let, amount of the bill = ` 100. Money deducted = ` 10.\nMoney received by the holder of the bill = ` (100 – 10) = ` 90.\n\\ S.I. on ` 90 for 10 months = ` 10.\n\\ Rate = 100 10 1% 13 %.10 39012× =\n ×"
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "The true discount on a bill of ` 540 is ` 90. The\nbanker’s discount is",
+      "options": [
+        [
+          "a",
+          "` 60"
+        ],
+        [
+          "b",
+          "` 108"
+        ],
+        [
+          "c",
+          "` 110"
+        ],
+        [
+          "d",
+          "` 112"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 2,
+      "question": "The present worth of a certain bill due sometime\nhence is ` 800 and the true discount is ` 36. The\nbanker’s discount is",
+      "options": [
+        [
+          "a",
+          "` 37"
+        ],
+        [
+          "b",
+          "` 37.62"
+        ],
+        [
+          "c",
+          "` 34.38"
+        ],
+        [
+          "d",
+          "` 38.98"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 3,
+      "question": "The present worth of a certain sum due sometime\nhence is ` 1600 and the true discount is ` 160. The\nbanker’s gain is",
+      "options": [
+        [
+          "a",
+          "` 20"
+        ],
+        [
+          "b",
+          "` 24"
+        ],
+        [
+          "c",
+          "` 16"
+        ],
+        [
+          "d",
+          "` 12"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 4,
+      "question": "The banker’s gain of a certain sum due 2 years hence\nat 10% per annum is ` 24. The present worth is",
+      "options": [
+        [
+          "a",
+          "` 480"
+        ],
+        [
+          "b",
+          "` 520"
+        ],
+        [
+          "c",
+          "` 600"
+        ],
+        [
+          "d",
+          "` 960"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 5,
+      "question": "The banker’s gain on a bill due 1 year hence at 12%\nper annum is ` 6. The true discount is",
+      "options": [
+        [
+          "a",
+          "` 72"
+        ],
+        [
+          "b",
+          "` 36"
+        ],
+        [
+          "c",
+          "` 54"
+        ],
+        [
+          "d",
+          "` 50"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 6,
+      "question": "The banker’s discount on a bill due 4 months hence\nat 15% is ` 420. The true discount is",
+      "options": [
+        [
+          "a",
+          "` 400"
+        ],
+        [
+          "b",
+          "` 360"
+        ],
+        [
+          "c",
+          "` 480"
+        ],
+        [
+          "d",
+          "` 320"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 7,
+      "question": "The banker’s gain on a sum due 3 years hence at\n12% per annum is ` 270. The banker’s discount is",
+      "options": [
+        [
+          "a",
+          "` 960"
+        ],
+        [
+          "b",
+          "` 840"
+        ],
+        [
+          "c",
+          "` 1020"
+        ],
+        [
+          "d",
+          "` 760"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 8,
+      "question": "The present worth of a sum due sometime hence is `\n576 and the banker’s gain is ` 16. The true discount is",
+      "options": [
+        [
+          "a",
+          "` 36"
+        ],
+        [
+          "b",
+          "` 72"
+        ],
+        [
+          "c",
+          "` 48"
+        ],
+        [
+          "d",
+          "` 96"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 9,
+      "question": "The banker’s discount on ` 1600 at 15% per annum\nis the same as true discount on ` 1680 for the same\ntime and at the same rate. The time is",
+      "options": [
+        [
+          "a",
+          "3 months"
+        ],
+        [
+          "b",
+          "4 months"
+        ],
+        [
+          "c",
+          "6 months"
+        ],
+        [
+          "d",
+          "8 months"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 10,
+      "question": "The banker’s discount on a sum of money for 112\nyears is ` 558 and the true discount on the same\nsum for 2 years is ` 600. The rate percent is",
+      "options": [
+        [
+          "a",
+          "10%"
+        ],
+        [
+          "b",
+          "13%"
+        ],
+        [
+          "c",
+          "12%"
+        ],
+        [
+          "d",
+          "15%"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 11,
+      "question": "The banker’s discount of a certain sum of money\nis ` 72 and the true discount on the same sum for\nthe same time is ` 60. The sum due is",
+      "options": [
+        [
+          "a",
+          "` 360"
+        ],
+        [
+          "b",
+          "` 432"
+        ],
+        [
+          "c",
+          "` 540"
+        ],
+        [
+          "d",
+          "` 1080"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 12,
+      "question": "The banker’s discount on a certain sum due 2 years\nhence is 11\n10 of the true discount. The rate percent is\n(M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "11%"
+        ],
+        [
+          "b",
+          "10%"
+        ],
+        [
+          "c",
+          "5%"
+        ],
+        [
+          "d",
+          "5.5%"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 13,
+      "question": "The banker’s gain on a certain sum due 112 years\nhence is 3\n25 of the banker’s discount. The rate\npercent is :",
+      "options": [
+        [
+          "a",
+          "15%5"
+        ],
+        [
+          "b",
+          "19%9"
+        ],
+        [
+          "c",
+          "18%8"
+        ],
+        [
+          "d",
+          "16%6\n  ANSWERS"
+        ]
+      ],
+      "answer": "b"
+    }
+  ],
+  "total_examples_parsed": 7,
+  "total_questions_parsed": 13,
+  "total_answered": 13
+}

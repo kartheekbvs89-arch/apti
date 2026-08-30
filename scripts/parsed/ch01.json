@@ -1,0 +1,2711 @@
+{
+  "num": 1,
+  "title": "Number System",
+  "section": "Arithmetical Ability",
+  "theory": "1 Number System\nFUNDAMENTAL CONCEPTS\nI. Numbers\nIn Hindu-Arabic system, we have ten digits, namely 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9.\nA number is denoted by a group of digits, called numeral .\nFor denoting a numeral, we use the place-value chart, given below.\nTen-\nCroresCrores Ten-\nLakhsLakhs Ten-\nThousandsThousands Hundreds Tens Ones\n(i) 5 2 8 6 7 9\n(ii) 4 3 8 0 9 6 7\n(iii) 3 5 2 1 8 0 0 9\n(iv) 5 6 1 3 0 7 0 9 0\nThe four numerals shown above may be written in words as:\n( i) Five lakh twenty-eight thousand six hundred seventy-nine\n( ii) Forty-three lakh eighty thousand nine hundred sixty-seven\n(iii) Three crore fifty-two lakh eighteen thousand nine\n( iv) Fifty-six crore thirteen lakh seven thousand ninety\nNow, suppose we are given the following four numerals in words:\n( i) Nine crore four lakh six thousand two\n( ii) Twelve crore seven lakh nine thousand two hundred seven\n(iii) Four lakh four thousand forty\n( iv) Twenty-one crore sixty lakh five thousand fourteen\nThen, using the place-value chart, these may be written in figures as under:\nTen-\nCroresCrores Ten-\nLakhsLakhs Ten-\nThousandsThousands Hundreds Tens Ones\n(i) 9 0 4 0 6 0 0 2\n(ii) 1 2 0 7 0 9 2 0 7\n(iii) 4 0 4 0 4 0\n(iv) 2 1 6 0 0 5 0 1 4\nII. Face value and Place value (or Lo cal Value) of a Digit in a Numeral\n(i) The face value of a digit in a numeral is its own value, at whatever place it may be.\nEx. In the numeral 6872, the face value of 2 is 2, the face value of 7 is 7, the face value of 8 is 8 and the\nface value of 6 is 6.\n(ii) In a given numeral:\nPlace value of ones digit = (ones digit) × 1,\nPlace value of tens digit = (tens digit) × 10,\nPlace value of hundreds digit = (hundreds digit) × 100 and so on.\nEx. In the numeral 70984, we have\nPlace value of 4 = (4 × 1) = 4,\nPlace value of 8 = (8 × 10) = 80,\nPlace value of 9 = (9 × 100) = 900,\nPlace value of 7 = (7 × 10000) = 70000.\nNote: Place value of 0 in a given numeral is 0, at whatever place it may be.\nIII. Various Types of Numbers\n1. Natural Numbers: Counting numbers are called natural numbers.\nThus, 1, 2, 3, 4, ........... are all natural numbers.\n2. Whole Numbers: All counting numbers, together with 0, form the set of whole numbers.\nThus, 0, 1, 2, 3, 4, ........... are all whole numbers.\n4 QUANTITATIVE APTITUDE\n3. Integers: All counting numbers, zero and negatives of counting numbers, form the set of integers.\nThus, ..........., – 3, – 2, – 1, 0, 1, 2, 3, ........... are all integers.\nSet of positive integers = {1, 2, 3, 4, 5, 6, ...........}\nSet of negative integers = { – 1, – 2, – 3, – 4, – 5, – 6, ...........}\nSet of all non-negative integers = {0, 1, 2, 3, 4, 5, ...........}\n4. Even Numbers: A counting number divisible by 2 is called an even number.\nThus, 0, 2, 4, 6, 8, 10, 12, ........... etc. are all even numbers.\n5. Odd Numbers: A counting number not divisible by 2 is called an odd number.\nThus, 1, 3, 5, 7, 9, 11, 13, ........... etc. are all odd numbers.\n6. Prime Numbers: A counting number is called a prime number if it has exactly two factors, namely itself and 1 .\nEx. All prime numbers less than 100 are:\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97\n7. Composite Numbers: All counting numbers, which are not prime, are called composite numbers.\nA composite number has more than 2 factors.\n8. Perfect Numbers: A number, the sum of whose factors (except the number itself), is equal to the number, is called\na perfect number, e.g. 6, 28, 496\nThe factors of 6 are 1, 2, 3 and 6. And, 1 + 2 + 3 = 6.\nThe factors of 28 are 1, 2, 4, 7, 14 and 28. And, 1 + 2 + 4 + 7 + 14 = 28.\n9. Co-primes (or Relative Primes): Two numbers whose H.C.F. is 1 are called co-prime numbers,\nEx. (2, 3), (8, 9) are pairs of co-primes.\n10. Twin Primes: Two prime numbers whose difference is 2 are called twin-primes,\nEx. (3, 5), (5, 7), (11, 13) are pairs of twin-primes.\n11. Rational Numbers: Numbers which can be expressed in the form p\nq, where p and q are integers and q ≠ 0, are\ncalled rational numbers.\nEx. –812, , 0, 6, 5 etc.8 11 3\n12. Irrational Numbers: Numbers which when expressed in decimal would be in non- terminating and non-repeating\nform, are called irrational numbers.\nEx. π 2, 3, 5, 7 , , , 0.231764735...... e\nIV. Important Facts :\n1. All natural numbers are whole numbers.\n2. All whole numbers are not natural numbers.\n0 is a whole number which is not a natural number.\n3. Even number + Even number = Even number\nOdd number + Odd number = Even number\nEven number + Odd number = Odd number\nEven number – Even number = Even number\nOdd number – Odd number = Even number\nEven number – Odd number = Odd number\nOdd number – Even number = Odd number\nEven number × Even number = Even number\nOdd number × Odd number = Odd number\nEven number × Odd number = Even number\n4. The smallest prime number is 2.\n5. The only even prime number is 2.\n6. The first odd prime number is 3.\n7. 1 is a unique number – neither prime nor composite.\n8. The least composite number is 4.\n9. The least odd composite number is 9.\n10. Test for a Number to be Prime:\nLet p be a given number and let n be the smallest counting number such that n2 ≥ p.\nNow, test whether p is divisible by any of the prime numbers less than or equal to n. If yes, then p is not\nprime otherwise, p is prime.\nEx. Test, which of the following are prime numbers?\n(i) 137 (ii) 173 (iii) 319 (iv) 437 (v) 811\nSol. (i) We know that (12)2 > 137.\nPrime numbers less than 12 are 2, 3, 5, 7, 11.\nClearly, none of them divides 137.\n∴ 137 is a prime number.\n( ii) We know that (14)2 > 173.\nPrime numbers less than 14 are 2, 3, 5, 7, 11, 13.\nClearly, none of them divides 173.\n∴ 173 is a prime number.\n( iii) We know that (18)2 > 319.\nPrime numbers less than 18 are 2, 3, 5, 7, 11, 13, 17.\nOut of these prime numbers, 11 divides 319 completely.\n∴ 319 is not a prime number.\n( iv) We know that (21)2 > 437.\nPrime numbers less than 21 are 2, 3, 5, 7, 11, 13, 17, 19.\nClearly, 437 is divisible by 19.\n∴ 437 is not a prime number.\n( v) We know that (30)2 > 811.\nPrime numbers less than 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.\nClearly, none of these numbers divides 811.\n∴ 811 is a prime number.\nV. Important Formulae :\n( i) (a + b)2 = a2 + b2 + 2ab ( ii) (a – b)2 = a2 + b2 – 2ab\n(iii) (a + b)2 + (a – b)2 = 2( a2 + b2) ( iv) (a + b)2 – (a – b)2 = 4ab\n( v) (a + b)3 = a3 + b3 + 3ab (a + b) ( vi) (a – b)3 = a3 – b3 – 3ab (a – b)\n( vii) a2 – b2 = (a + b) (a – b) ( viii) (a + b + c )2 = a2 + b2 + c2 + 2(ab + bc + ca )\n( ix) a3 + b3 = (a + b) (a2 + b2 – ab) ( x) a3 – b3 = (a – b) (a2 + b2 + ab )\n( xi) a3 + b3 + c3 – 3abc = (a + b + c ) (a2 + b2 + c2 – ab – bc – ca)\n( xii) If a + b + c = 0, then a3 + b3 + c3 = 3abc\nTESTS OF DIVISIBILITY\n1. Divisibility By 2:\nA number is divisible by 2 if its unit digit is any of 0, 2, 4, 6, 8.\nEx. 58694 is divisible by 2, while 86945 is not divisible by 2.\n2. Divisibility By 3:\nA number is divisible by 3 only when the sum of its digits is divisible by 3.\nEx. (i) In the number 695421, the sum of digits = 27, which is divisible by 3.\n∴ 695421 is divisible by 3.\n(ii) In the number 948653, the sum of digits = 35, which is not divisible by 3.\n∴ 948653 is not divisible by 3.\n3. Divisibility By 9:\nA number is divisible by 9 only when the sum of its digits is divisible by 9.\nEx. (i) In the number 246591, the sum of digits = 27, which is divisible by 9.\n∴ 246591 is divisible by 9.\n(ii) In the number 734519, the sum of digits = 29, which is not divisible by 9.\n∴ 734519 is not divisible by 9.\n4. Divisibility By 4:\nA number is divisible by 4 if the number formed by its last two digits is divisible by 4.\nEx. (i) 6879376 is divisible by 4, since 76 is divisible by 4.\n(ii) 496138 is not divisible by 4, since 38 is not divisible by 4.\n5. Divisibility By 8:\nA number is divisible by 8 if the number formed by its last three digits is divisible by 8.\n6 QUANTITATIVE APTITUDE\nEx. (i) In the number 16789352, the number formed by last 3 digits, namely 352 is divisible by 8.\n∴ 16789352 is divisible by 8.\n(ii) In\n...",
+  "formulas": [
+    "Place value of ones digit = (ones digit) × 1,",
+    "Place value of tens digit = (tens digit) × 10,",
+    "Place value of hundreds digit = (hundreds digit) × 100 and so on.",
+    "Place value of 4 = (4 × 1) = 4,",
+    "Place value of 8 = (8 × 10) = 80,",
+    "Place value of 9 = (9 × 100) = 900,",
+    "Place value of 7 = (7 × 10000) = 70000.",
+    "Set of positive integers = {1, 2, 3, 4, 5, 6, ...........}",
+    "Set of negative integers = { – 1, – 2, – 3, – 4, – 5, – 6, ...........}",
+    "Set of all non-negative integers = {0, 1, 2, 3, 4, 5, ...........}",
+    "The factors of 6 are 1, 2, 3 and 6. And, 1 + 2 + 3 = 6.",
+    "The factors of 28 are 1, 2, 4, 7, 14 and 28. And, 1 + 2 + 4 + 7 + 14 = 28.",
+    "3. Even number + Even number = Even number",
+    "Odd number + Odd number = Even number",
+    "Even number + Odd number = Odd number",
+    "Even number – Even number = Even number",
+    "Odd number – Odd number = Even number",
+    "Even number – Odd number = Odd number",
+    "Odd number – Even number = Odd number",
+    "Even number × Even number = Even number",
+    "Odd number × Odd number = Odd number",
+    "Even number × Odd number = Even number",
+    "( i) (a + b)2 = a2 + b2 + 2ab ( ii) (a – b)2 = a2 + b2 – 2ab",
+    "(iii) (a + b)2 + (a – b)2 = 2( a2 + b2) ( iv) (a + b)2 – (a – b)2 = 4ab",
+    "( v) (a + b)3 = a3 + b3 + 3ab (a + b) ( vi) (a – b)3 = a3 – b3 – 3ab (a – b)",
+    "( vii) a2 – b2 = (a + b) (a – b) ( viii) (a + b + c )2 = a2 + b2 + c2 + 2(ab + bc + ca )",
+    "( ix) a3 + b3 = (a + b) (a2 + b2 – ab) ( x) a3 – b3 = (a – b) (a2 + b2 + ab )",
+    "( xi) a3 + b3 + c3 – 3abc = (a + b + c ) (a2 + b2 + c2 – ab – bc – ca)",
+    "( xii) If a + b + c = 0, then a3 + b3 + c3 = 3abc",
+    "(ii) In the number 948653, the sum of digits = 35, which is not divisible by 3."
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Simplify: (i) 8888 + 888 + 88 + 8\n(ii) 715632 – 631104 – 9874 – 999 (LIC, ADO, 2007)",
+      "solution": "(i) 8888 (ii) Given exp = 715632 – (631104 + 9874 + 99)\n8 8 8 = 715632 – 641077 = 74555.\n88 631104 715632\n+ 8 9874 – 641077\n9872 + 99 74555\n641077\n8 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 2,
+      "question": "What value will replace the question mark in each of the following questions?\n(i)? – 1936248 = 1635773 (ii) 9587 –? = 7429 – 4358",
+      "solution": "(i) Let x – 1936248 = 1635773. Then, x = 1635773 + 1936248 = 3572021.\n( ii) Let 9587 – x = 7429 – 4358.\nThen, 9587 – x = 3071 ⇒ x = 9587 – 3071 = 6516."
+    },
+    {
+      "num": 3,
+      "question": "What could be the maximum value of Q in the following equation?\n5P9 + 3R7 + 2Q8 = 1114",
+      "solution": "We may analyse the given equation as shown:\nClearly, 2 + P + R + Q = 11.\nSo, the maximum value of Q can be (11 – 2), i.e. 9 (when P = 0, R = 0)."
+    },
+    {
+      "num": 4,
+      "question": "Simplify: (i) 5793405 × 9999 (ii) 839478 × 625",
+      "solution": "(i) 5793405 × 9999 = 5793 405 × (10000 – 1) = 57934050000 – 5793405 = 57928256595.\n( ii) 839478 × 625 = 839478 × 54 = 839478 × × = 4 4\n4839478 10 10\n2 2 = =8394780000524673750.16"
+    },
+    {
+      "num": 5,
+      "question": "Evaluate: (i) 986 × 137 + 986 × 863 (ii) 983 × 207 – 983 × 107",
+      "solution": "(i) 986 × 137 + 986 × 863 = 986 × (137 + 863) = 986 × 1000 = 986000.\n( ii) 983 × 207 – 983 × 107 = 983 × (207 – 107) = 983 × 100 = 98300."
+    },
+    {
+      "num": 6,
+      "question": "Simplify: (i) 1605 × 1605 (ii) 1398 × 1398",
+      "solution": "(i) 1605 × 1605 = (1605)2 = (1600 + 5)2 = (1600)2 + 52 + 2 × 1600 × 5\n= 2560000 + 25 + 16000 = 2576025.\n( ii) 1398 × 1398 = (1398)2 = (1400 – 2)2 = (1400)2 + 22 – 2 × 1400 × 2\n= 1960000 + 4 – 5600 = 1954404."
+    },
+    {
+      "num": 7,
+      "question": "Evaluate: (i) 475 × 475 + 125 × 125 (ii) 796 × 796 – 204 × 204",
+      "solution": "(i) We have ( a2 + b2) = ++22 1[( ) ( – ) ]2ab ab\n∴ (475)2 + (125)2 = 2 2 22 11. [(475 125) (475 – 125) ] . [(600) (350) ]22++ = +\n= 1[360000 122500]2+ = ×=1482500 241250.2\n( ii) 796 × 796 – 204 × 204 = (796)2 – (204)2 = (796 + 204) (796 – 204) [ (a – b)2 = (a + b)(a – b)]\n= (10 00 × 592) = 592000."
+    },
+    {
+      "num": 8,
+      "question": "Simplify: (i) (387 × 387 + 113 × 113 + 2 × 387 × 113)\n(ii) (87 × 87 + 61 × 61 – 2 × 87 × 61)",
+      "solution": "(i) Given Exp. = (387)2 + (113)2 + 2 × 387 × 113 = (a2 + b2 + 2ab), where a = 387 and b = 113\n= (a + b)2 = (387 + 113)2 = (500)2 = 250000.\n( ii) Given Exp. = (87)2 + (61)2 – 2 × 87 × 61 = (a2 + b2 – 2ab), where a = 87 and b = 61\n= (a – b)2 = (87 – 61)2 = (26)2 = (20 + 6)2 = (20)2 + 62 + 2 × 20 × 6 = (400 + 36 + 240)\n= (436 + 240) = 676."
+    },
+    {
+      "num": 9,
+      "question": "Find the square root of 4a2 + b2 + c2 + 4ab – 2bc – 4ac. (Campus Recruitment, 2010)",
+      "solution": "+++2224 4 –2 –4 a b c ab bc ac = + + +× ×+×× +× ×22 2(2 ) (– ) 2 2 2 (– ) 2 (2 ) (– )a b c ab b c a c\n= 2(2 – ) (2 – ).abc abc+ =+"
+    },
+    {
+      "num": 10,
+      "question": "A is counting the numbers from 1 to 31 and B from 31 to 1. A is counting the odd numbers only. The speed\nof both is the same. What will be the number which will be pronounced by A and B together?\n(Campus Recruitment, 2010)",
+      "solution": "The numbers pronounced by A and B in order are:\nA 1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31\nB 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16\nClearly both A and B pronounce the number 21 together.12\n5P9\n3R7\n2Q8"
+    },
+    {
+      "num": 11,
+      "question": "Simplify: (i) 789 × 789 × 789 + 211 × 211 × 211\n789 × 789 – 789 × 211 + 211 × 211 (ii) 658 × 658 × 658 – 328 × 328 × 328\n658 × 658 + 658 × 328 + 328 × 328",
+      "solution": "(i) Given exp. = ++=\n×+ +3 3 33\n2 22 2(789) (211),\n(789) – (789 211) (211) –ab\na ab b (where a = 789 and b = 211)\n= (a + b) = (789 + 211) = 1000.\n(ii) Given exp. = =\n+ × + ++3 3 33\n2 22 2(658) – (328) –\n(658) (658 328) (328)ab\na ab b, (where a = 658 and b = 328)\n= (a – b) = (658 – 328) = 330."
+    },
+    {
+      "num": 12,
+      "question": "Simplify: 22(893 + 786) – (893 – 786).(893 × 786)",
+      "solution": "Given exp. = 22( ) –( – )(where = 893, = 786)ab ababab+ = 44.ab\nab="
+    },
+    {
+      "num": 13,
+      "question": "Which of the following are prime numbers?\n(i) 241 (ii) 337 (iii) 391 (iv) 571",
+      "solution": "(i) Clearly, 16 > 241.\nPrime numbers less than 16 are 2, 3, 5, 7, 11, 13.\n241 is not divisible by any of them.\n∴ 241 is a prime number.\n( ii) Clearly, 19 > 337. Prime numbers less than 19 are 2, 3, 5, 7, 11, 13, 17.\n337 is not divisible by any one of them.\n∴ 337 is a prime number.\n( iii) Clearly, 20 > 391. Prime numbers less than 20 are 2, 3, 5, 7, 11, 13, 17, 19.\nWe find that 391 is divisible by 17.\n∴ 391 is not a prime number.\n( iv) Clearly, 24 > 571. Prime numbers less than 24 are 2, 3, 5, 7, 11, 13, 17, 19, 23.\n571 is not divisible by any one of them.\n∴ 571 is a prime number."
+    },
+    {
+      "num": 14,
+      "question": "If D stands for the operation 'adding first number to twice the second number', then find the value of\n(1 D 2) D 3.",
+      "solution": "(1 D 2) D 3 = (1 + 2 × 2) D 3 = 5 D 3 = 5 + 2 × 3 = 5 + 6 = 11."
+    },
+    {
+      "num": 15,
+      "question": "Given that 12 + 22 + 32 + ..... + 102 = 385, then find the value of 22 + 42 + 62 + ...... + 202.",
+      "solution": "22 + 42 + 62 + .... + 202 = 22 (12 + 22 + 32 + .... + 102) = 22 × 385 = 4 × 385 = 1540."
+    },
+    {
+      "num": 16,
+      "question": "Which of the following numbers is divisible by 3?\n(i) 541326 (ii) 5967013",
+      "solution": "(i) Sum of digits in 541326 = (5 + 4 + 1 + 3 + 2 + 6) = 21, which is divisible by 3.\nHence, 541326 is divisible by 3.\n( ii) Sum of digits in 5967013 = (5 + 9 + 6 + 7 + 0 + 1 + 3) = 31, which is not divisible by 3.\nHence, 5967013 is not divisible by 3."
+    },
+    {
+      "num": 17,
+      "question": "What least value must be assigned to * so that the number 197*5462 is divisible by 9?",
+      "solution": "Let the missing digit be x.\nSum of digits = (1 + 9 + 7 + x + 5 + 4 + 6 + 2) = (34 + x).\nFor (34 + x) to be divisible by 9, x must be replaced by 2.\nHence, the digit in place of * must be 2."
+    },
+    {
+      "num": 18,
+      "question": "Which of the following numbers is divisible by 4?\n(i) 67920594 (ii) 618703572",
+      "solution": "(i) The number formed by the last two digits in the given number is 94, which is not divisible by 4.\nHence, 67920594 is not divisible by 4.\n( ii) The number formed by the last two digits in the given number is 72, which is divisible by 4.\nHence, 618703572 is divisible by 4.\n10 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 19,
+      "question": "Which digits should come in place of * and $ if the number 62684*$ is divisible by both 8 and 5?",
+      "solution": "Since the given number is divisible by 5, so 0 or 5 must come in place of $. But, a number ending with 5 is\nnever divisible by 8. So, 0 will replace $.\nNow, the number formed by the last three digits is 4*0, which becomes divisible by 8, if * is replaced by 4.\nHence, digits in place of * and $ are 4 and 0 respectively."
+    },
+    {
+      "num": 20,
+      "question": "Show that 4832718 is divisible by 11.",
+      "solution": "(Sum of digits at odd places) – (Sum of digits at even places) = (8 + 7 + 3 + 4) – (1 + 2 + 8) = 11, which is\ndivisible by 11.\nHence, 4832718 is divisible by 11."
+    },
+    {
+      "num": 21,
+      "question": "Is 52563744 divisible by 24?",
+      "solution": "24 = 3 × 8, where 3 and 8 are co-primes.\nThe sum of the digits in the given number is 36, which is divisible by 3. So, the given number is divisible\nby 3.\nThe number formed by the last 3 digits of the given number is 744, which is divisible by 8. So, the given\nnumber is divisible by 8. Thus, the given number is divisible by both 3 and 8, where 3 and 8 are co-primes.\nSo, it is divisible by 3 × 8, i.e. 24."
+    },
+    {
+      "num": 22,
+      "question": "What are the values of M and N respectively if M39048458N is divisible by both 8 and 11, where M and N\nare single-digit integers?",
+      "solution": "Since the given number is divisible by 8, it is obvious that the number formed by the last three digits, i.e.\n58N is divisible by 8, which is possible only when N = 4.\nNow, (sum of digits at even places) – (sum of digits at odd places)\n= (8 + 4 + 4 + 9 + M) – (4 + 5 + 8 + 0 + 3)\n= (25 + M) – 20 = M + 5, which must be divisible by 11.\nSo, M = 6.\nHence, M = 6, N = 4."
+    },
+    {
+      "num": 23,
+      "question": "Find the number of digits in the smallest number which is made up of digits 1 and 0 only and is divisible\nby 225.",
+      "solution": "225 = 9 × 25, where 9 and 25 are co-primes.\nClearly, a number is divisible by 225 if it is divisible by both 9 and 25.\nNow, a number is divisible by 9 if the sum of its digits is divisible by 9 and a number is divisible by 25 if\nthe number formed by the last two digits is divisible by 25.\n∴ The smallest number which is made up of digits 1 and 0 and divisible by 225 = 11111111100.\nHence, number of digits = 11."
+    },
+    {
+      "num": 24,
+      "question": "If the number 3422213pq is divisible by 99, find the missing digits p and q.",
+      "solution": "99 = 9 × 11, where 9 and 11 are co-primes.\nClearly, a number is divisible by 99 if it is divisible by both 9 and 11.\nSince the number is divisible by 9, we have:\n(3 + 4 + 2 + 2 + 2 + 1 + 3 + p + q) = a multiple of 9\n⇒ 17 + ( p + q) = 18 or 27\n⇒ p + q = 1 ...( i) or p + q = 10 ...( ii)\nSince the number is divisible by 11, we have:\n( q + 3 + 2 + 2 + 3) – ( p + 1 + 2 + 4) = 0 or a multiple of 11\n⇒ (10 + q) – (7 + p) = 0 or 11\n⇒ 3 + ( q – p) = 0 or 11\n⇒ q – p = – 3 or q – p = 8\n⇒ p – q = 3 ...( iii) or q – p = 8 ...( iv)\nClearly, if ( i) holds, then neither ( iii) nor ( iv) holds. So, ( i) does not hold.\nAlso, solving ( ii) and ( iii) together, we get: p = 6.5, which is not possible.\nSolving ( ii) and ( iv) together, we get: p = 1, q = 9."
+    },
+    {
+      "num": 25,
+      "question": "x is a positive integer such that x2 + 12 is exactly divisible by x. Find all the possible values of x.",
+      "solution": "+= + =+2 212 12 12.x xxx xx x\nClearly, 12 must be completely divisible by x.\nSo, the possible values of x are 1, 2, 3, 4, 6 and 12."
+    },
+    {
+      "num": 26,
+      "question": "Find the smallest number to be added to 1000 so that 45 divides the sum exactly.",
+      "solution": "On dividing 1000 by 45, we get 10 as remainder.\n∴ Number to be added = (45 – 10) = 35."
+    },
+    {
+      "num": 27,
+      "question": "What least number must be subtracted from 2000 to get a number exactly divisible by 17?",
+      "solution": "On dividing 2000 by 17, we get 11 as remainder.\n∴ Required number to be subtracted = 11."
+    },
+    {
+      "num": 28,
+      "question": "Find the number which is nearest to 3105 and is exactly divisible by 21.",
+      "solution": "On dividing 3105 by 21, we get 18 as remainder.\n∴ Number to be added to 3105 = (21 – 18) = 3.\nHence, required number = 3105 + 3 = 3108."
+    },
+    {
+      "num": 29,
+      "question": "Find the smallest number of five digits which is exactly divisible by 476.",
+      "solution": "Smallest number of 5 digits = 10000.\nOn dividing 10000 by 476, we get 4 as remainder.\n∴ Number to be added = (476 – 4) = 472.\nHence, required number = 10472."
+    },
+    {
+      "num": 30,
+      "question": "Find the greatest number of five digits which is exactly divisible by 47.",
+      "solution": "Greatest number of 5 digits is 99999.\nOn dividing 99999 by 47, we get 30 as remainder.\n∴ Required number = (99999 – 30) = 99969."
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "What is the place value of 5 in 3254710? (CLAT, 2010)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "10000"
+        ],
+        [
+          "c",
+          "50000"
+        ],
+        [
+          "d",
+          "54710"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 2,
+      "question": "The face value of 8 in the number\n458926 is (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "8"
+        ],
+        [
+          "b",
+          "1000"
+        ],
+        [
+          "c",
+          "8000"
+        ],
+        [
+          "d",
+          "8926"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 3,
+      "question": "The sum of the place values of 3 in the number\n503535 is (M.B.A., 2005)",
+      "options": [
+        [
+          "a",
+          "6"
+        ],
+        [
+          "b",
+          "60"
+        ],
+        [
+          "c",
+          "3030"
+        ],
+        [
+          "d",
+          "3300"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 4,
+      "question": "The difference between the place values of 7 and 3\nin the number 527435 is",
+      "options": [
+        [
+          "a",
+          "4"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "45"
+        ],
+        [
+          "d",
+          "6970"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 5,
+      "question": "The difference between the local value and the face\nvalue of 7 in the numeral 32675149 is",
+      "options": [
+        [
+          "a",
+          "5149"
+        ],
+        [
+          "b",
+          "64851"
+        ],
+        [
+          "c",
+          "69993"
+        ],
+        [
+          "d",
+          "75142"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 6,
+      "question": "The sum of the greatest and smallest number of five\ndigits is (M.C.A., 2005)",
+      "options": [
+        [
+          "a",
+          "11,110"
+        ],
+        [
+          "b",
+          "10,999"
+        ],
+        [
+          "c",
+          "109,999"
+        ],
+        [
+          "d",
+          "111,110"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 7,
+      "question": "If the largest three-digit number is subtracted from\nthe smallest five-digit number, then the remainder is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "9000"
+        ],
+        [
+          "c",
+          "9001"
+        ],
+        [
+          "d",
+          "90001"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 8,
+      "question": "The smallest number of 5 digits beginning with 3\nand ending with 5 will be (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "31005"
+        ],
+        [
+          "b",
+          "30015"
+        ],
+        [
+          "c",
+          "30005"
+        ],
+        [
+          "d",
+          "30025"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 9,
+      "question": "What is the minimum number of four digits formed\nby using the digits 2, 4, 0, 7 ? (P.C.S., 2007)",
+      "options": [
+        [
+          "a",
+          "2047"
+        ],
+        [
+          "b",
+          "2247"
+        ],
+        [
+          "c",
+          "2407"
+        ],
+        [
+          "d",
+          "2470"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 10,
+      "question": "All natural numbers and 0 are called the .........\nnumbers. (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "rational"
+        ],
+        [
+          "b",
+          "integer"
+        ],
+        [
+          "c",
+          "whole"
+        ],
+        [
+          "d",
+          "prime"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 11,
+      "question": "Consider the following statements about natural\nnumbers:\n(1) There exists a smallest natural number.\n(2) There exists a largest natural number.\n(3) Between two natural numbers, there is always\na natural number.\nWhich of the above statements is/are correct?",
+      "options": [
+        [
+          "a",
+          "None"
+        ],
+        [
+          "b",
+          "Only 1"
+        ],
+        [
+          "c",
+          "1 and 2"
+        ],
+        [
+          "d",
+          "2 and 3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 12,
+      "question": "Every rational number is also",
+      "options": [
+        [
+          "a",
+          "an integer"
+        ],
+        [
+          "b",
+          "a real number"
+        ],
+        [
+          "c",
+          "a natural number"
+        ],
+        [
+          "d",
+          "a whole number"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 13,
+      "question": "The number p is (R.R.B., 2005)",
+      "options": [
+        [
+          "a",
+          "a fraction"
+        ],
+        [
+          "b",
+          "a recurring decimal"
+        ],
+        [
+          "c",
+          "a rational number"
+        ],
+        [
+          "d",
+          "an irrational number \n 14. 2 is a/an"
+        ],
+        [
+          "a",
+          "rational number"
+        ],
+        [
+          "b",
+          "natural number"
+        ],
+        [
+          "c",
+          "irrational number"
+        ],
+        [
+          "d",
+          "integer"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 15,
+      "question": "The number 3 is",
+      "options": [
+        [
+          "a",
+          "a\tfinite\tdecimal"
+        ],
+        [
+          "b",
+          "an\tinfinite\trecurring\tdecimal"
+        ],
+        [
+          "c",
+          "equal to 1.732"
+        ],
+        [
+          "d",
+          "an\tinfinite\tnon-recurring\t decimal"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 16,
+      "question": "There are just two ways in which 5 may be expressed\nas the sum of two different positive (non-zero)\nintegers, namely 5 = 4 + 1 = 3 + 2. In how many\nways, 9 can be expressed as the sum of two different\npositive (non-zero) integers?",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 17,
+      "question": "P and Q are two positive integers such that\nPQ = 64. Which of the following cannot be the\nvalue of P + Q?",
+      "options": [
+        [
+          "a",
+          "16"
+        ],
+        [
+          "b",
+          "20"
+        ],
+        [
+          "c",
+          "35"
+        ],
+        [
+          "d",
+          "65"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 18,
+      "question": "If x + y + z = 9 and both y and z are positive integers\ngreater than zero, then the maximum value x can\ntake is (Campus Recruitment, 2006)",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "Data\tinsufficient"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 19,
+      "question": "What is the sum of the squares of the digits from\n1 to 9?",
+      "options": [
+        [
+          "a",
+          "105"
+        ],
+        [
+          "b",
+          "260"
+        ],
+        [
+          "c",
+          "285"
+        ],
+        [
+          "d",
+          "385"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 20,
+      "question": "If n is an integer between 20 and 80, then any of\nthe following could be n + 7 except",
+      "options": [
+        [
+          "a",
+          "47"
+        ],
+        [
+          "b",
+          "58"
+        ],
+        [
+          "c",
+          "84"
+        ],
+        [
+          "d",
+          "88"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 21,
+      "question": "Which one of the following is the correct sequence\nin respect of the Roman numerals: C, D, L and M?\n(Civil Services, 2008)",
+      "options": [
+        [
+          "a",
+          "C > D > L > M"
+        ],
+        [
+          "b",
+          "M > L > D > C"
+        ],
+        [
+          "c",
+          "M > D > C > L"
+        ],
+        [
+          "d",
+          "L > C > D > M"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 22,
+      "question": "If the numbers from 1 to 24, which are divisible by\n2 are arranged in descending order, which number\nwill be at the 8th place from the bottom? (CLAT, 2010)",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "12"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "18 \n 23. 2 – 2 + 2 – 2 + .......... 101 terms =? (P.C.S., 2008)"
+        ],
+        [
+          "a",
+          "– 2"
+        ],
+        [
+          "b",
+          "0"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "None of these \n 24.\t 98th\tterm\tof\tthe\tinfinite\tseries\t1,\t2,\t3,\t4,\t1,\t2,\t3,\t4,\t\n1, 2, ........ is  (M.C.A., 2005)"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "If x, y, z be the digits of a number beginning from\nthe left, the number is",
+      "options": [
+        [
+          "a",
+          "xyz"
+        ],
+        [
+          "b",
+          "x + 10 y + 100 z"
+        ],
+        [
+          "c",
+          "10x + y + 100 z"
+        ],
+        [
+          "d",
+          "100 x + 10 y + z"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 26,
+      "question": "If x, y, z and w be the digits of a number beginning\nfrom the left, the number is",
+      "options": [
+        [
+          "a",
+          "xyzw"
+        ],
+        [
+          "b",
+          "wzyx"
+        ],
+        [
+          "c",
+          "x + 10 y + 100 z + 1000 w"
+        ],
+        [
+          "d",
+          "103x + 102y + 10z + w"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 27,
+      "question": "If n and p are both odd numbers, which of the\nfollowing is an even number?",
+      "options": [
+        [
+          "a",
+          "n + p"
+        ],
+        [
+          "b",
+          "n + p + 1"
+        ],
+        [
+          "c",
+          "np + 2"
+        ],
+        [
+          "d",
+          "np"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 28,
+      "question": "For the integer n, if n3 is odd, then which of the\nfollowing statements are true?\nI. n is odd. II. n2 is odd.\nIII. n2 is even.",
+      "options": [
+        [
+          "a",
+          "I only"
+        ],
+        [
+          "b",
+          "II only"
+        ],
+        [
+          "c",
+          "I and II only"
+        ],
+        [
+          "d",
+          "I and III only"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 29,
+      "question": "If (n – 1) is an odd number, what are the two other\nodd numbers nearest to it?",
+      "options": [
+        [
+          "a",
+          "n, n – 1"
+        ],
+        [
+          "b",
+          "n, n – 2"
+        ],
+        [
+          "c",
+          "n – 3, n + 1"
+        ],
+        [
+          "d",
+          "n – 3, n + 5"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 30,
+      "question": "Which of the following is always odd?",
+      "options": [
+        [
+          "a",
+          "Sum of two odd numbers"
+        ],
+        [
+          "b",
+          "Difference of two odd numbers"
+        ],
+        [
+          "c",
+          "Product of two odd numbers"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 31,
+      "question": "If x is an odd integer, then which of the following\nis true?",
+      "options": [
+        [
+          "a",
+          "5x – 2 is even"
+        ],
+        [
+          "b",
+          "5x2 + 2 is odd"
+        ],
+        [
+          "c",
+          "5x2 + 3 is odd"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 32,
+      "question": "If a and b are two numbers such that ab = 0, then\n(R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "a = 0 and b = 0"
+        ],
+        [
+          "b",
+          "a = 0 or b = 0 or both"
+        ],
+        [
+          "c",
+          "a = 0 and b ≠ 0"
+        ],
+        [
+          "d",
+          "b = 0 and a ≠ 0"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 33,
+      "question": "If A, B, C, D are numbers in increasing order and\nD, B, E are numbers in decreasing order, then which\none of the following sequences need neither be in\na decreasing nor in an increasing order?",
+      "options": [
+        [
+          "a",
+          "E, C, D"
+        ],
+        [
+          "b",
+          "E, B, C"
+        ],
+        [
+          "c",
+          "D, B, A"
+        ],
+        [
+          "d",
+          "A, E, C 34. If m, n, o, p  and q are integers, then m (n + o) (p – q) \nmust be even when which of the following is even?"
+        ],
+        [
+          "a",
+          "m"
+        ],
+        [
+          "b",
+          "p"
+        ],
+        [
+          "c",
+          "m + n"
+        ],
+        [
+          "d",
+          "n + p"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 35,
+      "question": "If n is a negative number, then which of the following\nis the least?",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "– n"
+        ],
+        [
+          "c",
+          "2n"
+        ],
+        [
+          "d",
+          "n2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 36,
+      "question": "If x – y = 8, then which of the following must be\ntrue?\nI. Both x and y are positive.\nII. If x is positive, y must be positive.\nIII. If x is negative, y must be negative.",
+      "options": [
+        [
+          "a",
+          "I only"
+        ],
+        [
+          "b",
+          "II only"
+        ],
+        [
+          "c",
+          "I and II"
+        ],
+        [
+          "d",
+          "III only"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 37,
+      "question": "If x and y are negative, then which of the following\nstatements is/are always true?\nI. x + y is positive.\nII. xy is positive.\nIII. x – y is positive.",
+      "options": [
+        [
+          "a",
+          "I only"
+        ],
+        [
+          "b",
+          "II only"
+        ],
+        [
+          "c",
+          "III only"
+        ],
+        [
+          "d",
+          "I and III only"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 38,
+      "question": "If n = 1 + x, where x is the product of four consecu -\ntive positive integers, then which of the following\nis/are true?\nI. n is odd. II. n is prime.\nIII. n is a perfect square.",
+      "options": [
+        [
+          "a",
+          "I only"
+        ],
+        [
+          "b",
+          "I and II only"
+        ],
+        [
+          "c",
+          "I and III only"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 39,
+      "question": "If x = +23,5y how does y change when x increases\nfrom 1 to 2?",
+      "options": [
+        [
+          "a",
+          "y increases from – 5 to – 5"
+        ],
+        [
+          "b",
+          "y increases from 2to 55"
+        ],
+        [
+          "c",
+          "y increases from 5to 52"
+        ],
+        [
+          "d",
+          "y decreases from – 5 to – 5"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 40,
+      "question": "If x is a rational number and y is an irrational\nnumber, then",
+      "options": [
+        [
+          "a",
+          "both x + y  and xy are necessarily rational"
+        ],
+        [
+          "b",
+          "both x + y and xy are necessarily irrational"
+        ],
+        [
+          "c",
+          "xy is necessarily irrational, but x + y can be either \nrational or irrational"
+        ],
+        [
+          "d",
+          "x + y  is necessarily irrational, but xy can be either \nrational or irrational"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 41,
+      "question": "The difference between the square of any two con -\nsecutive integers is equal to",
+      "options": [
+        [
+          "a",
+          "sum of two numbers"
+        ],
+        [
+          "b",
+          "difference of two numbers"
+        ],
+        [
+          "c",
+          "an even number"
+        ],
+        [
+          "d",
+          "product of two numbers \n16 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 42,
+      "question": "Between two distinct rational numbers a and b, there\nexists another rational number which is (P.C.S., 2006)",
+      "options": [
+        [
+          "a",
+          "2a"
+        ],
+        [
+          "b",
+          "2b"
+        ],
+        [
+          "c",
+          "2ab"
+        ],
+        [
+          "d",
+          "+\n2ab"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 43,
+      "question": "If B > A, then which expression will have the highest\nvalue (given that A and B are positive integers)?\n(Campus Recruitment, 2007)",
+      "options": [
+        [
+          "a",
+          "A – B"
+        ],
+        [
+          "b",
+          "AB"
+        ],
+        [
+          "c",
+          "A + B"
+        ],
+        [
+          "d",
+          "Can't say"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 44,
+      "question": "If 0 < x < 1, which of the following is greatest?\n(Campus Recruitment, 2007)",
+      "options": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "x2"
+        ],
+        [
+          "c",
+          "1\nx"
+        ],
+        [
+          "d",
+          "21\nx"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 45,
+      "question": "If p is a positive fraction less than 1, then",
+      "options": [
+        [
+          "a",
+          "1is less than 1p"
+        ],
+        [
+          "b",
+          "1is a positive integerp"
+        ],
+        [
+          "c",
+          "p2 is less than p"
+        ],
+        [
+          "d",
+          "2– is a positive numberpp"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 46,
+      "question": "If x is a real number, then x2 + x + 1 is",
+      "options": [
+        [
+          "a",
+          "less than 3"
+        ],
+        [
+          "b",
+          "zero for at least one value of x"
+        ],
+        [
+          "c",
+          "always negative"
+        ],
+        [
+          "d",
+          "greater than or equal to 3"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 48,
+      "question": "If n is an integer, how many values of n will give\nan integral value of  ++216 7 6?nn\nn",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 49,
+      "question": "If p > q and r < 0, then which is true?",
+      "options": [
+        [
+          "a",
+          "pr < qr"
+        ],
+        [
+          "b",
+          "p – r < q – r"
+        ],
+        [
+          "c",
+          "p + r < q + r"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 50,
+      "question": "If X < Z and X < Y, which of the following is\nnecessarily true?\nI. Y < Z II. X2 < YZ\nIII. ZX < Y + Z",
+      "options": [
+        [
+          "a",
+          "Only I"
+        ],
+        [
+          "b",
+          "Only II"
+        ],
+        [
+          "c",
+          "Only III"
+        ],
+        [
+          "d",
+          "None of these  51. In the relation x > y + z, x + y > p and z < p, which \nof the following is necessarily true?  \n  (Campus Recruitment, 2008)"
+        ],
+        [
+          "a",
+          "y > p"
+        ],
+        [
+          "b",
+          "x + y > z"
+        ],
+        [
+          "c",
+          "y + p > x"
+        ],
+        [
+          "d",
+          "Insufficient\t data"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 52,
+      "question": "If a and b are positive integers and −=() 4,3.5 7ab\nthen (Campus Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "b > a"
+        ],
+        [
+          "b",
+          "b < a"
+        ],
+        [
+          "c",
+          "b = a"
+        ],
+        [
+          "d",
+          "b ≥ a"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 54,
+      "question": "The second digit of the number is",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "9"
+        ],
+        [
+          "d",
+          "Cannot be determined"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 55,
+      "question": "The last digit of the number is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 56,
+      "question": "The largest digit in the number is",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 57,
+      "question": "Which of the following is a factor of the given\nnumber?",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 58,
+      "question": "The least prime number is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 60,
+      "question": "The number of prime numbers between 0 and 50 is",
+      "options": [
+        [
+          "a",
+          "14"
+        ],
+        [
+          "b",
+          "15"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "17"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 61,
+      "question": "The prime numbers dividing 143 and leaving a\nremainder of 3 in each case are",
+      "options": [
+        [
+          "a",
+          "2 and 11"
+        ],
+        [
+          "b",
+          "11 and 13"
+        ],
+        [
+          "c",
+          "3 and 7"
+        ],
+        [
+          "d",
+          "5 and 7"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 62,
+      "question": "The sum of the first four primes is",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "11"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "17"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 63,
+      "question": "The sum of all the prime numbers from 1 to 20 is",
+      "options": [
+        [
+          "a",
+          "75"
+        ],
+        [
+          "b",
+          "76"
+        ],
+        [
+          "c",
+          "77"
+        ],
+        [
+          "d",
+          "78"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 64,
+      "question": "A prime number N, in the range 10 to 50, remains\nunchanged when its digits are reversed. The square\nof such a number is",
+      "options": [
+        [
+          "a",
+          "121"
+        ],
+        [
+          "b",
+          "484"
+        ],
+        [
+          "c",
+          "1089"
+        ],
+        [
+          "d",
+          "1936"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 65,
+      "question": "The remainder obtained when any prime number\ngreater than 6 is divided by 6 must be\n(Campus Recruitment, 2007)",
+      "options": [
+        [
+          "a",
+          "either 1 or 2"
+        ],
+        [
+          "b",
+          "either 1 or 3"
+        ],
+        [
+          "c",
+          "either 1 or 5"
+        ],
+        [
+          "d",
+          "either 3 or 5"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 66,
+      "question": "Which of the following is not a prime number?\n(CLAT, 2010)",
+      "options": [
+        [
+          "a",
+          "21"
+        ],
+        [
+          "b",
+          "23"
+        ],
+        [
+          "c",
+          "29"
+        ],
+        [
+          "d",
+          "43"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 67,
+      "question": "Which of the following is a prime number?\n(CLAT, 2010)",
+      "options": [
+        [
+          "a",
+          "19"
+        ],
+        [
+          "b",
+          "20"
+        ],
+        [
+          "c",
+          "21"
+        ],
+        [
+          "d",
+          "22"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 68,
+      "question": "Which of the following is a prime number?\n(Campus Recruitment, 2008)",
+      "options": [
+        [
+          "a",
+          "115"
+        ],
+        [
+          "b",
+          "119"
+        ],
+        [
+          "c",
+          "127"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 69,
+      "question": "Which of the following is a prime number?\n(R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "143"
+        ],
+        [
+          "b",
+          "289"
+        ],
+        [
+          "c",
+          "117"
+        ],
+        [
+          "d",
+          "359"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 70,
+      "question": "The smallest value of natural number n, for which\n2n + 1 is not a prime number, is",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 71,
+      "question": "The smallest three-digit prime number is",
+      "options": [
+        [
+          "a",
+          "101"
+        ],
+        [
+          "b",
+          "103"
+        ],
+        [
+          "c",
+          "107"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 72,
+      "question": "How many of the integers between 110 and 120 are\nprime numbers? (M.B.A., 2006)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ],
+        [
+          "e",
+          "4"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 73,
+      "question": "Four prime numbers are arranged in ascending\norder. The product of first three is 385 and that of\nlast three is 1001. The largest prime number is\n(R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "9"
+        ],
+        [
+          "b",
+          "11"
+        ],
+        [
+          "c",
+          "13"
+        ],
+        [
+          "d",
+          "17 74. The sum of three prime numbers is 100. If one \nof them exceeds another by 36, then one of the \nnumbers is"
+        ],
+        [
+          "a",
+          "7"
+        ],
+        [
+          "b",
+          "29"
+        ],
+        [
+          "c",
+          "41"
+        ],
+        [
+          "d",
+          "67"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 75,
+      "question": "Which one of the following is a prime number?",
+      "options": [
+        [
+          "a",
+          "161"
+        ],
+        [
+          "b",
+          "221"
+        ],
+        [
+          "c",
+          "373"
+        ],
+        [
+          "d",
+          "437"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 76,
+      "question": "The smallest prime number, that is the fifth term of\nan increasing arithmetic sequence in which all the\nfour preceding terms are also prime, is",
+      "options": [
+        [
+          "a",
+          "17"
+        ],
+        [
+          "b",
+          "29"
+        ],
+        [
+          "c",
+          "37"
+        ],
+        [
+          "d",
+          "53"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 77,
+      "question": "The number of prime numbers between 301 and\n320 are",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 79,
+      "question": "What is the first value of n for which n2 + n + 41\nis not a prime?",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "40"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 87,
+      "question": "What is 394 times 113?",
+      "options": [
+        [
+          "a",
+          "44402"
+        ],
+        [
+          "b",
+          "44522"
+        ],
+        [
+          "c",
+          "44632"
+        ],
+        [
+          "d",
+          "44802"
+        ],
+        [
+          "e",
+          "None of these\n 88. 1260 ÷ 14 ÷ 9 =?  (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "9"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "81"
+        ],
+        [
+          "d",
+          "810"
+        ],
+        [
+          "e",
+          "None of these \n 89. 136 × 12 × 8 =?  (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "12066"
+        ],
+        [
+          "b",
+          "13046"
+        ],
+        [
+          "c",
+          "13064"
+        ],
+        [
+          "d",
+          "13066"
+        ],
+        [
+          "e",
+          "None of these \n 90. 8888 + 848 + 88 –? = 7337 + 737 (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "1450"
+        ],
+        [
+          "b",
+          "1550"
+        ],
+        [
+          "c",
+          "1650"
+        ],
+        [
+          "d",
+          "1750"
+        ],
+        [
+          "e",
+          "None of these\n 91. 414 ×? × 7 = 127512  (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "36"
+        ],
+        [
+          "b",
+          "40"
+        ],
+        [
+          "c",
+          "44"
+        ],
+        [
+          "d",
+          "48"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 92,
+      "question": "Product of 82540027 and 43253 is",
+      "options": [
+        [
+          "a",
+          "3570103787831"
+        ],
+        [
+          "b",
+          "3570103787832"
+        ],
+        [
+          "c",
+          "3570103787833"
+        ],
+        [
+          "d",
+          "3570103787834"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 93,
+      "question": "(46351 – 36418 – 4505) ÷? = 1357 (Bank P.O., 2009)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "6"
+        ],
+        [
+          "e",
+          "None of these \n 94. 6 × 66 × 666 =?  (Bank Recruitment, 2007)"
+        ],
+        [
+          "a",
+          "263376"
+        ],
+        [
+          "b",
+          "263763"
+        ],
+        [
+          "c",
+          "263736"
+        ],
+        [
+          "d",
+          "267336"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 95,
+      "question": "If you subtract – 1 from + 1, what will be the\nresult? (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "– 2"
+        ],
+        [
+          "b",
+          "0"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "2 \n 96. 8 + 88 + 888 + 8888 + 88888 + 888888 =?"
+        ],
+        [
+          "a",
+          "897648"
+        ],
+        [
+          "b",
+          "896748"
+        ],
+        [
+          "c",
+          "986748"
+        ],
+        [
+          "d",
+          "987648"
+        ],
+        [
+          "e",
+          "None of these  97. From the sum of 17 and – 12, subtract 48. (E.S.I.C., 2006)"
+        ],
+        [
+          "a",
+          "– 43"
+        ],
+        [
+          "b",
+          "– 48"
+        ],
+        [
+          "c",
+          "– 17"
+        ],
+        [
+          "d",
+          "– 20\n 98. 60840 ÷ 234 =?"
+        ],
+        [
+          "a",
+          "225"
+        ],
+        [
+          "b",
+          "255"
+        ],
+        [
+          "c",
+          "260"
+        ],
+        [
+          "d",
+          "310"
+        ],
+        [
+          "e",
+          "None of these \n 99. 3578 + 5729 –? × 581 = 5821"
+        ],
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "None of these \n 100. – 95 ÷ 19 =?"
+        ],
+        [
+          "a",
+          "– 5"
+        ],
+        [
+          "b",
+          "– 4"
+        ],
+        [
+          "c",
+          "0"
+        ],
+        [
+          "d",
+          "5 \n 101. 123456 79 × 72 is equal to"
+        ],
+        [
+          "a",
+          "88888888"
+        ],
+        [
+          "b",
+          "888888888"
+        ],
+        [
+          "c",
+          "898989898"
+        ],
+        [
+          "d",
+          "999999998 \n 102. 8899 – 6644 – 3322 =? – 1122"
+        ],
+        [
+          "a",
+          "55"
+        ],
+        [
+          "b",
+          "65"
+        ],
+        [
+          "c",
+          "75"
+        ],
+        [
+          "d",
+          "85"
+        ],
+        [
+          "e",
+          "None of these\n 103. 74844 ÷? = 54 × 63  (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "22"
+        ],
+        [
+          "b",
+          "34"
+        ],
+        [
+          "c",
+          "42"
+        ],
+        [
+          "d",
+          "54"
+        ],
+        [
+          "e",
+          "None of these\n 104. 1256 × 3892 =?"
+        ],
+        [
+          "a",
+          "4883852"
+        ],
+        [
+          "b",
+          "4888532"
+        ],
+        [
+          "c",
+          "4888352"
+        ],
+        [
+          "d",
+          "4883582"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 105,
+      "question": "What is 786 times 964? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "757704"
+        ],
+        [
+          "b",
+          "754164"
+        ],
+        [
+          "c",
+          "759276"
+        ],
+        [
+          "d",
+          "749844"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 106,
+      "question": "What is 348 times 265? (S.B.I.P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "88740"
+        ],
+        [
+          "b",
+          "89750"
+        ],
+        [
+          "c",
+          "92220"
+        ],
+        [
+          "d",
+          "95700"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 107,
+      "question": "(71 × 29 + 27 × 15 + 8 × 4) equals (S.S.C., 2007)",
+      "options": [
+        [
+          "a",
+          "2496"
+        ],
+        [
+          "b",
+          "3450"
+        ],
+        [
+          "c",
+          "3458"
+        ],
+        [
+          "d",
+          "None of these \n 108. ? × (| a| × | b|) = – ab"
+        ],
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "–1"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 109,
+      "question": "(46)2 – (?)2 = 4398 – 3066",
+      "options": [
+        [
+          "a",
+          "16"
+        ],
+        [
+          "b",
+          "28"
+        ],
+        [
+          "c",
+          "36"
+        ],
+        [
+          "d",
+          "42"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 110,
+      "question": "(800 ÷ 64) × (1296 ÷ 36) =?",
+      "options": [
+        [
+          "a",
+          "420"
+        ],
+        [
+          "b",
+          "460"
+        ],
+        [
+          "c",
+          "500"
+        ],
+        [
+          "d",
+          "540"
+        ],
+        [
+          "e",
+          "None of these \n\n 111. 5358 × 51 =?"
+        ],
+        [
+          "a",
+          "273258"
+        ],
+        [
+          "b",
+          "273268"
+        ],
+        [
+          "c",
+          "273348"
+        ],
+        [
+          "d",
+          "273358 \n 112. 587 × 999 =?"
+        ],
+        [
+          "a",
+          "586413"
+        ],
+        [
+          "b",
+          "587523"
+        ],
+        [
+          "c",
+          "614823"
+        ],
+        [
+          "d",
+          "615173 \n 113. 3897 × 999 =?"
+        ],
+        [
+          "a",
+          "3883203"
+        ],
+        [
+          "b",
+          "3893103"
+        ],
+        [
+          "c",
+          "3639403"
+        ],
+        [
+          "d",
+          "3791203"
+        ],
+        [
+          "e",
+          "None of these \n 114. 72519 × 9999 =?"
+        ],
+        [
+          "a",
+          "725117481"
+        ],
+        [
+          "b",
+          "674217481"
+        ],
+        [
+          "c",
+          "685126481"
+        ],
+        [
+          "d",
+          "696217481"
+        ],
+        [
+          "e",
+          "None of these \n 115. 2056 × 987 =?"
+        ],
+        [
+          "a",
+          "1936372"
+        ],
+        [
+          "b",
+          "2029272"
+        ],
+        [
+          "c",
+          "1896172"
+        ],
+        [
+          "d",
+          "1923472"
+        ],
+        [
+          "e",
+          "None of these \n 116. 1904 × 1904 =?"
+        ],
+        [
+          "a",
+          "3654316"
+        ],
+        [
+          "b",
+          "3632646"
+        ],
+        [
+          "c",
+          "3625216"
+        ],
+        [
+          "d",
+          "3623436"
+        ],
+        [
+          "e",
+          "None of these\n 117. 1397 × 1397 =?"
+        ],
+        [
+          "a",
+          "1951609"
+        ],
+        [
+          "b",
+          "1981709"
+        ],
+        [
+          "c",
+          "18362619"
+        ],
+        [
+          "d",
+          "2031719"
+        ],
+        [
+          "e",
+          "None of these\n 118. 107 × 107 + 93 × 93 =?"
+        ],
+        [
+          "a",
+          "19578"
+        ],
+        [
+          "b",
+          "19418"
+        ],
+        [
+          "c",
+          "20098"
+        ],
+        [
+          "d",
+          "21908"
+        ],
+        [
+          "e",
+          "None of these\n 119. 217 × 217 + 183 × 183 =?  (R.R.B., 2007)"
+        ],
+        [
+          "a",
+          "79698"
+        ],
+        [
+          "b",
+          "80578"
+        ],
+        [
+          "c",
+          "80698"
+        ],
+        [
+          "d",
+          "81268"
+        ],
+        [
+          "e",
+          "None of these \n 120. 106 × 106 – 94 × 94 =?"
+        ],
+        [
+          "a",
+          "2400"
+        ],
+        [
+          "b",
+          "2000"
+        ],
+        [
+          "c",
+          "1904"
+        ],
+        [
+          "d",
+          "1906"
+        ],
+        [
+          "e",
+          "None of these \n 121. 8796 × 223 + 8796 × 77 =?"
+        ],
+        [
+          "a",
+          "2736900"
+        ],
+        [
+          "b",
+          "2738800"
+        ],
+        [
+          "c",
+          "2658560"
+        ],
+        [
+          "d",
+          "2716740"
+        ],
+        [
+          "e",
+          "None of these\n 122. 287 × 287 + 269 × 269 – 2 × 287 × 269 =?"
+        ],
+        [
+          "a",
+          "534"
+        ],
+        [
+          "b",
+          "446"
+        ],
+        [
+          "c",
+          "354"
+        ],
+        [
+          "d",
+          "324"
+        ],
+        [
+          "e",
+          "None of these\n 123. {(476 + 424)2 – 4 × 476 × 424} =?"
+        ],
+        [
+          "a",
+          "2906"
+        ],
+        [
+          "b",
+          "3116"
+        ],
+        [
+          "c",
+          "2704"
+        ],
+        [
+          "d",
+          "2904"
+        ],
+        [
+          "e",
+          "None of these"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 124,
+      "question": "The value of 112 × 54 is",
+      "options": [
+        [
+          "a",
+          "6700"
+        ],
+        [
+          "b",
+          "70000"
+        ],
+        [
+          "c",
+          "76500"
+        ],
+        [
+          "d",
+          "77200"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 125,
+      "question": "Multiply 5746320819 by 125.",
+      "options": [
+        [
+          "a",
+          "718,290,102,375"
+        ],
+        [
+          "b",
+          "728,490,301,375"
+        ],
+        [
+          "c",
+          "748,290,103,375"
+        ],
+        [
+          "d",
+          "798,290,102,975 \n 126. 935421 × 625 =?"
+        ],
+        [
+          "a",
+          "575648125"
+        ],
+        [
+          "b",
+          "584638125"
+        ],
+        [
+          "c",
+          "584649125"
+        ],
+        [
+          "d",
+          "585628125"
+        ]
+      ],
+      "answer": "a"
+    }
+  ],
+  "total_examples_parsed": 52,
+  "total_questions_parsed": 293,
+  "total_answered": 293
+}

@@ -1,0 +1,145 @@
+{
+  "num": 26,
+  "title": "Races and Games of Skill",
+  "section": "Arithmetical Ability",
+  "theory": "26 Races and Games of Skill\nIMPORTANT FACTS\nRace : A contest of speed in running , riding , driving , sailing or rowing is called a race.\nRace Course : The ground or path on which contests are made is called a race course.\nStarting Point : The point from which a race begins is known as a starting point.\nWinning Point or Goal : The point set to bound a race is called a winning point or a goal.\nWinner : The person who first reaches the winning point is called a winner.\nDead Heat Race : If all the persons contesting a race reach the goal exactly at the same time , then the race is\nsaid to be a dead heat race.\nStart : Suppose A and B are two contestants in a race. If before the start of the race, A is at the starting\npoint and B is ahead of A by 12 metres, then we say that ‘A gives B, a start of 12 metres’.\nTo cover a race of 100 metres in this case, A will have to cover 100 metres while B will have to cover\nonly (100 – 12) = 88 metres.\nIn a 100 m race, ‘A can give B 12 m’ or ‘A can give B a start of 12 m’ or ‘A beats B by 12 m’ means that\nwhile A runs 100 m, B runs (100 – 12) = 88 m.\nGames : ‘A game of 100, means that the person among the contestants who scores 100 points first is the\nwinner’.\nIf A scores 100 points while B scores only 80 points, then we say that ‘A can give B\n20 points’.",
+  "formulas": [
+    "only (100 – 12) = 88 metres.",
+    "while A runs 100 m, B runs (100 – 12) = 88 m."
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "In a km race, A beats B by 28 metres or 7 seconds. Then, find A’s time over the course.",
+      "solution": "Clearly, B covers 28 m in 7 seconds.\n∴ B’s time over the course = 71000 sec 250 sec.28×= \n∴ A’s time over the course\n= (250 – 7) sec = 243 sec = 4 min 3 sec."
+    },
+    {
+      "num": 2,
+      "question": "A runs 314 times as fast as B. If A gives B a start of 84 m, how far the winning post be so that A and B\nmight reach it at the same time?",
+      "solution": "A : B = : 1 7 : 4.=7\nThus, in a race of 7 m, A gains 3 m over B.\n3 m are gained by A in a race of 7 m.\n84 m are gained by A in a race of 784 m 196 m.3×=\n∴ Winning post must be 196 m away from the starting point."
+    },
+    {
+      "num": 3,
+      "question": "A can run 1 km in 3 min 10 sec and B can cover the same distance in 3 min 20 sec. By what distance can\nA beat B? (Railways, 2005)",
+      "solution": "A beats B by (200 – 190) sec = 10 sec.\nDistance covered by B in 10 sec\n= 100010 m 50 m.200×= \n∴ A beats B by 50 m."
+    },
+    {
+      "num": 4,
+      "question": "In a 100 m race, A beats B by 25 m and B beats C by 4 m. In the same race, find the distance by which A\nbeats C.",
+      "solution": "A : B = 100 : 75 and B : C = 100 : 96.\n∴ A : C = 100 100 100100 : 72.75 96 72AB\nBC  ×= × = =    \nA beats C by (100 – 72) m = 28 m."
+    },
+    {
+      "num": 5,
+      "question": "In a 100 m race, A runs at 8 km per hour. If A gives B a start of 5 m and still beats him by 15 seconds,\nwhat is B’s speed?",
+      "solution": "Time taken by A to cover 100 m\n= 60 60100 sec 45 sec.8000× ×= \n∴ B covers (100 – 5) m\n= 95 m in (45 + 15) sec = 60 sec.\n∴ B’s sp eed = 95 95 18 57m/sec = × km/hr = km/hr = 5.7 km/hr.60 60 5 10      "
+    },
+    {
+      "num": 6,
+      "question": "A, B and C are three contestants in a km race. If A can give B a start of 40 m and A can give C a start of\n64 m, how many metres start can B give C?",
+      "solution": "A : B = 1000 : 960 and A : C = 1000 : 936.\n∴ 960 1000 1000: 1000 : 975.1000 936 975B BABCC AC  =×= × = ⇒ =    \n∴ B can give C a start of 25 m."
+    },
+    {
+      "num": 7,
+      "question": "In a 100 m race for children, A runs at 1.66 m/s. If A gives B a start of 4 m and still beats him by 12 seconds,\nwhat is B’s speed? (C.P.O., 2007)",
+      "solution": "Time taken by A to run 100 m\n= 100 100 100 5000sec sec sec.1.66 166 83×==\nTime taken by B to run 96 m\n= (5000 996) 5000 599612 sec sec sec.83 83 83+ += = \nB ’s speed\n= 96 83 24 × 83 1992m/sec = m/s m/s5996 1499 1499×  =   \n= 1.328 m/s = 1.33 m/s."
+    },
+    {
+      "num": 8,
+      "question": "In a game of 80 points, A can give B 5 points and C 15 points. How many points B can give C in a game\nof 60?\n(a) 8 points (b) 10 points\n(c) 20 points (d) 12 points",
+      "solution": "A : B = 80 : 75 and A : C = 80 : 65\n15 4 75 80 15 60\n80 65 13 13 4 52B BA\nC AC ×   = × = × == =       × \n⇒ B : C = 60 : 52.\nHence, in a game of 60, B can give C 8 points.\n816 QUANTITATIVE APTITUDE\nDirections: Mark (√) against the correct answer in each\nof the following :\n1. In a 100 m race, A covers the whole distance in 36\nseconds and B in 45 seconds. In this race, A beats\nB by\n( a) 20 m (b) 25 m\n( c) 22.5 m (d) 9 m\n2. In a kilometre race, A beats B by 100 m and B beats\nC by 150 m. In the same race, by how many metres\ndoes A beat C? (M.B.A., 2004)\n( a) 225 m (b) 235 m\n(c) 240 m (d) 250 m\n3. A can run 22.5 m while B runs 25 m. In a kilometre\nrace, B beats A by (M.B.A., 2006)\n( a) 100 m (b) 1111 m9\n( c) 25 m (d) 50 m\n4. In a kilometre race, A, B and C are three partici -\npants. A can give B a start of 50 m and C a start of\n69 m. The start which B can allow C, is (S.S.C., 2006)\n( a) 17 m (b) 18 m\n( c) 19 m (d) 20 m\n5. In a 1000 m race, A can beat B by 100 m. In a race of\n400 m, B can beat C by 40 m. By how many metres\nwill A beat C in a race of 500 m? (Railways, 2006)\n( a) 85 m (b) 95 m\n( c) 105 m (d) 115 m\n6. In a 100 m race, A beats B by 10 m and C by 13 m.\nIn a race of 180 m, B will beat C by\n( a) 5.4 m (b) 4.5 m\n( c) 5 m (d) 6 m\n7. In a 200 m race, A can beat B by 31 m and C by 18\nm. In a race of 350 m, C will beat B by:\n( a) 22.75 m (b) 25 m\n( c) 19.5 m (d) 13 m\n8. In a race of 200 m, B can give a start of 10 m to A\nand C can give a start of 20 m to B. The start that\nC can give to A in the same race is (S.S.C., 2007)\n( a) 27 m (b) 29 m\n( c) 30 m (d) 25 m\n9. In a 200 m race, A beats B by 35 m or 7 seconds.\nA’s time over the course is\n( a) 40 sec (b) 47 sec\n( c) 33 sec (d) None of these\n10. In a 500 m race, the ratio of the speeds of two\ncontestants A and B is 3 : 4. If A has a start of 140\nm, then A wins by\n( a) 60 m (b) 40 m\n( c) 20 m (d) 10 m 11. A runs 213 times as fast as B. If A gives B a start\nof 80 m, how far must the winning post be so that\nA and B might reach it at the same time?\n( a) 200 m (b) 300 m\n( c) 270 m (d) 160 m\n12. In a 100 m race, A can beat B by 25 m and B can\nbeat C by 4 m. In the same race A can beat C by\n( a) 21 m (b) 26 m\n( c) 28 m (d) 29 m\n13. A and B take part in a 100 m race. A runs at 5 km\nan hour. A gives B a start of 8 m and still beats him\nby 8 seconds. The speed of B is (Railways, 2007)\n( a) 4.45 km/hr (b) 4.14 km/hr\n( c) 4.15 km/hr (d) 4.25 km/hr\n14. In a 400 m race, A gives B a start of 5 seconds and\nbeats him by 15 m. In another race of 400 m, A beats\nB by 177 seconds. Their respective speeds are\n(M.A.T. 2009)\n( a) 6 m/sec, 7 m/sec (b) 5 m/sec, 7 m/sec\n( c) 8 m/sec, 7 m/sec (d) 9 m/sec, 7 m/sec\n15. In a kilometre race, A beats B by 30 seconds and B\nbeats C by 15 seconds. If A beats C by 180 m, the\ntime taken by A to run 1 kilometre, is\n(S.S.C., 2006)\n( a) 200 sec (b) 205 sec\n( c) 210 sec (d) 250 sec\n16. In a 800 metre race, A defeated B by 15 seconds. If\nA’s speed was 8 km/hr, the speed of B was\n(S.S.C., 2004)\n( a) 16km/hr27 ( b) 27km/hr16\n( c) 177 km/hr25 ( d) 178 km/hr25\n17. A and B can cover a 200 m race in 22 seconds and\n25 seconds respectively. When A finished the race,\nthen B is at what distance from the finishing line?\n( a) 24 m (b) 30 m\n( c) 48 m (d) 54 m\n(Railways, 2004)\n18. In a game of 100 points, A can give B 20 points and\nC 28 points. Then, B can give C:\n( a) 8 points (b) 10 points\n( c) 14 points (d) 40 points\n19. At a game of billiards, A can give B 15 points in\n60 and A can give C 20 points in 60. How many\npoints can B give C in a game of 90?\n( a) 30 points (b) 20 points\n( c) 10 points (d) 12 pointsEXERCISE\n(OBJECTIVE TYPE QUESTIONS)\n20. Four sisters Suvarna, Tara, Uma and Vibha are play -\ning a game such that the loser doubles the money\nof each of the other players from her share. They\nplayed four games and each sister lost one game in\nalphabetical order. At the end of fourth game, each\nsister had ` 32. How much money did Suvarna start\nwith?\n(a) ` 60 (b) ` 34\n(c) ` 66 (d) ` 28\n[SSC—CGL (Tier I) Exam, 2012]\n21. A team played 40 games in a season and won in\n24 of them. What percent of games played did the\nteam win?\n(a) 70% (b) 40%\n(c) 60% (d) 35%\n(SSC—CGL (Tier I) Exam, 2012]\nDirections (22 and 25): At the start of a game of cards,\nJ and B together had four times as much money as T,\nwhile T and B together had three times as much as J. At\nthe end of the evening, J and B together had three times\nas much money as T, while T and B together had twice\nas much as J, B lost ` 200. 22. What fraction of the total money did T have at the\nbeginning of the game? [SNAP, 2012]\n(a) 1/3 (b) 1/8\n(c) 2/9 (d) 1/5\n23. What fraction of the total money did J win/lose?\n[SNAP, 2012]\n(a) Won 1/12 () Lost 1/6\n(c) Lost 1/3 (d) Won 1/5\n24. In racing over a distance d at uniform speed, A can\nbeat B by 20 metres, B can beat C by 10 metres, and\nA can beat C by 28 metres. Then d, in metres, is\n[GBO Exam, 2012]\n(a) 50 (b) 75\n(c) 100 (d) 120\n25. A runs 12\n3times as fast as B. If A gives B a start of\n80m, how far must the winning post from the start -\ning point be so that A and B might reach it at the\nsame time? [CDS Exam, 2016]\n(a) 200m (b) 300m\n(c) 270m (d) 160m\nANSWERS\n1. (a) 2. (b) 3. (a) 4. (d) 5. (b) 6. (d) 7. (b) 8. (b) 9. (c) 10. (c)\n11. (a) 12. (c) 13. (b) 14. (c) 15. (b) 16. (c) 17. (a) 18. (b) 19. (c) 20. (c)\n21. (c) 22. (d) 23. (a) 24. (c) 25. (a)\nSOLUTIONS\n1. Clearly, A beats B by 9 seconds.\nDistance covered by B in 9 sec. = 1009 m 20m.45×= \n∴ A beats B by 20 m.\n2. A : B = 1000 : 900 and B : C = 1000 : 850.\n1000 1000 1000\n900 850 765AAB\nCBC=×= × = ⇒ A : C = 1000 : 765.\n∴ A beats C by (1000 – 765) m = 235 m.\n3. B : A = 25 :45\n2 = 50 : 45 = (50 × 20) : (45 × 20)\n= 1000 : 900.\n∴ In a km race, B beats A by (1000 – 900) m = 100 m.\n4. A : B : C = 1000 : (1000 – 50) : (1000 – 69)\n= 1000 : 950 : 931.\nIn a 950 m race, B can give C a start of (950 – 931)\nm = 19 m.\nIn a 1000 m race, B can give C a start of 191000 m 20 m.950×= \n5. A : B = 1000 : 900, B : C = 400 : 360 = 100 : 90 = 900 : 810\n⇒ A : B : C = 1000 : 900 : 810 ⇒ A : C = 1000 : 810\n= 500 : 405\n⇒ In a 500 m race, A beats C by (500 – 405) m = 95 m. 6. A : B = 100 : 90 and A : C = 100 : 87 ⇒ 100 10 100and90 9 87AA\nBC== =\n⇒ 90 2 9 100 90 180\n10 87 87 87 2 174B BA\nC AC×   = × = × == =     ×\n⇒ B : C = 180 : 174\n⇒ In a 180 m race, B beats C by (180 – 174) m = 6 m.\n7. A : B = 200 : 169 and A : C = 200 : 182\n⇒ 182 200 182.200 190 169C CA\nB AB  =×= × =    \nWhen C covers 182 m, B covers = 169 m.\nWhen C covers 350 m, B covers = 169350 m 325 m.182×= \n∴ C beats B by 25 m.\n8. B : A = 200 : 190, C : B = 200 : 180\n200 200 200.180 190 171C CB\nA BA  =×= × =    \n∴ C can give to A, a start of (200 – 171) m = 29 m.\n9. B covers 35 m in 7 seconds.\nB covers 200 m in 7200 sec 40 sec.35×= \nTime taken by A = (40 – 7) sec = 33 sec.\n818 QUANTITATIVE APTITUDE\n10. To reach the winning post A has to cover\n= (500 – 140) m = 360 m.\nWhile A covers 3 m, B covers 4 m.\nWhile A covers 360 m, B covers 4360 m 480m.3×=\nThus, when A reaches the winning post, B covers 480 m.\n∴ A wins by (500 – 480) m = 20 m.\n11. Ratio of speeds of A and B = 5:1 5:3 .3=\nThus, in a race of 5 m, A gains 2 m over B.\n2 m are gained by B in a race of 5 m.\n80 m will be gained by B in a race of 580 m 200 m.2×=\n∴ Winning post is 200 m away from the starting point\n12. A : B = 100 : 75 and B : C = 100: 96.\nA : C = 100 100 100.75 96 72AB\nBC  ×= × =    \n∴ A beats C by (100 – 72) m = 28 m.\n13. A’s speed = 5 km/hr = 5 255 m/sec m/sec.18 18×=\nTime taken by A to cover 100 m = 18100 sec 72 sec.25×= \nTime taken by B to cover 92 m = (72 + 8) sec = 80 sec.\nB’s speed =\n92 92 18 414m/sec km/hr km/hr 4.14 km/hr.80 80 5 100  =× = =     \n14. Suppose A covers 400 m in t sec. Then, B covers 385 m\nin (t + 5) sec.\n∴ B covers 400 m in { }( 5) 80( 5)400 sec sec.385 77tt++×=\nAlso, B covers 400 m in (7 50) 17 sec sec.77tt+ +=\n∴ 80( 5) 7 50\n77 7tt++= ⇒ 80(t + 5) = 11(7 t + 50)\n⇒ (80t – 77 t) = (550 – 400) ⇒ 3t = 150 ⇒ t = 50.\n∴ A’s speed =\n400 385m/sec 8 m/sec, 's speed m/sec 7 m/sec.50 55B = ==\n15. In a km race, suppose A takes t sec. Then, B takes\n( t + 30) sec. and C takes ( t + 45) sec.\n180 m is covered by C in 45 sec.\n∴ 1000 m is covered by C in 451000 sec 250 sec.180×= \n∴ A covers 1000 m in (250 – 45) sec = 205 sec.\n16. A’s speed = 8 km/hr = 5 208 m/sec m/sec.18 9×=\nTime taken by A to cover 800 m = 9800 sec 360 sec.20×= \nTime taken by B to cover 800 m = (360 + 15) sec\n= 375 sec.\nSpeed of\nB = 800 800 18 192 17m/sec km/hr km/hr 7 km/hr.375 375 5 25 25=× = = 17. Distance covered by B in 25 sec = 200 m.\nDistance covered by B in 22 sec. = 20022 m 176 m.25×= \n∴ B was at a distance of (200 – 176) m = 24 m from the\nfinishing line.\n18. A : B = 100 : 80 and A : C = 100 : 72.\n∴ 80 100 10 10 100100 : 90.100 72 9 10 90B BA\nC AC  = × = × =×= =    \n∴ B can give C 10 points.\n19. A : B = 60 : 45 and A : C = 60 : 40\n∴ 45 60 45 2 9090 : 80.60 40 40 2 80B BA\nC AC  = × = × = ×= =    \n∴ B can give C 10 points in a game of 90.\n20.\nEnd of Suvarna Tara Uma Vibha\n4th Game 32 32 32 32\n3rd Game 16 16 16 80\n2nd Game 8 8 72 40\n1st Game 4 68 36 20\nOriginal Money 62 34 18 10\nSuvarna starts with ` 66\n21. Number of games played = 40\nNumber of won games = 24\nPercentage of games played = ×=24100 60%40\nDirection for Solution: (3 and 4)\nJ and B have 4 times as much as T. 1\n5th.\nSo, T so total.\nSimilarly, J is 1/4th and so on.\nTaking total as 60 x:\nT has 12 x, J has 15 x so B has 33 x\nFinally T has 15 x, J has 20 x so B has 25 x.\n22. So T has 1/5th initially. 23. J won 5/60 = 1/12\n24. Let distance be = x metre A runs = x metre\nB runs = ( x – 20) metres. B can beat C by 10 metres\nC runs = ( x – 10) metres A can beat by C 28 metres\nC runs = ( x – 28) metres B runs = x – 20\nC runs = ( )1020xxx−×− \n‘A’ can beat C by 28 metre ( )( ) 10 2028xxxx−−−=\n2230 200 28 xx x x−+ − = 30 200 28xx−=\n⇒ 30x – 28 x = 200 2x = 200 x = 100 metres.\n25. Let speed of B = a m/s\nSpeed of A = 5\n3a m/s\nLet x be the distance = 3 80\n5xx\naa×−=\n⇒ 3x = 5x – 400 ⇒ 2x = 400\n⇒ x = 200m"
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 20,
+      "question": "Four sisters Suvarna, Tara, Uma and Vibha are play -\ning a game such that the loser doubles the money\nof each of the other players from her share. They\nplayed four games and each sister lost one game in\nalphabetical order. At the end of fourth game, each\nsister had ` 32. How much money did Suvarna start\nwith?",
+      "options": [
+        [
+          "a",
+          "` 60"
+        ],
+        [
+          "b",
+          "` 34"
+        ],
+        [
+          "c",
+          "` 66"
+        ],
+        [
+          "d",
+          "` 28\n[SSC—CGL (Tier I) Exam, 2012]"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 23,
+      "question": "What fraction of the total money did J win/lose?\n[SNAP, 2012]",
+      "options": [
+        [
+          "a",
+          "Won 1/12 () Lost 1/6"
+        ],
+        [
+          "c",
+          "Lost 1/3"
+        ],
+        [
+          "d",
+          "Won 1/5"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 24,
+      "question": "In racing over a distance d at uniform speed, A can\nbeat B by 20 metres, B can beat C by 10 metres, and\nA can beat C by 28 metres. Then d, in metres, is\n[GBO Exam, 2012]",
+      "options": [
+        [
+          "a",
+          "50"
+        ],
+        [
+          "b",
+          "75"
+        ],
+        [
+          "c",
+          "100"
+        ],
+        [
+          "d",
+          "120"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 25,
+      "question": "A runs 12\n3times as fast as B. If A gives B a start of\n80m, how far must the winning post from the start -\ning point be so that A and B might reach it at the\nsame time? [CDS Exam, 2016]",
+      "options": [
+        [
+          "a",
+          "200m"
+        ],
+        [
+          "b",
+          "300m"
+        ],
+        [
+          "c",
+          "270m"
+        ],
+        [
+          "d",
+          "160m\n  ANSWERS"
+        ]
+      ],
+      "answer": "a"
+    }
+  ],
+  "total_examples_parsed": 8,
+  "total_questions_parsed": 4,
+  "total_answered": 4
+}

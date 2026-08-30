@@ -1,0 +1,3230 @@
+{
+  "num": 3,
+  "title": "Decimal Fractions",
+  "section": "Arithmetical Ability",
+  "theory": "3 Decimal Fractions\n69IMPORTANT FACTS AND FORMULAE\nI. Decimal Fractions: Fractions in which denominators are powers of 10 are known as decimal fractions.\nThus, 1\n10 = 1 tenth = .1; 1\n100 = 1 hundredth = .01;\n100 = 99 hundredths = .99; 7\n1000 = 7 thousandths = .007, etc.\nII. Conversion of a Decimal into Vulgar Fraction: Put 1 in the denominator under the decimal point and\nannex with it as many zeros as is the number of digits after the decimal point. Now, remove the decimal\npoint and reduce the fraction to its lowest terms.\nThus, 0.25 = 25\n100 = 1\n4; 2.008 = 2008 251.1000 125=\nIII. 1. Annexing zeros to the extreme right of a decimal fraction does not change its value.\nThus, 0.8 = 0.80 = 0.800, etc.\n2. If numerator and denominator of a fraction contain the same number of decimal places, then we remove\nthe decimal sign.\nThus, 1.84 184 8 .365 365 5=; .2.99 299 13 .584 584 8= ==\nIV. Operations on Decimal Fractions:\n1. Addition and Subtraction of Decimal Fractions: The given numbers are so placed under each other\nthat the decimal points lie in one column. The numbers so arranged can now be added or subtracted\nin the usual way.\n2. Multiplication of a Decimal Fraction By a Power of 10: Shift the decimal point to the right by as\nmany places as is the power of 10.\nThus, 5.9632 × 100 = 596.32; 0.073 × 10000 = 0.0730 × 10000 = 730.\n3. Multiplication of Decimal Fractions: Multiply the given numbers considering them without the decimal\npoint. Now, in the product, the decimal point is marked off to obtain as many places of decimal as is\nthe sum of the number of decimal places in the given numbers.\nSuppose we have to find the product (.2 × .02 × .002).\nNow, 2 × 2 × 2 = 8. Sum of decimal places = (1 + 2 + 3) = 6.\n∴ .2 × .02 × .002 = .000008.\n4. Dividing a Decimal Fraction By a Counting Number: Divide the given number without considering\nthe decimal point, by the given counting number. Now, in the quotient, put the decimal point to give\nas many places of decimal as there are in the dividend.\nSuppose we have to find the quotient (0.0204 ÷ 17). Now, 204 ÷ 17 = 12.\nDividend contains 4 places of decimal. So, 0.0204 ÷ 17 = 0.0012.\n5. Dividing a Decimal Fraction By a Decimal Fraction: Multiply both the dividend and the divisor by\na suitable power of 10 to make divisor a whole number. Now, proceed as above.\nThus, 0.00066 100 0.00066 0.066.006.0.11 0.11 100 11×= ==×\nV. Comparison of Fractions: Suppose some fractions are to be arranged in ascending or descending order\nof magnitude. Then, convert each one of the given fractions in the decimal form, and arrange them\naccordingly.\n70 QUANTITATIVE APTITUDE\nSuppose, we have to arrange the fractions 36 7, and57 9 in descending order.\nNow, 3\n5 = 0.6, 6\n7 = 0.857, 7\n9 = 0.777....\nSince 0.857 > 0.777 .... > 0.6, so 673.795>>\nVI. Recurring Decimal: If in a decimal fraction, a figure or a set of figures is repeated continuously, then\nsuch a number is called a recurring decimal.\nIn a recurring decimal, if a single figure is repeated, then it is expressed by putting a dot on it. If a set\nof figures is repeated, it is expressed by putting a bar on the set.\n1 22Thus, 0.333..... 0.3; 3.142857142857..... 3. 142857.37= == =\nPure Recurring Decimal: A decimal fraction in which all the figures after the decimal point are repeated,\nis called a pure recurring decimal.\nConverting a Pure Recurring Decimal into Vulgar Fraction: Write the repeated figures only once in the\nnumerator and take as many nines in the denominator as is the number of repeating figures.\n5 53 67Thus, 0.5 ; 0.53 ; 0.067 ; etc.9 99 999== =\nMixed Recurring Decimal: A decimal fraction in which some figures do not repeat and some of them are\nrepeated, is called a mixed recurring decimal.\ne.g., 0.17333 ..... 0.173. =\nConverting a Mixed Recurring Decimal into Vulgar Fraction: In the numerator, take the difference between\nthe number formed by all the digits after decimal point (taking repeated digits only once) and that formed\nby the digits which are not repeated. In the denominator, take the number formed by as many nines as\nthere are repeating digits followed by as many zeros as is the number of non-repeating digits.\n16 1 2273 22 15 1 2251Thus, 0.16 ; 0.2273 .90 90 6 9900 9900−−= == = =\nVII. Some Basic Formulae:\n1. (a + b) (a – b) = (a2 – b2) 2. (a + b)2 = (a2 + b2 + 2ab)\n3. (a – b)2 = (a2 + b2 – 2ab)\n4. (a + b + c)2 = a2 + b2 + c2 + 2 (ab + bc + ca)\n5. (a3 + b3) = (a + b) (a2 – ab + b2) 6. (a3 – b3) = (a – b) (a2 + ab + b2)\n7. (a3 + b3 + c3 – 3abc) = (a + b + c) (a2 + b2 + c2 – ab – bc – ac)\n8. When a + b + c = 0, then a3 + b3 + c3 = 3abc.",
+  "formulas": [
+    "10 = 1 tenth = .1; 1",
+    "100 = 1 hundredth = .01;",
+    "100 = 99 hundredths = .99; 7",
+    "1000 = 7 thousandths = .007, etc.",
+    "Thus, 0.25 = 25",
+    "Thus, 0.8 = 0.80 = 0.800, etc.",
+    "Thus, 1.84 184 8 .365 365 5=; .2.99 299 13 .584 584 8= ==",
+    "Thus, 5.9632 × 100 = 596.32; 0.073 × 10000 = 0.0730 × 10000 = 730.",
+    "Now, 2 × 2 × 2 = 8. Sum of decimal places = (1 + 2 + 3) = 6.",
+    "Suppose we have to find the quotient (0.0204 ÷ 17). Now, 204 ÷ 17 = 12.",
+    "Dividend contains 4 places of decimal. So, 0.0204 ÷ 17 = 0.0012.",
+    "Thus, 0.00066 100 0.00066 0.066.006.0.11 0.11 100 11×= ==×",
+    "1 22Thus, 0.333..... 0.3; 3.142857142857..... 3. 142857.37= == =",
+    "5 53 67Thus, 0.5 ; 0.53 ; 0.067 ; etc.9 99 999== =",
+    "e.g., 0.17333 ..... 0.173. =",
+    "16 1 2273 22 15 1 2251Thus, 0.16 ; 0.2273 .90 90 6 9900 9900−−= == = =",
+    "1. (a + b) (a – b) = (a2 – b2) 2. (a + b)2 = (a2 + b2 + 2ab)",
+    "3. (a – b)2 = (a2 + b2 – 2ab)",
+    "4. (a + b + c)2 = a2 + b2 + c2 + 2 (ab + bc + ca)",
+    "5. (a3 + b3) = (a + b) (a2 – ab + b2) 6. (a3 – b3) = (a – b) (a2 + ab + b2)",
+    "7. (a3 + b3 + c3 – 3abc) = (a + b + c) (a2 + b2 + c2 – ab – bc – ac)",
+    "8. When a + b + c = 0, then a3 + b3 + c3 = 3abc."
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Convert the following into vulgar fractions:\n(i) 0.75 (ii) 3.004 (iii) .0056",
+      "solution": "(i) ==75 30.75 .100 4 (ii) 3004 7513.004 .1000 250== (iii) 56 7.0056 .10000 1250=="
+    },
+    {
+      "num": 2,
+      "question": "Arrange the fractions 5 7 13 16 3, , , and8 12 16 29 4 in ascending order of magnitude.",
+      "solution": "Converting each of the given fractions into decimal form, we get:\n5 7 13 16 30.625, 0.5833, 0.8125, 0.5517 and 0.75.8 12 16 29 4== = = =\nNow, 0.5517 < 0.5833 < 0.625 < 0.75 < 0.8125.\n∴ 16 7 5 3 13.29 12 8 4 16< <<<"
+    },
+    {
+      "num": 3,
+      "question": "Arrange the fractions 348 9, , and5 7 9 11 in their descending order.",
+      "solution": ", 0.818.34 8 9Clearly, 0.6, 0.571, 0.885 7 9 11= == =\nNow, 0.88 > 0.818 > 0.6 > 0.571.\n∴ 8 9 34.91 157> >>"
+    },
+    {
+      "num": 4,
+      "question": "Evaluate: (i) 11.11 + 111.1 + 1111.11 (Bank Recruitment, 2009)\n(ii) 6202.5 + 620.25 + 62.025 + 6.2025 + 0.62025\n(iii) 5.064 + 3.98 + .7036 + 7.6 + .3 + 2\n(i) 11.11 (ii)6202.5 (iii) 5.064\n111.10 620.25 3.98\n+ 1111.11 62.025 0.7036\n1233.32 6.2025 7.6\n+ 0.62025 0.3\n6891.59775 +2.0\n19.6476",
+      "solution": ""
+    },
+    {
+      "num": 5,
+      "question": "Evaluate: (i) 31.004 – 17.2386 (ii) 13 – 5.1967\n( i) 31.0040 (ii) 13.0000\n–17.2386 – 5.1967\n13.7654 7.8033",
+      "solution": ""
+    },
+    {
+      "num": 6,
+      "question": "Evaluate: (i) 515.15 – 15.51 – 1.51 – 5.11 – 1.11 (Bank P.O., 2009)\n(ii) 43.231 – 12.779 – 6.542 – 0.669 (Bank P.O., 2008)",
+      "solution": "(i) Given expression = 515.15 – (15.51 + 1.51 + 5.11 + 1.11) = 515.15 – 23.24 = 491.91.\n1 5.5 1 5 1 5.1 5\n1.5 1 – 2 3.2 4\n5.1 1 4 9 1.9 1\n+ 1.1 1\n2 3.2 4\n( ii) Given expression = 43.231 – (12.779 + 6.542 + 0.669) = 43.231 – 19.990 = 23.241.\n1 2 . 7 7 9 4 3 . 2 3 1\n6 . 5 4 2 – 1 9 . 9 9 0\n+ 0 . 6 6 9 2 3 .2 4 1\n1 9 . 9 9 0"
+    },
+    {
+      "num": 7,
+      "question": "What value will replace the question mark in the following equations?\n(i) 5172.49 + 378.352 +? = 9318.678\n(ii) ? – 7328.96 = 5169.38",
+      "solution": "(i) Let 5172.49 + 378.352 + x = 9318.678.\nThen, x = 9318.678 – (5172.49 + 378.352) = 9318.678 – 5550.842 = 3767.836.\n( ii) Let x – 7328.96 = 5169.38. Then, x = 5169.38 + 7328.96 = 12498.34."
+    },
+    {
+      "num": 8,
+      "question": "Find the products: (i) 6.3204 × 100 (ii) .069 × 10000",
+      "solution": "(i) 6.3204 × 100 = 632.04. (ii) .069 × 10000 = .0690 × 10000 = 690."
+    },
+    {
+      "num": 9,
+      "question": "Find the products: (Bank P.O., 2008)\n(i) 2.1693 × 1.4\n(ii) .4 × .04 × .004 × 40\n(iii) 6.66 × 66.6 × 66",
+      "solution": "(i) 21693 × 14 = 303702. Sum of decimal places = (4 + 1) = 5.\n∴ 2.1693 × 1.4 = 3.03702.\n( ii) 4 × 4 × 4 × 40 = 2560. Sum of decimal places = (1 + 2 + 3) = 6.\n∴ .4 × .04 × .004 × 40 = .002560.\n( iii) 666 × 666 × 66 = 29274696. Sum of decimal places = (2 + 1) = 3.\n∴ 6.66 × 66.6 × 66 = 29274.696.Sol.\nSol.\n72 QUANTITATIVE APTITUDE"
+    },
+    {
+      "num": 10,
+      "question": "Given that 268 × 74 = 19832 , find the value of 2.68 × .74.",
+      "solution": "Sum of decimal places = (2 + 2) = 4.\n∴ 2.68 × .74 = 1.9832."
+    },
+    {
+      "num": 11,
+      "question": "Find the quotient:\n(i) 0.63 ÷ 9 ( ii) 0.0204 ÷ 17 ( iii) 3.1603 ÷ 13",
+      "solution": "(i) 63 ÷ 9 = 7. Dividend contains 2 places of decimal.\n∴ 0.63 ÷ 9 = .07.\n( ii) 204 ÷ 17 = 12. Dividend contains 4 places of decimal.\n∴ 0.0204 ÷ 17 = .0012.\n( iii) 31603 ÷ 13 = 2431. Dividend contains 4 places of decimal.\n∴ 3.1603 ÷ 13 = .2431."
+    },
+    {
+      "num": 12,
+      "question": "Evaluate:\n(i) 35 ÷ .07 (ii) 2.5 ÷ 0.0005 (iii) 136.09 ÷ 43.9",
+      "solution": "(i) 35 100 35 3500500..07 .07 100 7×= ==×\n( ii) 2.5 10000 2.5 250005000.0.0005 0.0005 10000 5×= ==×\n( iii) 136.09 10 136.09 1360.93.1.43.9 43.9 10 439×= ==×"
+    },
+    {
+      "num": 13,
+      "question": "What value will come in place of question mark in the following equations ?\n(i) 0.006 ÷? = 0.6 (ii)? ÷ .025 = 80",
+      "solution": "(i) 0.006 10 0.006 0.006 0.06Let 0.6. Then, 0.01.0.6 0.6 10 6xx×= = = ==×\n( ii) Let .025x = 80. Then, x = 80 × .025 = 2."
+    },
+    {
+      "num": 14,
+      "question": "If 1= .2689,3.718 then find the value of 1..0003718",
+      "solution": "1 10000 110000 10000 .2689 2689..0003718 3.718 3.718= = × = ×= "
+    },
+    {
+      "num": 15,
+      "question": "Evaluate:\n(i) 0.5 × 5.6 ÷ 0.5 × 12 (Bank Recruitment, 2010)\n(ii) 25 × 3.25 + 50.4 ÷ 24 (Bank P.O., 2010)\n(iii) 0.01 × 0.1 – 0.001 ÷ 10 + 0.01 (Bank P.O., 2009)\n(iv) 12.28 × 1.5 – 36 ÷ 2.4 (Bank P.O., 2009)",
+      "solution": "(i) Given expression = 0.5 × 5.6\n0.5 × 12 = 5 56 12\n50×× = 3360\n50 = 67.2.\n( ii) Given expression = 25 × 3.25 + 50.4\n24 = 81.25 + 2.1 = 83.35.\n( iii) Given expression = 0.001 – 0.001\n10 + 0.01 = 0.001 – 0.0001 + 0.01. = 0.011 – 0.0001 = 0.0109.\n( iv) Given expression = 12.28 × 1.5 – 36\n2.4 = 18.42 – 15 = 3.42."
+    },
+    {
+      "num": 16,
+      "question": "The product of two numbers is 0.008 and one is 1\n5 of the other. Find the numbers. (R.R.B., 2009)",
+      "solution": "Let the numbers be x and 5x. Then,\nx × 5x = 0.008 ⇒ 2\n5x = 0.008 ⇒ x2 = 0.008 × 5 = 0.04 ⇒ x = 0.04 = 0.2.\n∴ Greater number = 0.2. Smaller number = 0.2\n5 = 0.04.\nHence, the required numbers are 0.2 and 0.04."
+    },
+    {
+      "num": 17,
+      "question": "Express as vulgar fractions: (S.S.C., 2010)\n(i) 0.37 (ii) 0.053 (iii) 0.001 (iv) 3.142857",
+      "solution": "(i) 370.3799=. (ii) 530.053999=. ( iii) 10.001999=. ( iv) 142857 1428573.142857 3 0.142857 3 3 .999999 999999=+ =+ ="
+    },
+    {
+      "num": 18,
+      "question": "Express as vulgar fractions:\n(i) 0.17 (ii) 0.1254 (iii) 2.536",
+      "solution": "(i) 0.17 = 17 – 1\n90 = 16\n90 = 8\n45. ( ii) 1254 – 12 1242 690.1254 .9900 9900 550= ==\n( iii) =+ =+ =+536 – 53 4832.536 2 0.536 2 2900 900= 161 1612 2.300 300+="
+    },
+    {
+      "num": 19,
+      "question": "If b\na = 0.25, then what is the value of 2a – b 2+2a +b 9? (R.R.B., 2005)",
+      "solution": "2–2– 2 2\n29 92b\nab a\nb ab\na+= +++ [Dividing numerator and denominator by a]\n= 2 – 0.25 2 1.75 2 7 2 91.2 0.25 9 2.25 9 9 9 9+= +=+==+"
+    },
+    {
+      "num": 20,
+      "question": "Find the value of (1.99)2. (Campus Recruitment, 2009)",
+      "solution": "(1.99)2 = (2 – 0.01)2 = 22 + (0.01)2 – 2 × 2 × 0.01 = 4 + 0.0001 – 0.04 = 3.9601."
+    },
+    {
+      "num": 21,
+      "question": "Simplify: 0.009 ×0.036 ×0.016 ×0.08\n0.002×0.0008 ×0.0002 (S.S.C., 2010)",
+      "solution": "Since the sum of the decimal places in the numerator and denominator is the same, we have:\nGiven expression = 9 36 16 8\n282×××\n×× = 1296 = 36."
+    },
+    {
+      "num": 22,
+      "question": "Simplify: 22(0.35) – (0.03).0.19 (R.R.B., 2006)",
+      "solution": "Given expression = (0.35 0.03)(0.35 – 0.03)\n0.19+ = 0.38 0.32\n0.19× = 2 × 0.32 = 0.64."
+    },
+    {
+      "num": 23,
+      "question": "Find the value of .0.21×0.21×0.21+0.021×0.021×0.021\n0.63×0.63×0.63 +0.063×0.063×0.063 (S.S.C., 2006)",
+      "solution": "Let a = 0.21 and b = 0.021. Then,\nGiven expression = 33 33\n3 3 33(3 ) (3 ) 27 27ab ab\nab ab++=\n++ = 33\n331.27 27( )ab\nab+=\n+"
+    },
+    {
+      "num": 24,
+      "question": "Simplify:\n(i) 2.75 × 2.75 × 2.75 – 2.25 × 2.25 × 2.25\n2.75 × 2.75 + 2.75 × 2.25 + 2.25 × 2.25 (C.P.O., 2007)\n(ii) 0.0347 ×0.0347 ×0.0347 +0.9653×0.9653×0.9653\n0.0347 ×0.0347 – 0.0347 ×0.9653 +0.9653×0.9653 (S.S.C., 2007)\n74 QUANTITATIVE APTITUDE",
+      "solution": "(i) Given expression = 33\n22–ab\na ab b\n++, where a = 2.75, b = 2.25\n= (a – b) = (2.75 – 2.25) = 0.5.\n( ii) Given expression = 33\n22–ab\na ab b ++ , where a = 0.0347, b = 0.9653\n= (a + b) = (0.0347 + 0.9653) = 1."
+    },
+    {
+      "num": 25,
+      "question": "Find the value of: 22 2\n22 2(0.01) +(0.22) +(0.333).\n(0.001) +(0.022) +(0.0333)",
+      "solution": "Given expression = 222\n10 10 10abc\nabc++\n++ , where a = 0.01, b = 0.022, c = 0.0333 = 222\n222100 ( )100.\n()abc\nabc++=\n++"
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "The value of 42\n10000 in decimal fraction is\n(L.I.C.A.D.O., 2008)",
+      "options": [
+        [
+          "a",
+          ".0042"
+        ],
+        [
+          "b",
+          ".00042"
+        ],
+        [
+          "c",
+          ".0420"
+        ],
+        [
+          "d",
+          "42000"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 2,
+      "question": "The fraction 10127\n100000 in decimal form is",
+      "options": [
+        [
+          "a",
+          ".01027"
+        ],
+        [
+          "b",
+          ".10127"
+        ],
+        [
+          "c",
+          "101.00027"
+        ],
+        [
+          "d",
+          "101.000027"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 3,
+      "question": "When .36 is written in simplest fractional form, the\nsum of the numerator and the denominator is",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "34"
+        ],
+        [
+          "c",
+          "114"
+        ],
+        [
+          "d",
+          "135"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 4,
+      "question": "The place value of 9 in 0.06945 is (L.I.C.A.D.O., 2008)",
+      "options": [
+        [
+          "a",
+          "9"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "9\n100"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 5,
+      "question": "What decimal of an hour is a second?",
+      "options": [
+        [
+          "a",
+          ".0025"
+        ],
+        [
+          "b",
+          ".0256"
+        ],
+        [
+          "c",
+          ".00027"
+        ],
+        [
+          "d",
+          ".000126\n 6.  75If 47.2506 = 4A + 2C 6E,BD+ ++ then the value \nof 5A + 3B + 6C + D + 3E is"
+        ],
+        [
+          "a",
+          "53.6003"
+        ],
+        [
+          "b",
+          "53.6031"
+        ],
+        [
+          "c",
+          "153.6003"
+        ],
+        [
+          "d",
+          "213.0003"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 7,
+      "question": "Express 1999\n2111 in decimal. (R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "0.893"
+        ],
+        [
+          "b",
+          "0.904"
+        ],
+        [
+          "c",
+          "0.946"
+        ],
+        [
+          "d",
+          "0.986 8.  How many times is 0.1 greater than 0.01?"
+        ],
+        [
+          "a",
+          "1\ttime"
+        ],
+        [
+          "b",
+          "10\ttimes"
+        ],
+        [
+          "c",
+          "100\ttimes"
+        ],
+        [
+          "d",
+          "1000\ttimes"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 9,
+      "question": "Out of the fractions 3456 7,, ,,,7 11 9 13 12 which is the\nsecond largest? (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "3\n7"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5\n9"
+        ],
+        [
+          "d",
+          "6"
+        ],
+        [
+          "e",
+          "7"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 10,
+      "question": "Which of the following has fractions in ascending\norder?",
+      "options": [
+        [
+          "a",
+          "237 9 8,,, ,3 5 9 11 9"
+        ],
+        [
+          "b",
+          "32 9 78,, ,,5 3 11 9 9"
+        ],
+        [
+          "c",
+          "327 9 8,,, ,5 3 9 11 9"
+        ],
+        [
+          "d",
+          "8 9 723, ,,,9 11 9 3 5"
+        ],
+        [
+          "e",
+          "8 9 732, ,,,9 11 9 5 3"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 11,
+      "question": "Which of the following are in descending order of\ntheir values?",
+      "options": [
+        [
+          "a",
+          "5 7 8 11,,,9 11 15 17"
+        ],
+        [
+          "b",
+          "5 8 11 7,,,9 15 17 11"
+        ],
+        [
+          "c",
+          "11 7 8 5,,,17 11 15 9"
+        ],
+        [
+          "d",
+          "11 7 5 8, ,,17 11 9 15"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 12,
+      "question": "What is the difference between the biggest and the\nsmallest fraction among 23,,3445and ?56(S.S.C., 2006)",
+      "options": [
+        [
+          "a",
+          "1\n6"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\n20"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 13,
+      "question": "The least among the following fractions is (S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "15\n16"
+        ],
+        [
+          "b",
+          "19"
+        ],
+        [
+          "c",
+          "2425"
+        ],
+        [
+          "d",
+          "3435"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 14,
+      "question": "Out of the fractions 9364 7, , , and ,31 17 23 11 25 which\nis the largest? (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "9\n31"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "6\n23"
+        ],
+        [
+          "d",
+          "4"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 15,
+      "question": "If the fractions 234 5 6, , , and5 8 9 13 11 are arranged in\nascending order of their values, which one will be\nthe fourth? (S.B.I.P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "49"
+        ],
+        [
+          "d",
+          "5"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 16,
+      "question": "Which part contains the fractions in ascending order?",
+      "options": [
+        [
+          "a",
+          "11 16 19,,14 19 21"
+        ],
+        [
+          "b",
+          "16 11 19,,19 14 21"
+        ],
+        [
+          "c",
+          "16 19 11,,19 21 14"
+        ],
+        [
+          "d",
+          "19 11 16,,21 14 19"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 17,
+      "question": "Which of the following fractions is the smallest?",
+      "options": [
+        [
+          "a",
+          "1316"
+        ],
+        [
+          "b",
+          "15"
+        ],
+        [
+          "c",
+          "17\n21"
+        ],
+        [
+          "d",
+          "7"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 18,
+      "question": "Which of the following fractions is greater than 3\nand less than 5\n6?",
+      "options": [
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "4\n5"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 19,
+      "question": "Which of the following fractions is less than 7\n8 and\ngreater than 1\n3?",
+      "options": [
+        [
+          "a",
+          "1\n4"
+        ],
+        [
+          "b",
+          "23"
+        ],
+        [
+          "c",
+          "11\n12"
+        ],
+        [
+          "d",
+          "17\n24 20. Which of the following numbers does not lie between \n47and ?5 13"
+        ],
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "23"
+        ],
+        [
+          "c",
+          "3\n4"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 21,
+      "question": "The arrangement of rational numbers 7 52,,10 8 3−\n−−\nin ascending order is",
+      "options": [
+        [
+          "a",
+          "7 25,,3 8 10−\n−−"
+        ],
+        [
+          "b",
+          "7 52,,8 10 3−\n−−"
+        ],
+        [
+          "c",
+          "7 52,,10 8 3−\n−−"
+        ],
+        [
+          "d",
+          "7 25,,10 3 8−\n−−"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 22,
+      "question": "Which of the following fractions lies between\n23and ?35 (C.P.O., 2006)",
+      "options": [
+        [
+          "a",
+          "25"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\n15"
+        ],
+        [
+          "d",
+          "31"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 23,
+      "question": "Which of the following fractions is less than 1?5\n(R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "8\n35"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "8\n39"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 24,
+      "question": "Which of the following fractions is nearest to 2?5\n(R.R.B., 2006)",
+      "options": [
+        [
+          "a",
+          "4\n5"
+        ],
+        [
+          "b",
+          "21"
+        ],
+        [
+          "c",
+          "20001\n50000"
+        ],
+        [
+          "d",
+          "200001\n500000"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 25,
+      "question": "The rational numbers lying between 1\n3 and 3\n4 are",
+      "options": [
+        [
+          "a",
+          "117 287,300 400"
+        ],
+        [
+          "b",
+          "95 301,300 400"
+        ],
+        [
+          "c",
+          "99 301,300 400"
+        ],
+        [
+          "d",
+          "97 299,300 500"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 26,
+      "question": "Three rational numbers between 1\n5 and 1\n6 are",
+      "options": [
+        [
+          "a",
+          "4 9 17,,25 50 100"
+        ],
+        [
+          "b",
+          "4 17 167,,25 100 1000"
+        ],
+        [
+          "c",
+          "4 9 167,,25 50 1000"
+        ],
+        [
+          "d",
+          "9 17 167,,50 100 1000\n76 QUANTITATIVE APTITUDE\n 27.\t0.3\t+\t3\t+\t3.33\t+\t3.3\t+\t3.03\t+\t333\t=?\t (NABARD, 2009)"
+        ],
+        [
+          "a",
+          "345.99"
+        ],
+        [
+          "b",
+          "355.96"
+        ],
+        [
+          "c",
+          "375.66"
+        ],
+        [
+          "d",
+          "375.93"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 28.\t636.66\t+\t366.36\t+\t363.33\t=?\t (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "1336.35"
+        ],
+        [
+          "b",
+          "1363.25"
+        ],
+        [
+          "c",
+          "1366.25"
+        ],
+        [
+          "d",
+          "1636.25"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 29.\t24.424\t+\t5.656\t+\t1.131\t+\t0.089\t=?\t (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "31.003"
+        ],
+        [
+          "b",
+          "31.3"
+        ],
+        [
+          "c",
+          "31.0003"
+        ],
+        [
+          "d",
+          "31.03"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 30.\t555.05\t+\t55.5\t+\t5.55\t+\t5\t+\t0.55\t=?\t (S.B.I.P.O., 2008)"
+        ],
+        [
+          "a",
+          "621.65"
+        ],
+        [
+          "b",
+          "634.85"
+        ],
+        [
+          "c",
+          "647.35"
+        ],
+        [
+          "d",
+          "655.75"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 31.\t4\t+\t4.44\t+\t0.4\t+\t44.04\t+\t444\t=?\t (Bank P.O., 2008)"
+        ],
+        [
+          "a",
+          "469.88"
+        ],
+        [
+          "b",
+          "487.66"
+        ],
+        [
+          "c",
+          "496.88"
+        ],
+        [
+          "d",
+          "497.24"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 32.\t999.99\t+\t99.99\t+\t9.99\t=?\t (Bank Recruitment, 2008)"
+        ],
+        [
+          "a",
+          "1019.89"
+        ],
+        [
+          "b",
+          "1099.88"
+        ],
+        [
+          "c",
+          "1108.99"
+        ],
+        [
+          "d",
+          "1109.99"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 33.\t10.0001\t+\t9.9999\t–\t8.9995\t=?\t (E.P.F.O.S.S.A., 2004)"
+        ],
+        [
+          "a",
+          "9.0005"
+        ],
+        [
+          "b",
+          "10.9995"
+        ],
+        [
+          "c",
+          "11.0001"
+        ],
+        [
+          "d",
+          "11.0005"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 34.  48.95 – 32.006 =?"
+        ],
+        [
+          "a",
+          "16.089"
+        ],
+        [
+          "b",
+          "16.35"
+        ],
+        [
+          "c",
+          "16.89"
+        ],
+        [
+          "d",
+          "16.944\n 35.  58.621 – 13.829 – 7.302 – 1.214 =? (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "31.254"
+        ],
+        [
+          "b",
+          "35.272"
+        ],
+        [
+          "c",
+          "36.276"
+        ],
+        [
+          "d",
+          "37.281"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 36.  341.42 – 53.74 =? – 62.86 (Bank Recruitment, 2010)"
+        ],
+        [
+          "a",
+          "260.44"
+        ],
+        [
+          "b",
+          "340.44"
+        ],
+        [
+          "c",
+          "350.54"
+        ],
+        [
+          "d",
+          "450.54"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 37.\t534.596\t+\t61.472\t–\t496.708\t=?\t+\t27.271\n(Bank P.O., 2010)"
+        ],
+        [
+          "a",
+          "62.069"
+        ],
+        [
+          "b",
+          "72.089"
+        ],
+        [
+          "c",
+          "126.631"
+        ],
+        [
+          "d",
+          "132.788"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 38.\t11.71\t–\t0.86\t+\t1.78\t–\t9.20\t=?\t (Bank Recruitment, 2010)"
+        ],
+        [
+          "a",
+          "2.43"
+        ],
+        [
+          "b",
+          "3.13"
+        ],
+        [
+          "c",
+          "3.43"
+        ],
+        [
+          "d",
+          "4.13"
+        ],
+        [
+          "e",
+          "None\tof\tthese 39.\t726.34\t+\t888.12\t–?\t=\t1001.88\t (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "602.64"
+        ],
+        [
+          "b",
+          "618.78"
+        ],
+        [
+          "c",
+          "621.58"
+        ],
+        [
+          "d",
+          "654.54"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 40.  832.58 – 242.31 = 779.84 –?"
+        ],
+        [
+          "a",
+          "179.57"
+        ],
+        [
+          "b",
+          "199.57"
+        ],
+        [
+          "c",
+          "295.05"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 41,
+      "question": "Which one of the following is wrong?",
+      "options": [
+        [
+          "a",
+          "9\n4\t+\t1.75\t=\t4"
+        ],
+        [
+          "b",
+          "92.2 45+="
+        ],
+        [
+          "c",
+          "62.8 45+="
+        ],
+        [
+          "d",
+          "31.5 42+="
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 42,
+      "question": "If x = 10 and y = 0.1, which of the following is the\ngreatest?",
+      "options": [
+        [
+          "a",
+          "x2\t+\ty2"
+        ],
+        [
+          "b",
+          "x2 – y2"
+        ],
+        [
+          "c",
+          "x2 y2"
+        ],
+        [
+          "d",
+          "2\n2x\ny"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 43,
+      "question": "Which of the following is closest to zero?\n(M.C.A., 2005)",
+      "options": [
+        [
+          "a",
+          "(0.09)2"
+        ],
+        [
+          "b",
+          "0.09"
+        ],
+        [
+          "c",
+          "(1\t–\t0.9)2"
+        ],
+        [
+          "d",
+          "1\t–\t(0.9)2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 44,
+      "question": "One hundredth of centimetre when written in\nfractions of kilometres, is equal to (M.C.A., 2005)",
+      "options": [
+        [
+          "a",
+          "0.0000001"
+        ],
+        [
+          "b",
+          "0.000001"
+        ],
+        [
+          "c",
+          "0.0001"
+        ],
+        [
+          "d",
+          "0.001"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 45,
+      "question": "What will come in place of question mark in the\nfollowing equation?\n54.(?)3 + 543 + 5.43 = 603.26",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 46,
+      "question": "Which of the following is equal to 3.14 × 106?\n(Hotel Management, 2003)",
+      "options": [
+        [
+          "a",
+          "314"
+        ],
+        [
+          "b",
+          "3140"
+        ],
+        [
+          "c",
+          "3140000"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 47,
+      "question": "The number 518,000,000 when expressed in scientific\nnotation, equals",
+      "options": [
+        [
+          "a",
+          "51.8\t×\t106"
+        ],
+        [
+          "b",
+          "51.8\t×\t107"
+        ],
+        [
+          "c",
+          "5.18\t×\t108"
+        ],
+        [
+          "d",
+          "5.18\t×\t109\n 48.\t0.000006723\t when\texpressed\t in\tscientific\tnotation,\t\nis"
+        ],
+        [
+          "a",
+          "6723\t×\t10–5"
+        ],
+        [
+          "b",
+          "67.23\t×\t10–7"
+        ],
+        [
+          "c",
+          "6.723\t×\t10–6"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 49,
+      "question": "If 1.125 × 10k = 0.001125, then the value of k is:",
+      "options": [
+        [
+          "a",
+          "–\t4"
+        ],
+        [
+          "b",
+          "–\t3"
+        ],
+        [
+          "c",
+          "–\t2"
+        ],
+        [
+          "d",
+          "–\t1"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 50,
+      "question": "(0.1 × 0.01 × 0.001 × 107) is equal to (S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "1\n10"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "100\n\n 51.  383 × 38 × 3.8 =? (Bank P.O., 2008)"
+        ],
+        [
+          "a",
+          "55305.2"
+        ],
+        [
+          "b",
+          "56305.4"
+        ],
+        [
+          "c",
+          "57305.6"
+        ],
+        [
+          "d",
+          "58305.8"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 52,
+      "question": "The product of 0.09 and 0.007 is (L.I.C.A.D.O., 2008)",
+      "options": [
+        [
+          "a",
+          "0.6300"
+        ],
+        [
+          "b",
+          "0.00063"
+        ],
+        [
+          "c",
+          "0.00630"
+        ],
+        [
+          "d",
+          "0.000063\n 53.  0.1 × 0.01 × 0.001 =? (M.C.A., 2005)"
+        ],
+        [
+          "a",
+          "0.0001"
+        ],
+        [
+          "b",
+          "0.00001"
+        ],
+        [
+          "c",
+          "0.000001"
+        ],
+        [
+          "d",
+          "0.0000001\n 54.  3 × 0.3 × 0.03 × 0.003 × 30 =?"
+        ],
+        [
+          "a",
+          "0.0000243"
+        ],
+        [
+          "b",
+          "0.000243"
+        ],
+        [
+          "c",
+          "0.00243"
+        ],
+        [
+          "d",
+          "0.0243\n 55.  14.4 × 16.5 × 8 =? (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "1908.0"
+        ],
+        [
+          "b",
+          "1900.8"
+        ],
+        [
+          "c",
+          "1912.4"
+        ],
+        [
+          "d",
+          "1924.8\n 56.  47.7 × 12.4 × 8.6 =? (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "5086.728"
+        ],
+        [
+          "b",
+          "5218.668"
+        ],
+        [
+          "c",
+          "5708.428"
+        ],
+        [
+          "d",
+          "6180.656"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 57. 32.4 × 11.5 × 8.5 =? (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "3149.5"
+        ],
+        [
+          "b",
+          "3129.1"
+        ],
+        [
+          "c",
+          "3167.1"
+        ],
+        [
+          "d",
+          "3162.5"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 58. 0.04 × 0.0162 is equal to"
+        ],
+        [
+          "a",
+          "6.48\t×\t10–3"
+        ],
+        [
+          "b",
+          "6.48\t×\t10–4"
+        ],
+        [
+          "c",
+          "6.48\t×\t10–5"
+        ],
+        [
+          "d",
+          "6.48\t×\t10–6"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 59,
+      "question": "How many digits will be there to the right of the\ndecimal point in the product of 95.75 and .02554?",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "6"
+        ],
+        [
+          "c",
+          "7"
+        ],
+        [
+          "d",
+          "None\tof\tthese\n 60. \n23.00625 of5 when expressed as a vulgar fraction, \nequals"
+        ],
+        [
+          "a",
+          "23\n80"
+        ],
+        [
+          "b",
+          "23"
+        ],
+        [
+          "c",
+          "23\n8000"
+        ],
+        [
+          "d",
+          "125"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 61,
+      "question": "Which is the closest approximation to the following\nproduct?\n0.3333 × 0.25 × 0.499 × 0.125 × 24",
+      "options": [
+        [
+          "a",
+          "1\n8"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "3\n8"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 62,
+      "question": "The number 0.0561 correct to two places of decimals\nis",
+      "options": [
+        [
+          "a",
+          "0.1"
+        ],
+        [
+          "b",
+          "0.06"
+        ],
+        [
+          "c",
+          "0.05"
+        ],
+        [
+          "d",
+          "0.056 63.\t(0.05\t×\t5\t–\t0.005\t×\t5)\tequals\t (S.S.C., 2005)"
+        ],
+        [
+          "a",
+          "0.0225"
+        ],
+        [
+          "b",
+          "0.225"
+        ],
+        [
+          "c",
+          "0.250"
+        ],
+        [
+          "d",
+          "0.275\n 64.\t19.99\t×\t9.9\t+\t99.9\t=?\t \t (NABARD, 2008)"
+        ],
+        [
+          "a",
+          "129.79"
+        ],
+        [
+          "b",
+          "297.801"
+        ],
+        [
+          "c",
+          "1009"
+        ],
+        [
+          "d",
+          "296.910"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 65.\t345\t+\t25\t×\t0.80\t–\t111\t=?\t (Bank P.O., 2008)"
+        ],
+        [
+          "a",
+          "254"
+        ],
+        [
+          "b",
+          "324"
+        ],
+        [
+          "c",
+          "666"
+        ],
+        [
+          "d",
+          "600"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 66.\t29.92\t×\t2.4\t+\t21.28\t×\t4.5\t=?\t (Bank P.O., 2009)"
+        ],
+        [
+          "a",
+          "167.568"
+        ],
+        [
+          "b",
+          "167.658"
+        ],
+        [
+          "c",
+          "176.568"
+        ],
+        [
+          "d",
+          "176.658"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 67. 4.4 × 5.8 × 11.5 – 141.27 =? (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "121.17"
+        ],
+        [
+          "b",
+          "147.51"
+        ],
+        [
+          "c",
+          "152.21"
+        ],
+        [
+          "d",
+          "187.95"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 68,
+      "question": "Consider the following quotients:\n1. 368.39 divided by 17 2. 170.50 divided by 62\n3. 875.65 divided by 83\nTheir correct sequence in decreasing order is:",
+      "options": [
+        [
+          "a",
+          "1,\t3,\t2"
+        ],
+        [
+          "b",
+          "2,\t1,\t3"
+        ],
+        [
+          "c",
+          "2,\t3,\t1"
+        ],
+        [
+          "d",
+          "3,\t1,\t2\n 69. 0.213 ÷ 0.00213 =?"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "100"
+        ],
+        [
+          "d",
+          "None\tof\tthese\n 70. 25.025\n0.025 is equal to (R.R.B., 2004)"
+        ],
+        [
+          "a",
+          "1.01"
+        ],
+        [
+          "b",
+          "10.1"
+        ],
+        [
+          "c",
+          "101"
+        ],
+        [
+          "d",
+          "1001\n 71. 4.036 divided by 0.04 gives  (Hotel Management, 2003)"
+        ],
+        [
+          "a",
+          "1.009"
+        ],
+        [
+          "b",
+          "10.09"
+        ],
+        [
+          "c",
+          "100.9"
+        ],
+        [
+          "d",
+          "None\tof\tthese\n 72. 1\n0.04 is equal to"
+        ],
+        [
+          "a",
+          "1\n40"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "2.5"
+        ],
+        [
+          "d",
+          "25"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 73,
+      "question": "(833.25 – 384.45) ÷ 24 =? (Bank P.O., 2010)",
+      "options": [
+        [
+          "a",
+          "1.87"
+        ],
+        [
+          "b",
+          "2.01"
+        ],
+        [
+          "c",
+          "18.7"
+        ],
+        [
+          "d",
+          "20.1"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 74.  6425 ÷ 125 × 8 =? (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "41.12"
+        ],
+        [
+          "b",
+          "64.25"
+        ],
+        [
+          "c",
+          "411.2"
+        ],
+        [
+          "d",
+          "421.25"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n78 QUANTITATIVE APTITUDE\n 75. 7777 ÷ 77 ÷ 5 =? (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "15.2"
+        ],
+        [
+          "b",
+          "18.5"
+        ],
+        [
+          "c",
+          "22.4"
+        ],
+        [
+          "d",
+          "50.5"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 76,
+      "question": "(0.75 × 4.4 × 2.4) ÷ 0.6 =? (Bank Recruitment, 2009)",
+      "options": [
+        [
+          "a",
+          "4.752"
+        ],
+        [
+          "b",
+          "12"
+        ],
+        [
+          "c",
+          "13.2"
+        ],
+        [
+          "d",
+          "15.84"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 77. 30.05 0.25?0.25 0.05+= "
+        ],
+        [
+          "a",
+          "139.4"
+        ],
+        [
+          "b",
+          "140"
+        ],
+        [
+          "c",
+          "140.6"
+        ],
+        [
+          "d",
+          "143.9"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 78,
+      "question": "The value of 0.0396 ÷ 2.51 correct to 2 significant\nfigures is",
+      "options": [
+        [
+          "a",
+          "0.015"
+        ],
+        [
+          "b",
+          "0.0157"
+        ],
+        [
+          "c",
+          "0.016"
+        ],
+        [
+          "d",
+          "0.017\n 79.\t3927\t+\t5526\t÷ 12.5 =? (L.I.C.A.D.O., 2007)"
+        ],
+        [
+          "a",
+          "750.24"
+        ],
+        [
+          "b",
+          "756.24"
+        ],
+        [
+          "c",
+          "4369.08"
+        ],
+        [
+          "d",
+          "4369.24"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 80,
+      "question": "(11.6 ÷ 0.8) (13.5 ÷ 2) =? (R.R.B., 2008)",
+      "options": [
+        [
+          "a",
+          "98"
+        ],
+        [
+          "b",
+          "99"
+        ],
+        [
+          "c",
+          "100"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 81,
+      "question": "(0.05 × 6.25) ÷ 2.5 =? (Bank P.O., 2008)",
+      "options": [
+        [
+          "a",
+          "0.95"
+        ],
+        [
+          "b",
+          "0.105"
+        ],
+        [
+          "c",
+          "0.115"
+        ],
+        [
+          "d",
+          "1.25"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 82.\t0.5\t×\t0.5\t+\t0.5\t÷ 5 is equal to (L.I.C.A.D.O., 2008)"
+        ],
+        [
+          "a",
+          "0.15"
+        ],
+        [
+          "b",
+          "0.25"
+        ],
+        [
+          "c",
+          "0.35"
+        ],
+        [
+          "d",
+          "0.45\n 83. 400 ÷ 0.1 × 0.2 =?"
+        ],
+        [
+          "a",
+          "0.8"
+        ],
+        [
+          "b",
+          "8"
+        ],
+        [
+          "c",
+          "80"
+        ],
+        [
+          "d",
+          "8000"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 84. 5.5 – [6.5 – {3.5 ÷\t(6.5\t–\t5.5 – 2.5)}]\tis\tequal\tto"
+        ],
+        [
+          "a",
+          "–\t1"
+        ],
+        [
+          "b",
+          "0"
+        ],
+        [
+          "c",
+          "0.1"
+        ],
+        [
+          "d",
+          "1\n 85. .04 ×? = .000016"
+        ],
+        [
+          "a",
+          "0.0004"
+        ],
+        [
+          "b",
+          "0.04"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "None\tof\tthese\n 86. .009\n? = .01"
+        ],
+        [
+          "a",
+          ".0009"
+        ],
+        [
+          "b",
+          ".09"
+        ],
+        [
+          "c",
+          ".9"
+        ],
+        [
+          "d",
+          "9"
+        ]
+      ],
+      "answer": "e"
+    },
+    {
+      "num": 87,
+      "question": "If =144 14.4,0.144 x then the value of x is",
+      "options": [
+        [
+          "a",
+          "0.0144"
+        ],
+        [
+          "b",
+          "1.44"
+        ],
+        [
+          "c",
+          "14.4"
+        ],
+        [
+          "d",
+          "144 88. 40.04 ÷ 0.4 =? × 0.05"
+        ],
+        [
+          "a",
+          "20.02"
+        ],
+        [
+          "b",
+          "20.2"
+        ],
+        [
+          "c",
+          "200.2"
+        ],
+        [
+          "d",
+          "2002\n 89. 48 ÷ 75 × 84.5 ÷ 20 =? (Bank P.O., 2006)"
+        ],
+        [
+          "a",
+          "1.527"
+        ],
+        [
+          "b",
+          "1.834"
+        ],
+        [
+          "c",
+          "2.704"
+        ],
+        [
+          "d",
+          "2.914"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 90,
+      "question": "(5420 + 3312 +?) ÷ 600 = 25.93\n(Bank Recruitment, 2009)",
+      "options": [
+        [
+          "a",
+          "6286"
+        ],
+        [
+          "b",
+          "6584"
+        ],
+        [
+          "c",
+          "6826"
+        ],
+        [
+          "d",
+          "6830"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 91.\t[(?)2\t+\t(18)2] ÷ 125 = 3.56 (Bank Recruitment, 2009)"
+        ],
+        [
+          "a",
+          "11"
+        ],
+        [
+          "b",
+          "12"
+        ],
+        [
+          "c",
+          "14"
+        ],
+        [
+          "d",
+          "15"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 92. 786 ÷ 24 ×? = 6.55"
+        ],
+        [
+          "a",
+          "0.2"
+        ],
+        [
+          "b",
+          "0.4"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "5"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 93,
+      "question": "A maximum of how many pieces of 12.6 cm can be\ncut from a 857 cm long rod?",
+      "options": [
+        [
+          "a",
+          "58"
+        ],
+        [
+          "b",
+          "62"
+        ],
+        [
+          "c",
+          "64"
+        ],
+        [
+          "d",
+          "68"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 94,
+      "question": "Vishal donates blood thrice in 2 years – each time\n350 ml. How many litres of blood will he donate\nin 6 years? (Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "1.2"
+        ],
+        [
+          "b",
+          "3.15"
+        ],
+        [
+          "c",
+          "4.5"
+        ],
+        [
+          "d",
+          "6.3"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 95,
+      "question": "Terry consumes 1600 ml of milk everyday. How\nmany litres of milk will she consume in 4 weeks?\n(Bank Recruitment, 2010)",
+      "options": [
+        [
+          "a",
+          "41.6"
+        ],
+        [
+          "b",
+          "42.6"
+        ],
+        [
+          "c",
+          "43.4"
+        ],
+        [
+          "d",
+          "44.8"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 96,
+      "question": "A tailor has 37.5 metres of cloth and he has to make\n8 pieces out of a metre of cloth. How many pieces\ncan be make out of this cloth?",
+      "options": [
+        [
+          "a",
+          "320"
+        ],
+        [
+          "b",
+          "360"
+        ],
+        [
+          "c",
+          "400"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 97,
+      "question": "The price of commodity X increases by 40 paise\nevery year, while the price of commodity Y\nincreases by 15 paise every year. If in 2004, the\nprice of commodity X was ` 4.20 and that of Y\nwas ` 6.30, in which year commodity X will cost\n40 paise more than the commodity Y?",
+      "options": [
+        [
+          "a",
+          "2013"
+        ],
+        [
+          "b",
+          "2014"
+        ],
+        [
+          "c",
+          "2015"
+        ],
+        [
+          "d",
+          "2016"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 98,
+      "question": "A sum of ` 6.25 is made up of 80 coins which are\neither 10P or 5P. How many are there of each kind?\n(A.T.M.A., 2006)",
+      "options": [
+        [
+          "a",
+          "45,\t35"
+        ],
+        [
+          "b",
+          "40,\t40"
+        ],
+        [
+          "c",
+          "35,\t45"
+        ],
+        [
+          "d",
+          "25,\t55"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 99,
+      "question": "The number 0.121212 …… in the form p\nq is equal\nto (S.S.C., 2010)",
+      "options": [
+        [
+          "a",
+          "2\n11"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "2\n33"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 100,
+      "question": "The rational number for the recurring decimal\n0.125125 ….. is",
+      "options": [
+        [
+          "a",
+          "63\n487"
+        ],
+        [
+          "b",
+          "119"
+        ],
+        [
+          "c",
+          "125\n999"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 101,
+      "question": "When 0. 47 is converted into a fraction, the result is\n(Section Officers’, 2003)",
+      "options": [
+        [
+          "a",
+          "46\n90"
+        ],
+        [
+          "b",
+          "46"
+        ],
+        [
+          "c",
+          "47\n90"
+        ],
+        [
+          "d",
+          "47\n\n 102. 0.36 expressed in the form p\nq equals"
+        ],
+        [
+          "a",
+          "4\n11"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "35\n90"
+        ],
+        [
+          "d",
+          "35"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 103,
+      "question": "The least among the following is",
+      "options": [
+        [
+          "a",
+          "0.2"
+        ],
+        [
+          "b",
+          "1\t÷ 0.2"
+        ],
+        [
+          "c",
+          "0.2"
+        ],
+        [
+          "d",
+          "(0.2)2\n 104. 1.27 in the form p\nq is equal to (S.S.C., 2010)"
+        ],
+        [
+          "a",
+          "127\n100"
+        ],
+        [
+          "b",
+          "14"
+        ],
+        [
+          "c",
+          "73\n100"
+        ],
+        [
+          "d",
+          "11\n\n 105. 0.423 is equivalent to the fraction (C.P.O., 2005)"
+        ],
+        [
+          "a",
+          "94\n99"
+        ],
+        [
+          "b",
+          "49"
+        ],
+        [
+          "c",
+          "491\n990"
+        ],
+        [
+          "d",
+          "419\n990 106. Express 0.2956  in the form pq\t(vulgar\tfraction)\n(R.R.B., 2005)"
+        ],
+        [
+          "a",
+          "2956\n1000"
+        ],
+        [
+          "b",
+          "2956\n10000"
+        ],
+        [
+          "c",
+          "2927\n9900"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 108,
+      "question": "The value of 4.1 2 is",
+      "options": [
+        [
+          "a",
+          "11490"
+        ],
+        [
+          "b",
+          "11499"
+        ],
+        [
+          "c",
+          "371\n900"
+        ],
+        [
+          "d",
+          "None\tof\tthese\n 109. 2.8 768 is equal to (C.P.O., 2006)"
+        ],
+        [
+          "a",
+          "8782999"
+        ],
+        [
+          "b",
+          "9210"
+        ],
+        [
+          "c",
+          "2922333"
+        ],
+        [
+          "d",
+          "439424995"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 110,
+      "question": "The value of (0.2 + 0.3 + 0. 32) is (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "0.77"
+        ],
+        [
+          "b",
+          "0.82"
+        ],
+        [
+          "c",
+          "0.86"
+        ],
+        [
+          "d",
+          "0.87\n 111. 0.142857  ÷ 0.285714  is equal to (S.S.C., 2007)"
+        ],
+        [
+          "a",
+          "1\n2"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "10\n 112. 3.87 – 2. 59 =?"
+        ],
+        [
+          "a",
+          "1.20"
+        ],
+        [
+          "b",
+          "1.2"
+        ],
+        [
+          "c",
+          "1.27"
+        ],
+        [
+          "d",
+          "1.28"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 113,
+      "question": "The simplification of 3.36 – 2. 05 + 1.33 equals",
+      "options": [
+        [
+          "a",
+          "2.60"
+        ],
+        [
+          "b",
+          "2.64"
+        ],
+        [
+          "c",
+          "2.61"
+        ],
+        [
+          "d",
+          "2.64"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 114,
+      "question": "(0.09 × 7. 3) is equal to: (S.S.C., 2003)",
+      "options": [
+        [
+          "a",
+          ".6"
+        ],
+        [
+          "b",
+          ".657"
+        ],
+        [
+          "c",
+          ".67"
+        ],
+        [
+          "d",
+          ".657"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 115,
+      "question": "(0.34 67 + 0.1333) is equal to (Hotel Management, 2002)",
+      "options": [
+        [
+          "a",
+          "0.48"
+        ],
+        [
+          "b",
+          "0.48"
+        ],
+        [
+          "c",
+          "0.4801"
+        ],
+        [
+          "d",
+          "0.48"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 116,
+      "question": "(8.3 1 + 0.6 + 0.002) is equal to (S.S.C., 2005)",
+      "options": [
+        [
+          "a",
+          "8.912"
+        ],
+        [
+          "b",
+          "8.912"
+        ],
+        [
+          "c",
+          "8.979"
+        ],
+        [
+          "d",
+          "8.979"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 117,
+      "question": "The sum of 2.75 and 3.78 is",
+      "options": [
+        [
+          "a",
+          "1.03"
+        ],
+        [
+          "b",
+          "1.53"
+        ],
+        [
+          "c",
+          "4.53"
+        ],
+        [
+          "d",
+          "5.53\n80 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 118,
+      "question": "If 547.527\n0.0082 = x, then the value of 547527\n82 is",
+      "options": [
+        [
+          "a",
+          "10x"
+        ],
+        [
+          "b",
+          "10x"
+        ],
+        [
+          "c",
+          "100x"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 119,
+      "question": "If 2994 ÷ 14.5 = 172, then 29.94 ÷ 1.45 =?",
+      "options": [
+        [
+          "a",
+          "0.172"
+        ],
+        [
+          "b",
+          "1.72"
+        ],
+        [
+          "c",
+          "17.2"
+        ],
+        [
+          "d",
+          "172"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 120,
+      "question": "If 213 × 16 = 3408, then 1.6 × 21.3 is equal to",
+      "options": [
+        [
+          "a",
+          "0.3408"
+        ],
+        [
+          "b",
+          "3.408"
+        ],
+        [
+          "c",
+          "34.08"
+        ],
+        [
+          "d",
+          "340.8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 121,
+      "question": "If 1\n6.198 = 0.16134, then the value of 1\n0.0006198 is",
+      "options": [
+        [
+          "a",
+          "0.016134"
+        ],
+        [
+          "b",
+          "0.16134"
+        ],
+        [
+          "c",
+          "1613.4"
+        ],
+        [
+          "d",
+          "16134"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 122,
+      "question": "When 52416 is divided by 312, the quotient is 168.\nWhat will be the quotient when 52.416 is divided\nby 0.0168?",
+      "options": [
+        [
+          "a",
+          "3.12"
+        ],
+        [
+          "b",
+          "312"
+        ],
+        [
+          "c",
+          "3120"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 127,
+      "question": "If 13 + 23 + ..... + 93 = 2025, then the value of (0.11)3\n+ (0.22)3 + ..... + (0.99)3 is close to:",
+      "options": [
+        [
+          "a",
+          "0.2695"
+        ],
+        [
+          "b",
+          "0.3695"
+        ],
+        [
+          "c",
+          "2.695"
+        ],
+        [
+          "d",
+          "3.695"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 128,
+      "question": "The value of 11 1\n4 45 456++× ×× correct to 4 decimal\nplaces is",
+      "options": [
+        [
+          "a",
+          "0.3075"
+        ],
+        [
+          "b",
+          "0.3082"
+        ],
+        [
+          "c",
+          "0.3083"
+        ],
+        [
+          "d",
+          "0.3085 129. Find the value of the following expression upto four \nplaces of decimals.\n11 1 1112 124 1248 12481 6++ + +× ×× ××× ×××× "
+        ],
+        [
+          "a",
+          "1.6414"
+        ],
+        [
+          "b",
+          "1.6415"
+        ],
+        [
+          "c",
+          "1.6416"
+        ],
+        [
+          "d",
+          "1.6428"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 130,
+      "question": "The sum of the first 20 terms of the series\n+++×××111..... is56 67 78",
+      "options": [
+        [
+          "a",
+          "0.16"
+        ],
+        [
+          "b",
+          "1.6"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 131,
+      "question": "The last digit in the decimal representation of\n20001\n5 is (Hotel Management, 2010)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 132,
+      "question": "Which of the following is equal to 1?",
+      "options": [
+        [
+          "a",
+          "( )\n()2\n20.11\n1.1 0.1 ×"
+        ],
+        [
+          "b",
+          "()\n( )2\n2 21.1\n11 0.01×"
+        ],
+        [
+          "c",
+          "( )\n()( )2\n220.011\n1.1 0.01 ×"
+        ],
+        [
+          "d",
+          "( )2\n20.11\n11 0.01×"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 133,
+      "question": "The expression + + ++ + 3 5 7 17 19\n4 36 144 5184 8100 is\nequal to (A.A.O. Exam, 2010)",
+      "options": [
+        [
+          "a",
+          "0.9"
+        ],
+        [
+          "b",
+          "0.95"
+        ],
+        [
+          "c",
+          "0.99"
+        ],
+        [
+          "d",
+          "1.91"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 134,
+      "question": "If 1.5 x = 0.04 y, then the value of yx\nyx−\n+ is\n(N.M.A.T. 2006; M.B.A. 2007; S.S.C. 2010)",
+      "options": [
+        [
+          "a",
+          "730\n77"
+        ],
+        [
+          "b",
+          "73"
+        ],
+        [
+          "c",
+          "7.3\n77"
+        ],
+        [
+          "d",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 135,
+      "question": "The value of 1135.7 3 2113232  \n  −+ −+    ++     is",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "34.8"
+        ],
+        [
+          "c",
+          "36.6"
+        ],
+        [
+          "d",
+          "41.4"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 136,
+      "question": "( )( )( )\n( )( )( )0.1667 0.8333 0.3333\n0.2222 0.6667 0.1250 is approximately equal to",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "2.40"
+        ],
+        [
+          "c",
+          "2.43"
+        ],
+        [
+          "d",
+          "2.50\n\n 137. 3.5 1.4?0.7×= (L.I.C.A.D.O., 2007)"
+        ],
+        [
+          "a",
+          "0.7"
+        ],
+        [
+          "b",
+          "2.4"
+        ],
+        [
+          "c",
+          "3.5"
+        ],
+        [
+          "d",
+          "7.1"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 138. 1.6 3.2?0.08×= (Bank Recruitment, 2007)"
+        ],
+        [
+          "a",
+          "0.8"
+        ],
+        [
+          "b",
+          "6.4"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "64"
+        ],
+        [
+          "e",
+          "None\tof\tthese\n 139. 4.41 0.16\n2.1 1.6 0.21×\n××\tis\tsimplified\t to\t (S.S.C., 2010)"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "0.1"
+        ],
+        [
+          "c",
+          "0.01"
+        ],
+        [
+          "d",
+          "10\n 140. .625 .0729 28.9?.0081 .025 1.7××=××  (I.I.F.T. 2005)"
+        ],
+        [
+          "a",
+          "382.5"
+        ],
+        [
+          "b",
+          "3625"
+        ],
+        [
+          "c",
+          "3725"
+        ],
+        [
+          "d",
+          "3825"
+        ],
+        [
+          "e",
+          "None\tof\tthese"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 141,
+      "question": "The value of 3.6 0.48 2.50\n0.12 0.09 0.5××\n×× is",
+      "options": [
+        [
+          "a",
+          "80"
+        ],
+        [
+          "b",
+          "800"
+        ],
+        [
+          "c",
+          "8000"
+        ],
+        [
+          "d",
+          "80000\n 142. 0.0203 2.92?0.0073 14.5 0.7×=××"
+        ],
+        [
+          "a",
+          "0.8"
+        ],
+        [
+          "b",
+          "1.45"
+        ],
+        [
+          "c",
+          "2.40"
+        ],
+        [
+          "d",
+          "3.25\n 143. ××\n×3.157 4126 3.198The value of is closest to63.972 2835.121"
+        ],
+        [
+          "a",
+          "0.002"
+        ],
+        [
+          "b",
+          "0.02"
+        ],
+        [
+          "c",
+          "0.2"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 144,
+      "question": "The value of 489.1375 0.0483 1.956\n0.0873 92.581 99.749××\n×× is closet to",
+      "options": [
+        [
+          "a",
+          "0.006"
+        ],
+        [
+          "b",
+          "0.06"
+        ],
+        [
+          "c",
+          "0.6"
+        ],
+        [
+          "d",
+          "6\n 145. ××\n××241.6 0.3814 6.842The value of is close to0.4618 38.25 73.65"
+        ],
+        [
+          "a",
+          "0.2"
+        ],
+        [
+          "b",
+          "0.4"
+        ],
+        [
+          "c",
+          "0.6"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 146,
+      "question": "(0.2 × 0.2 + 0.01) (0.1 × 0.1 + 0.02)– 1 is equal to\n(Section Officers’, 2003)",
+      "options": [
+        [
+          "a",
+          "5\n3"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "41\n4"
+        ],
+        [
+          "d",
+          "41\n12 147. 5 1.6 2 1.4?1.3× −×="
+        ],
+        [
+          "a",
+          "0.4"
+        ],
+        [
+          "b",
+          "1.2"
+        ],
+        [
+          "c",
+          "1.4"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 148,
+      "question": "The value of (4.7 × 13.26 + 4.7 × 9.43 + 4.7 × 77.31)\nis: (IGNOU, 2003)",
+      "options": [
+        [
+          "a",
+          "0.47"
+        ],
+        [
+          "b",
+          "47"
+        ],
+        [
+          "c",
+          "470"
+        ],
+        [
+          "d",
+          "4700\n 149. 0.2 0.2 0.2 0.02Simplify : .0.044×+×"
+        ],
+        [
+          "a",
+          "0.004"
+        ],
+        [
+          "b",
+          "0.4"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "2\n 150.  ×+×\n×−× 8.6 5.3 8.6 4.7The value of is4.3 9.7 4.3 8.7"
+        ],
+        [
+          "a",
+          "3.3"
+        ],
+        [
+          "b",
+          "6.847"
+        ],
+        [
+          "c",
+          "13.9"
+        ],
+        [
+          "d",
+          "20\n 151.  ×+×\n× +× .896 .763 .896 .237The value of is.7 .064 .7 .936"
+        ],
+        [
+          "a",
+          ".976"
+        ],
+        [
+          "b",
+          "9.76"
+        ],
+        [
+          "c",
+          "1.28"
+        ],
+        [
+          "d",
+          "12.8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 152,
+      "question": "The value of (1.25)3 – 2.25 (1.25)2 + 3.75 (0.75)2 –\n(0.75)3 is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\n4"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "d"
+    }
+  ],
+  "total_examples_parsed": 25,
+  "total_questions_parsed": 104,
+  "total_answered": 104
+}

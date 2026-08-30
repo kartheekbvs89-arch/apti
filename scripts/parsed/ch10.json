@@ -1,0 +1,2108 @@
+{
+  "num": 10,
+  "title": "Logarithms",
+  "section": "Arithmetical Ability",
+  "theory": "10 Logarithms\n297IMPORTANT FACTS AND FORMULAE\nI. Logarithm : If a is a positive real number, other than 1 and am = x, then we write : m = loga x and we say\nthat the value of log x to the base a is m.\nExample:\n( i) 103 = 1000 ⇒ log10 1000 = 3 (ii) 34 = 81 ⇒ log3 81 = 4\n( ii) 3128−= ⇒ 21log 38=− ( iv) (.1)2 = .01 ⇒ log(.1) ·01 = 2\nII. Properties of Logarithms :\n1. loga (xy) = loga x + loga y 2. log log – loga aaxxyy=\n3. logx x = 1 4. loga 1 = 0\n5. loga (x p) = p (loga x) 6. 1logloga\nxxa=\n7. loga x = log log\nlog logb\nbxx\naa= 8. logaxa = x\n9. log log=aayxxy 10. logap\nqx = p\nq logax\nRemember: When base is not mentioned, it is taken as 10.\nIII. Common Logarithms : Logarithms to the base 10 are known as common logarithms.\nIV. The logarithm of a number contains two parts, namely characteristic and mantissa .\nCharacteristic: The integral part of the logarithm of a number is called its characteristic.\nCase I : When the number is greater than 1.\nIn this case, the characteristic is one less than the number of digits to the left of the decimal point in the\ngiven number.\nCase II : When the number is less than 1.\nIn this case, the characteristic is one more than the number of zeros between the decimal point and the\nfirst significant digit of the number and it is negative.\nInstead of – 1, – 2, etc. we write, 1 (one bar), 2 (two bar), etc.\nExample:\nNumber Characteristic Number Characteristic\n348.25 2 0.6173 1\n46.583 1 0.03125 2\n9.2193 0 0.00125 3\nMantissa: The decimal part of the logarithm of a number is known as its mantissa.\nFor mantissa, we look through log table.",
+  "formulas": [
+    "I. Logarithm : If a is a positive real number, other than 1 and am = x, then we write : m = loga x and we say",
+    "( i) 103 = 1000 ⇒ log10 1000 = 3 (ii) 34 = 81 ⇒ log3 81 = 4",
+    "( ii) 3128−= ⇒ 21log 38=− ( iv) (.1)2 = .01 ⇒ log(.1) ·01 = 2",
+    "1. loga (xy) = loga x + loga y 2. log log – loga aaxxyy=",
+    "3. logx x = 1 4. loga 1 = 0",
+    "5. loga (x p) = p (loga x) 6. 1logloga",
+    "7. loga x = log log",
+    "aa= 8. logaxa = x",
+    "9. log log=aayxxy 10. logap",
+    "qx = p"
+  ],
+  "solved_examples": [
+    {
+      "num": 1,
+      "question": "Evaluate : (i) log3 27 (ii) 71log343 (iii) log100 (0.01) ( iv) log8128",
+      "solution": "(i) log327 = log333 = 3 log33 = 3. [ log33 = 1]\n298 QUANTITATIVE APTITUDE\n(ii)   =   77 311log log343 7 = log77 –3 = –3 log77 = – 3.\n(iii) Let log100 (0.01) = 1001log100 = log100(100)–1 = – 1 log100 100 = –1.\n(iv) log8128 = == 37\n2277log (2 ) log 2 .33"
+    },
+    {
+      "num": 2,
+      "question": "Evaluate: (i) log7 1 = 0 (ii) log34 34 (iii) 36log64",
+      "solution": "(i) We know that loga 1 = 0, so log7 1 = 0.\n( ii) We know that loga a = 1, so log34 34 = 1.\n( iii) We know that a loga x = x.\nNow, 36log64 = 62 (log6 4) = 6 log6 (4 2) = 6log616 = 16."
+    },
+    {
+      "num": 3,
+      "question": "If 8x1log = 3 ,3 find the value of x.",
+      "solution": "×= ⇔ = = = ==3 10\n10/3 3/2 10/3 5 23\n810l og ( 8) (2 ) 2 2 32.3xx"
+    },
+    {
+      "num": 4,
+      "question": "Evaluate : (i) log5 3 × log27 25 (ii) log9 27 – log27 9",
+      "solution": "(i) × =× =× =× =2\n5 27 3log 3 log 25 log 3 log (5 ) log 3 2 log 5 2log 3 log 25 .log 5 log 27 log 5 log 5 3 log 3 3 log (3 )\n(ii) Let log9 27 = n. Then, 9n = 27 ⇔ 32n = 33 ⇔ 2n = 3 ⇔ n = 3.2\nAgain, let log27 9 = m.\nThen, 27m = 9 ⇔ 33m = 32 ⇔ 3m = 2 ⇔ m = 2.3\n∴ log9 27 – log27 9 = ( n – m) = −=32 5.23 6"
+    },
+    {
+      "num": 5,
+      "question": "Simplify : \n75 5 32log – 2 log + log16 9 243",
+      "solution": "− + =− + 275 5 32 75 5 32log 2 log log log log log16 9 243 16 9 243\n= −+75 25 32log log log16 81 243 = 75 32 81log log 2.16 243 25××="
+    },
+    {
+      "num": 6,
+      "question": "If log2 [log3 (log2 x)] = 1, find the value of x. (M.B.A., 2005)",
+      "solution": "log2 [log3 (log2 x)] = 1 ⇒ log3 (log2 x) = 21 = 2 ⇒ log2 x = 32 = 9."
+    },
+    {
+      "num": 7,
+      "question": "If log10(x2 – 6x + 45) = 2, find the value of x. (R.R.B., 2006)",
+      "solution": "log10 ( x2 – 6x + 45) = 2 ⇒ x2 – 6x + 45 = 102 = 100\n⇒ x2 – 6x – 55 = 0 ⇒ x2 – 11 x + 5x – 55 = 0\n⇒ x (x – 11) + 5 ( x – 11) = 0 ⇒ (x – 11) ( x + 5) = 0\n⇒ x = 11 or x = – 5."
+    },
+    {
+      "num": 8,
+      "question": "Find the value of x which satisfies the relation log10 3 + log10 (4x + 1) = log10 (x + 1) + 1 (M.B.A., 2002)",
+      "solution": "log10 3 + log10 (4x + 1) = log10 (x + 1) + 1\n⇔ log10 3 + log10 (4x + 1) = log10 (x + 1) + log10 10\n⇔ log10 [3 (4 x + 1)] = log10 [10 ( x + 1)]\n⇔ 3 (4x + 1) = 10 ( x + 1) ⇔ 12 x + 3 = 10x + 10 ⇔ 2x = 7 ⇔ x = 7.2"
+    },
+    {
+      "num": 9,
+      "question": "Simplify :\nxy yz zx111\nlog (xyz) log (xyz) log (xyz)\n++ \n (M.A.T., 2005)",
+      "solution": "Given expression = logxyz (xy) + logxyz (yz) + logxyz (zx)\n= logxyz (xy × yz × zx) = logxyz (xyz)2\n= 2 logxyz (xyz) = 2 × 1 = 2 =1logloga\nxxa"
+    },
+    {
+      "num": 10,
+      "question": "If logab = ==bc11 k, log c and log a ,23 5 find the value of k. (M.A.T., 2006)",
+      "solution": "logab = ==11, log , log235bckca ⇒ ===log log log 11,,log 2 log 3 log 5bca k\nabc\n⇒ × × =××log log log 11\nlog log log 2 3 5bca k\nabc ⇒ 30k = 1 ⇒ k = 30."
+    },
+    {
+      "num": 11,
+      "question": "If log10 2 = 0.30103 , find the value of log10 50.",
+      "solution": "log1050 = log10 100\n2 = log10 100 – log10 2 = 2 – 0.30103 = 1.69897."
+    },
+    {
+      "num": 12,
+      "question": "If log 2 = 0.3010 and log 3 = 0.4771 , find the values of :\n( i) log 25 (ii) log 4.5",
+      "solution": "(i) log 25 = 100log4 = log 100 – log 4 = 2 – 2 log 2 = (2 – 2 × 0.3010) = 1.398.\n(ii) log 4.5 = 9log2 = log 9 – log 2 = 2 log 3 – log 2\n= (2 × 0.4771 – 0.3010) = 0.6532"
+    },
+    {
+      "num": 13,
+      "question": "If log 2 = 0.30103 , find the number of digits in 256. (M.A.T. 2005)",
+      "solution": "log (256) = 56 log 2 = (56 × 0.30103) = 16.85768.\nIts characteristic is 16. Hence, the number of digits in 256 is 17."
+    }
+  ],
+  "exercise_questions": [
+    {
+      "num": 1,
+      "question": "The value of log2 16 is",
+      "options": [
+        [
+          "a",
+          "1\n8"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "16"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 2,
+      "question": "The value of log343 7 is",
+      "options": [
+        [
+          "a",
+          "1\n3"
+        ],
+        [
+          "b",
+          "– 3"
+        ],
+        [
+          "c",
+          "−1\n3"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 3,
+      "question": "The value of log5 (125) (625)\n25 is equal to (M.B.A., 2011 )",
+      "options": [
+        [
+          "a",
+          "725"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "3125"
+        ],
+        [
+          "d",
+          "6"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 4,
+      "question": "The value of 2log 32 is",
+      "options": [
+        [
+          "a",
+          "5\n2"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 5,
+      "question": "Determine the value of 321log .18 (M.A.T., 2005)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "– 2"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3 6. The value of log10 (.0001) is"
+        ],
+        [
+          "a",
+          "1\n4"
+        ],
+        [
+          "b",
+          "1–4"
+        ],
+        [
+          "c",
+          "– 4"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 7,
+      "question": "The value of log.01(1000) is",
+      "options": [
+        [
+          "a",
+          "1\n3"
+        ],
+        [
+          "b",
+          "1–3"
+        ],
+        [
+          "c",
+          "32"
+        ],
+        [
+          "d",
+          "3–2"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 8,
+      "question": "What is the value of [log10 (5 log10 100)]2?\n(M.B.A., 2010)",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "25"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 9,
+      "question": "The logarithm of 0.0625 to the base 2 is",
+      "options": [
+        [
+          "a",
+          "– 4"
+        ],
+        [
+          "b",
+          "– 2"
+        ],
+        [
+          "c",
+          "0.25"
+        ],
+        [
+          "d",
+          "0.5"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 10,
+      "question": "The logarithm of 0.00001 to the base 0.01 is equal\nto",
+      "options": [
+        [
+          "a",
+          "5–2"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "5\n300 QUANTITATIVE APTITUDE"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 11,
+      "question": "If log3 x = – 2, then x is equal to",
+      "options": [
+        [
+          "a",
+          "– 9"
+        ],
+        [
+          "b",
+          "– 6"
+        ],
+        [
+          "c",
+          "– 8"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 12,
+      "question": "If log8x = 2,3 then the value of x is",
+      "options": [
+        [
+          "a",
+          "3\n4"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 13,
+      "question": "If log8 p = 25 and log2 q = 5, then",
+      "options": [
+        [
+          "a",
+          "p = q15"
+        ],
+        [
+          "b",
+          "p2 = q3"
+        ],
+        [
+          "c",
+          "p = q5"
+        ],
+        [
+          "d",
+          "p3 = q"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 14,
+      "question": "If 91log ,16 2x=−  then x is equal to",
+      "options": [
+        [
+          "a",
+          "3–4"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "81\n256"
+        ],
+        [
+          "d",
+          "256"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 15,
+      "question": "If logx 4 = 0.4, then the value of x is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "32"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 16,
+      "question": "If log10000 x = 1–,4 then x is equal to\n(N.M.A.T., 2006)",
+      "options": [
+        [
+          "a",
+          "1\n10"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\n1000"
+        ],
+        [
+          "d",
+          "1\n10000"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 17,
+      "question": "If logx 4 = 1,4 then x is equal to",
+      "options": [
+        [
+          "a",
+          "16"
+        ],
+        [
+          "b",
+          "64"
+        ],
+        [
+          "c",
+          "128"
+        ],
+        [
+          "d",
+          "256"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 18,
+      "question": "If logx (0.1) = – 1,3 then the value of x is",
+      "options": [
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "100"
+        ],
+        [
+          "c",
+          "1000"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 19,
+      "question": "If log32 x = 0.8, then x is equal to",
+      "options": [
+        [
+          "a",
+          "25.6"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "12.8"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 20,
+      "question": "If logx y = 100 and log2 x = 10, then the value of y\nis",
+      "options": [
+        [
+          "a",
+          "210"
+        ],
+        [
+          "b",
+          "2100"
+        ],
+        [
+          "c",
+          "21000"
+        ],
+        [
+          "d",
+          "210000"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 21,
+      "question": "The value of log(– 1/3) 81 is equal to",
+      "options": [
+        [
+          "a",
+          "– 27"
+        ],
+        [
+          "b",
+          "– 4"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "27"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 22,
+      "question": "The value of 23log (1728) is",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "6"
+        ],
+        [
+          "d",
+          "9 23. log 8\nlog 8 is equal to  (M.B.A. 2004, I.A.F., 2002)"
+        ],
+        [
+          "a",
+          "1\n8"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "1\n2"
+        ],
+        [
+          "d",
+          "1"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 24,
+      "question": "Which of the following statements is not correct ?\n(M.B.A., 2003)",
+      "options": [
+        [
+          "a",
+          "log10 10 = 1"
+        ],
+        [
+          "b",
+          "log (2 + 3) = log (2 × 3)"
+        ],
+        [
+          "c",
+          "log10 1 = 0"
+        ],
+        [
+          "d",
+          "log (1 + 2 + 3) = log 1 + log 2 + log 3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 25,
+      "question": "The value of 10\n106 log 1000\n3 log 100 is equal to (C.D.S., 2002)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3\n 26. log10 (10 × 102 × 103 × ...... × 109) is"
+        ],
+        [
+          "a",
+          "10"
+        ],
+        [
+          "b",
+          "20"
+        ],
+        [
+          "c",
+          "45"
+        ],
+        [
+          "d",
+          "55"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 27,
+      "question": "The value of log2 (log5 625) is :",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "15"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 28,
+      "question": "If log2 [log3 (log2 x)] = 1, then x is equal to :\n(M.B.A., 2007)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "12"
+        ],
+        [
+          "c",
+          "128"
+        ],
+        [
+          "d",
+          "512\n 29. log10 log10 log10 (101010) is equal to"
+        ],
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 30,
+      "question": "The value of log2 log2 log3 log3 273 is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 31,
+      "question": "The value of log2 [log2 {log4 (log4 2564)}] is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 32,
+      "question": "If ax = by, then",
+      "options": [
+        [
+          "a",
+          "= logax\nby"
+        ],
+        [
+          "b",
+          "=log\nlogax\nby"
+        ],
+        [
+          "c",
+          "=loglogay\nbx"
+        ],
+        [
+          "d",
+          "None of these\n 33. log 360 is equal to"
+        ],
+        [
+          "a",
+          "2 log 2 + 3 log 3"
+        ],
+        [
+          "b",
+          "3 log 2 + 2 log 3"
+        ],
+        [
+          "c",
+          "3 log 2 + 2 log 3 – log 5"
+        ],
+        [
+          "d",
+          "3 log 2 + 2 log 3 + log 5\n 34.  10 10 10 1026 119 13 64log log – log – log51 91 32 39+  is equal to"
+        ],
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 35,
+      "question": "The value of −+ 10 10 101log 125 2 log 4 log 323 is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "2"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 36,
+      "question": "The value of log10 ++10111 log 123 up to 198 terms\nis equal to",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "10"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 37,
+      "question": "What is the value of the following expression?\n  +     9 15 35log – log log14 16 24 (I.I.F.T., 2005)",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3\n 38. +− =10 10 1012 log 5 log 8 log 4 ?2 (M.B.A., 2002)"
+        ],
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "2 + 2 log10 2"
+        ],
+        [
+          "d",
+          "4 – 4 log10 2"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 39,
+      "question": "The value of log102 + 16 log10\n++10 1016 25 8112 log 7 log15 24 80 is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 40,
+      "question": "If loga (ab) = x, then logb (ab) is (M.A.T., 2002)",
+      "options": [
+        [
+          "a",
+          "1\nx"
+        ],
+        [
+          "b",
+          "+1x\nx"
+        ],
+        [
+          "c",
+          "−1x\nx"
+        ],
+        [
+          "d",
+          "–1x\nx"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 41,
+      "question": "If logam = x, then 11log\nam equals",
+      "options": [
+        [
+          "a",
+          "1–x"
+        ],
+        [
+          "b",
+          "1\nx"
+        ],
+        [
+          "c",
+          "– x"
+        ],
+        [
+          "d",
+          "x"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 42,
+      "question": "If log102 = a and log103 = b, then log5 12 equals\n(M.B.A., 2010)",
+      "options": [
+        [
+          "a",
+          "+\n+1ab\na"
+        ],
+        [
+          "b",
+          "+\n+2\n1ab\na"
+        ],
+        [
+          "c",
+          "+\n+2\n1ab\na"
+        ],
+        [
+          "d",
+          "+2\n1–ab\na"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 43,
+      "question": "If log 2 = x, log 3 = y and log 7 = z, then the value\nof log 3(4. 63) is",
+      "options": [
+        [
+          "a",
+          "+−21233xyz"
+        ],
+        [
+          "b",
+          "++21233xyz"
+        ],
+        [
+          "c",
+          "−+21233xyz"
+        ],
+        [
+          "d",
+          "−+ +21233xyz   44. If log4 x + log2 x = 6, then x is equal to"
+        ],
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "4"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "16"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 45,
+      "question": "If log10 (x2 – 6x + 10) = 0, then the value of x is",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 46,
+      "question": "If log10 x + log10 y = 3 and log10 x – log10 y = 1,\nthen x and y are respectively",
+      "options": [
+        [
+          "a",
+          "10 and 100"
+        ],
+        [
+          "b",
+          "100 and 10"
+        ],
+        [
+          "c",
+          "1000 and 100"
+        ],
+        [
+          "d",
+          "100 and 1000"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 47,
+      "question": "If log10 x + log10 5 = 2, then x equals",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "20"
+        ],
+        [
+          "c",
+          "25"
+        ],
+        [
+          "d",
+          "100"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 48,
+      "question": "If 8811log log ,63x+= then the value of x is",
+      "options": [
+        [
+          "a",
+          "12"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "18"
+        ],
+        [
+          "d",
+          "24"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 49,
+      "question": "If log10 125 + log10 8 = x, then x is equal to\n(M.B.A., 2005)",
+      "options": [
+        [
+          "a",
+          "1\n3"
+        ],
+        [
+          "b",
+          ".064"
+        ],
+        [
+          "c",
+          "– 3"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 50,
+      "question": "The value of (log9 27 + log8 32) is",
+      "options": [
+        [
+          "a",
+          "7\n2"
+        ],
+        [
+          "b",
+          "19"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "7"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 51,
+      "question": "(log5 3) × (log3 625) equals",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "2"
+        ],
+        [
+          "c",
+          "3"
+        ],
+        [
+          "d",
+          "4"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 52,
+      "question": "(log5 5) (log4 9) (log3 2) is equal to",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 53,
+      "question": "If log12 27 = a, then log6 16 is",
+      "options": [
+        [
+          "a",
+          "3\n4 (3 )a\na−\n+"
+        ],
+        [
+          "b",
+          "3\n4 (3 )a\na+\n−"
+        ],
+        [
+          "c",
+          "4(3 )\n(3 )a\na+\n−"
+        ],
+        [
+          "d",
+          "4 (3 – )\n(3 )a\na+"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 54,
+      "question": "If log10 5 + log10 (5x + 1) = log10 (x + 5) + 1, then x\nis equal to",
+      "options": [
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "10"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 55,
+      "question": "If log5 (x2 + x) – log5 (x + 1) = 2, then the value of\nx is (M.B.A., 2007)",
+      "options": [
+        [
+          "a",
+          "5"
+        ],
+        [
+          "b",
+          "10"
+        ],
+        [
+          "c",
+          "25"
+        ],
+        [
+          "d",
+          "32\n302 QUANTITATIVE APTITUDE\n 56. 1(log log )2xy+  will equal log \n2xy+ if \n(R.R.B., 2005)"
+        ],
+        [
+          "a",
+          "y = 0"
+        ],
+        [
+          "b",
+          "xy="
+        ],
+        [
+          "c",
+          "x = y"
+        ],
+        [
+          "d",
+          "2yx="
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 57,
+      "question": "The value of\n345111\nlog 60 log 60 log 60++ \n is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "5"
+        ],
+        [
+          "d",
+          "60"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 58,
+      "question": "The value of (log3 4) (log4 5) (log5 6) (log6 7) (log7\n8) (log8 9) is",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "7"
+        ],
+        [
+          "c",
+          "8"
+        ],
+        [
+          "d",
+          "33"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 59,
+      "question": "The value of 16log45 is",
+      "options": [
+        [
+          "a",
+          "5\n64"
+        ],
+        [
+          "b",
+          "5"
+        ],
+        [
+          "c",
+          "16"
+        ],
+        [
+          "d",
+          "25"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 60,
+      "question": "If log x + log y = log ( x + y), then",
+      "options": [
+        [
+          "a",
+          "x = y"
+        ],
+        [
+          "b",
+          "xy = 1"
+        ],
+        [
+          "c",
+          "1xyx−="
+        ],
+        [
+          "d",
+          "1xyx=−"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 61,
+      "question": "If log logab\nba+ = log ( a + b), then (M.B.A., 2007)",
+      "options": [
+        [
+          "a",
+          "a + b = 1"
+        ],
+        [
+          "b",
+          "a – b = 1"
+        ],
+        [
+          "c",
+          "a = b"
+        ],
+        [
+          "d",
+          "a2 – b2 = 1\n 62. 222\nlog log logabc\nbc ac ab   ++           is equal to \n(M.B.A., 2006)"
+        ],
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "abc\n 63. 111\nlog log logabcbca××  is equal to   \n (Hotel Management, 2010)"
+        ],
+        [
+          "a",
+          "a + b + c"
+        ],
+        [
+          "b",
+          "abc"
+        ],
+        [
+          "c",
+          "0"
+        ],
+        [
+          "d",
+          "1\n 64. 111\n(log ) 1 (log ) 1 (log ) 1abcbc ca ab++ +++ is equal to\n  (I.I.F.T., 2005)"
+        ],
+        [
+          "a",
+          "1"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 65,
+      "question": "The value of\n( / )( / )( / )111\nlog log logpq qr rp xxx\n++ \n is",
+      "options": [
+        [
+          "a",
+          "0"
+        ],
+        [
+          "b",
+          "1"
+        ],
+        [
+          "c",
+          "2"
+        ],
+        [
+          "d",
+          "3 66. If log10 7 = a, then 101log70\n is equal to\n (C.D.S., 2003)"
+        ],
+        [
+          "a",
+          "– (1 + a)"
+        ],
+        [
+          "b",
+          "(1 + a) – 1"
+        ],
+        [
+          "c",
+          "10a"
+        ],
+        [
+          "d",
+          "1\n10a"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 67,
+      "question": "If a = bx, b = cy and c = az, then the value of xyz is\nequal to",
+      "options": [
+        [
+          "a",
+          "– 1"
+        ],
+        [
+          "b",
+          "0"
+        ],
+        [
+          "c",
+          "1"
+        ],
+        [
+          "d",
+          "abc"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 68,
+      "question": "If log x – 5 log 3 = – 2, then x equals\n(M.B.A., 2011)",
+      "options": [
+        [
+          "a",
+          "0.8"
+        ],
+        [
+          "b",
+          "0.81"
+        ],
+        [
+          "c",
+          "1.25"
+        ],
+        [
+          "d",
+          "2.43"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 69,
+      "question": "If a = b2 = c3 = d4, then the value of loga (abcd) would\nbe (M.B.A., 2008)",
+      "options": [
+        [
+          "a",
+          "loga1 + loga2 + loga3 + loga4"
+        ],
+        [
+          "b",
+          "loga 24"
+        ],
+        [
+          "c",
+          "1111234+++"
+        ],
+        [
+          "d",
+          "11112! 3! 4!+++"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 70,
+      "question": "If log3x + log9 x2 + log27x3 = 9, then x equals\n(M.B.A., 2010)",
+      "options": [
+        [
+          "a",
+          "3"
+        ],
+        [
+          "b",
+          "9"
+        ],
+        [
+          "c",
+          "27"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 71,
+      "question": "If log7 log5 ( 5 ) 0,xx++ = what is the value\nof x? (M.B.A., 2009)",
+      "options": [
+        [
+          "a",
+          "2"
+        ],
+        [
+          "b",
+          "3"
+        ],
+        [
+          "c",
+          "4"
+        ],
+        [
+          "d",
+          "5"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 72,
+      "question": "If a = log8 225 and b = log2 15, then a in terms of\nb, is (M.B.A., 2010)",
+      "options": [
+        [
+          "a",
+          "2b"
+        ],
+        [
+          "b",
+          "3b2"
+        ],
+        [
+          "c",
+          "b"
+        ],
+        [
+          "d",
+          "3\n2b"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 73,
+      "question": "If log 27 = 1.431, then the value of log 9 is",
+      "options": [
+        [
+          "a",
+          "0.934"
+        ],
+        [
+          "b",
+          "0.945"
+        ],
+        [
+          "c",
+          "0.954"
+        ],
+        [
+          "d",
+          "0.958"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 74,
+      "question": "If log10 2 = 0.3010, then log2 10 is equal to",
+      "options": [
+        [
+          "a",
+          "699\n301"
+        ],
+        [
+          "b",
+          "1000"
+        ],
+        [
+          "c",
+          "0.3010"
+        ],
+        [
+          "d",
+          "0.6990"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 75,
+      "question": "If log10 2 = 0.3010, the value of log10 5 is",
+      "options": [
+        [
+          "a",
+          "0.3241"
+        ],
+        [
+          "b",
+          "0.6911"
+        ],
+        [
+          "c",
+          "0.6990"
+        ],
+        [
+          "d",
+          "0.7525"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 76,
+      "question": "If log10 2 = 0.3010, the value of log10 80 is",
+      "options": [
+        [
+          "a",
+          "1.6020"
+        ],
+        [
+          "b",
+          "1.9030"
+        ],
+        [
+          "c",
+          "3.9030"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 77,
+      "question": "If log 3 = 0.477 and (1000)x = 3, then x equals",
+      "options": [
+        [
+          "a",
+          "0.0159"
+        ],
+        [
+          "b",
+          "0.0477"
+        ],
+        [
+          "c",
+          "0.159"
+        ],
+        [
+          "d",
+          "10"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 78,
+      "question": "If log10 2 = 0.3010, the value of log10 25 is",
+      "options": [
+        [
+          "a",
+          "0.6020"
+        ],
+        [
+          "b",
+          "1.2040"
+        ],
+        [
+          "c",
+          "1.3980"
+        ],
+        [
+          "d",
+          "1.5050"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 79,
+      "question": "If log1020 = 1.3010 and log1030 = 1.4771, then log10\n(60000) is equal to",
+      "options": [
+        [
+          "a",
+          "0.7781"
+        ],
+        [
+          "b",
+          "1.7781"
+        ],
+        [
+          "c",
+          "2.7781"
+        ],
+        [
+          "d",
+          "4.7781"
+        ]
+      ],
+      "answer": "d"
+    },
+    {
+      "num": 80,
+      "question": "If log 2 = 0.3010 and log 3 = 0.4771, the value of\nlog5 512 is (M.A.T., 2002)",
+      "options": [
+        [
+          "a",
+          "2.870"
+        ],
+        [
+          "b",
+          "2.967"
+        ],
+        [
+          "c",
+          "3.876"
+        ],
+        [
+          "d",
+          "3.912"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 81,
+      "question": "If log103 = 0.4771 and log107 = 0.8451, then the value\nof log101233 is equal to",
+      "options": [
+        [
+          "a",
+          "0.368"
+        ],
+        [
+          "b",
+          "1.356"
+        ],
+        [
+          "c",
+          "1.368"
+        ],
+        [
+          "d",
+          "1.477"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 82,
+      "question": "If log10 2 = 0.3010 and log10 3 = 0.4771, then the\nvalue of log10 1.5 is",
+      "options": [
+        [
+          "a",
+          "0.1761"
+        ],
+        [
+          "b",
+          "0.7116"
+        ],
+        [
+          "c",
+          "0.7161"
+        ],
+        [
+          "d",
+          "0.7611"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 83,
+      "question": "If log10 2 = 0.3010 and log10 7 = 0.8451, then the\nvalue of log10 2.8 is",
+      "options": [
+        [
+          "a",
+          "0.4471"
+        ],
+        [
+          "b",
+          "1.4471"
+        ],
+        [
+          "c",
+          "2.4471"
+        ],
+        [
+          "d",
+          "None of these"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 84,
+      "question": "If log (0.57) = 1.756, then the value of log 57 + log\n(0.57)3 + log 0.57 is",
+      "options": [
+        [
+          "a",
+          "0.902"
+        ],
+        [
+          "b",
+          "2.146"
+        ],
+        [
+          "c",
+          "1.902"
+        ],
+        [
+          "d",
+          "1.146 85. If the logarithm of a number is – 3.153, what are \ncharacteristic and mantisa? (M.B.A., 2009)"
+        ],
+        [
+          "a",
+          "Characteristic = – 4, mantissa = 0.847"
+        ],
+        [
+          "b",
+          "Characteristic = – 3, mantissa = – 0.153"
+        ],
+        [
+          "c",
+          "Characteristic = 4, mantissa = – 0.847"
+        ],
+        [
+          "d",
+          "Characteristic = 3, mantissa = – 0.153"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 86,
+      "question": "If log 2 = 0.30103, the number of digits in 264 is",
+      "options": [
+        [
+          "a",
+          "18"
+        ],
+        [
+          "b",
+          "19"
+        ],
+        [
+          "c",
+          "20"
+        ],
+        [
+          "d",
+          "21"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 87,
+      "question": "If log 2 = 0.30103, the number of digits in 450 is\n(Hotel Management, 2009)",
+      "options": [
+        [
+          "a",
+          "30"
+        ],
+        [
+          "b",
+          "31"
+        ],
+        [
+          "c",
+          "100"
+        ],
+        [
+          "d",
+          "200"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 88,
+      "question": "If log 2 = 0.30103, then the number of digits in 520\nis",
+      "options": [
+        [
+          "a",
+          "14"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "18"
+        ],
+        [
+          "d",
+          "25"
+        ]
+      ],
+      "answer": "a"
+    },
+    {
+      "num": 89,
+      "question": "If log 2 = 0.30103, log 3 = 0.47712, then the number\nof digits in 620 is",
+      "options": [
+        [
+          "a",
+          "15"
+        ],
+        [
+          "b",
+          "16"
+        ],
+        [
+          "c",
+          "17"
+        ],
+        [
+          "d",
+          "18"
+        ]
+      ],
+      "answer": "b"
+    },
+    {
+      "num": 90,
+      "question": "The number of digits in 49 × 517, when expressed\nin usual form, is (A.A.O. Exam, 2009)",
+      "options": [
+        [
+          "a",
+          "16"
+        ],
+        [
+          "b",
+          "17"
+        ],
+        [
+          "c",
+          "18"
+        ],
+        [
+          "d",
+          "19"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 91,
+      "question": "If log 3 log (3x – 2) and log (3x + 4) are in arithmetic\nprogression, then x is equal to (IIFT, 2012)",
+      "options": [
+        [
+          "a",
+          "8/3"
+        ],
+        [
+          "b",
+          "log 38"
+        ],
+        [
+          "c",
+          "log 23"
+        ],
+        [
+          "d",
+          "8"
+        ]
+      ],
+      "answer": "c"
+    },
+    {
+      "num": 92,
+      "question": "If log10a = p and log10b = q , then what is log10 (apbq)\nequal to ? (CDS, 2012)",
+      "options": [
+        [
+          "a",
+          "p2 + q2"
+        ],
+        [
+          "b",
+          "p2 – q2"
+        ],
+        [
+          "c",
+          "p2q2"
+        ],
+        [
+          "d",
+          "2\n2p\nq\n  ANSWERS"
+        ]
+      ],
+      "answer": "a"
+    }
+  ],
+  "total_examples_parsed": 13,
+  "total_questions_parsed": 78,
+  "total_answered": 78
+}

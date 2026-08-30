@@ -1,0 +1,353 @@
+[
+  {
+    "num": 1,
+    "title": "Number System",
+    "section": "Arithmetical Ability",
+    "formulas": 30,
+    "examples": 30,
+    "questions": 80,
+    "answered": 293
+  },
+  {
+    "num": 2,
+    "title": "H.C.F. and L.C.M. of Numbers",
+    "section": "Arithmetical Ability",
+    "formulas": 3,
+    "examples": 30,
+    "questions": 80,
+    "answered": 113
+  },
+  {
+    "num": 3,
+    "title": "Decimal Fractions",
+    "section": "Arithmetical Ability",
+    "formulas": 22,
+    "examples": 25,
+    "questions": 80,
+    "answered": 104
+  },
+  {
+    "num": 4,
+    "title": "Simplification",
+    "section": "Arithmetical Ability",
+    "formulas": 0,
+    "examples": 30,
+    "questions": 80,
+    "answered": 338
+  },
+  {
+    "num": 5,
+    "title": "Square Roots and Cube Roots",
+    "section": "Arithmetical Ability",
+    "formulas": 5,
+    "examples": 30,
+    "questions": 80,
+    "answered": 102
+  },
+  {
+    "num": 6,
+    "title": "Average",
+    "section": "Arithmetical Ability",
+    "formulas": 1,
+    "examples": 26,
+    "questions": 54,
+    "answered": 54
+  },
+  {
+    "num": 7,
+    "title": "Problems on Numbers",
+    "section": "Arithmetical Ability",
+    "formulas": 0,
+    "examples": 21,
+    "questions": 80,
+    "answered": 121
+  },
+  {
+    "num": 8,
+    "title": "Problems on Ages",
+    "section": "Arithmetical Ability",
+    "formulas": 0,
+    "examples": 7,
+    "questions": 47,
+    "answered": 47
+  },
+  {
+    "num": 9,
+    "title": "Surds and Indices",
+    "section": "Arithmetical Ability",
+    "formulas": 7,
+    "examples": 23,
+    "questions": 80,
+    "answered": 86
+  },
+  {
+    "num": 10,
+    "title": "Logarithms",
+    "section": "Arithmetical Ability",
+    "formulas": 10,
+    "examples": 13,
+    "questions": 78,
+    "answered": 78
+  },
+  {
+    "num": 11,
+    "title": "Percentage",
+    "section": "Arithmetical Ability",
+    "formulas": 8,
+    "examples": 30,
+    "questions": 80,
+    "answered": 298
+  },
+  {
+    "num": 12,
+    "title": "Profit and Loss",
+    "section": "Arithmetical Ability",
+    "formulas": 10,
+    "examples": 30,
+    "questions": 80,
+    "answered": 274
+  },
+  {
+    "num": 13,
+    "title": "Ratio and Proportion",
+    "section": "Arithmetical Ability",
+    "formulas": 10,
+    "examples": 30,
+    "questions": 80,
+    "answered": 206
+  },
+  {
+    "num": 14,
+    "title": "Partnership",
+    "section": "Arithmetical Ability",
+    "formulas": 30,
+    "examples": 0,
+    "questions": 62,
+    "answered": 62
+  },
+  {
+    "num": 15,
+    "title": "Chain Rule",
+    "section": "Arithmetical Ability",
+    "formulas": 0,
+    "examples": 15,
+    "questions": 51,
+    "answered": 51
+  },
+  {
+    "num": 16,
+    "title": "Pipes and Cisterns",
+    "section": "Arithmetical Ability",
+    "formulas": 4,
+    "examples": 16,
+    "questions": 41,
+    "answered": 41
+  },
+  {
+    "num": 17,
+    "title": "Time and Work",
+    "section": "Arithmetical Ability",
+    "formulas": 4,
+    "examples": 22,
+    "questions": 80,
+    "answered": 99
+  },
+  {
+    "num": 18,
+    "title": "Time and Distance",
+    "section": "Arithmetical Ability",
+    "formulas": 30,
+    "examples": 0,
+    "questions": 80,
+    "answered": 171
+  },
+  {
+    "num": 19,
+    "title": "Boats and Streams",
+    "section": "Arithmetical Ability",
+    "formulas": 4,
+    "examples": 9,
+    "questions": 32,
+    "answered": 32
+  },
+  {
+    "num": 20,
+    "title": "Problems on Trains",
+    "section": "Arithmetical Ability",
+    "formulas": 6,
+    "examples": 15,
+    "questions": 68,
+    "answered": 68
+  },
+  {
+    "num": 21,
+    "title": "Alligation or Mixture",
+    "section": "Arithmetical Ability",
+    "formulas": 2,
+    "examples": 5,
+    "questions": 20,
+    "answered": 20
+  },
+  {
+    "num": 22,
+    "title": "Simple Interest",
+    "section": "Arithmetical Ability",
+    "formulas": 2,
+    "examples": 19,
+    "questions": 80,
+    "answered": 96
+  },
+  {
+    "num": 23,
+    "title": "Compound Interest",
+    "section": "Arithmetical Ability",
+    "formulas": 6,
+    "examples": 20,
+    "questions": 64,
+    "answered": 63
+  },
+  {
+    "num": 24,
+    "title": "Area",
+    "section": "Arithmetical Ability",
+    "formulas": 28,
+    "examples": 30,
+    "questions": 80,
+    "answered": 388
+  },
+  {
+    "num": 25,
+    "title": "Volume and Surface Area",
+    "section": "Arithmetical Ability",
+    "formulas": 26,
+    "examples": 30,
+    "questions": 80,
+    "answered": 283
+  },
+  {
+    "num": 26,
+    "title": "Races and Games of Skill",
+    "section": "Arithmetical Ability",
+    "formulas": 2,
+    "examples": 8,
+    "questions": 4,
+    "answered": 4
+  },
+  {
+    "num": 27,
+    "title": "Calendar",
+    "section": "Arithmetical Ability",
+    "formulas": 8,
+    "examples": 5,
+    "questions": 0,
+    "answered": 0
+  },
+  {
+    "num": 28,
+    "title": "Clocks",
+    "section": "Arithmetical Ability",
+    "formulas": 5,
+    "examples": 10,
+    "questions": 51,
+    "answered": 51
+  },
+  {
+    "num": 29,
+    "title": "Stocks and Shares",
+    "section": "Arithmetical Ability",
+    "formulas": 5,
+    "examples": 12,
+    "questions": 24,
+    "answered": 24
+  },
+  {
+    "num": 30,
+    "title": "Permutations and Combinations",
+    "section": "Arithmetical Ability",
+    "formulas": 9,
+    "examples": 13,
+    "questions": 46,
+    "answered": 46
+  },
+  {
+    "num": 31,
+    "title": "Probability",
+    "section": "Arithmetical Ability",
+    "formulas": 6,
+    "examples": 7,
+    "questions": 50,
+    "answered": 50
+  },
+  {
+    "num": 32,
+    "title": "True Discount",
+    "section": "Arithmetical Ability",
+    "formulas": 8,
+    "examples": 5,
+    "questions": 14,
+    "answered": 14
+  },
+  {
+    "num": 33,
+    "title": "Banker's Discount",
+    "section": "Arithmetical Ability",
+    "formulas": 0,
+    "examples": 7,
+    "questions": 13,
+    "answered": 13
+  },
+  {
+    "num": 34,
+    "title": "Heights and Distances",
+    "section": "Arithmetical Ability",
+    "formulas": 8,
+    "examples": 6,
+    "questions": 16,
+    "answered": 16
+  },
+  {
+    "num": 35,
+    "title": "Odd Man Out and Series",
+    "section": "Arithmetical Ability",
+    "formulas": 0,
+    "examples": 0,
+    "questions": 2,
+    "answered": 2
+  },
+  {
+    "num": 36,
+    "title": "Tabulation",
+    "section": "Data Interpretation",
+    "formulas": 0,
+    "examples": 0,
+    "questions": 29,
+    "answered": 29
+  },
+  {
+    "num": 37,
+    "title": "Bar Graphs",
+    "section": "Data Interpretation",
+    "formulas": 7,
+    "examples": 0,
+    "questions": 22,
+    "answered": 22
+  },
+  {
+    "num": 38,
+    "title": "Pie Chart",
+    "section": "Data Interpretation",
+    "formulas": 2,
+    "examples": 0,
+    "questions": 26,
+    "answered": 26
+  },
+  {
+    "num": 39,
+    "title": "Line Graphs",
+    "section": "Data Interpretation",
+    "formulas": 4,
+    "examples": 0,
+    "questions": 23,
+    "answered": 23
+  }
+]
