@@ -52,3 +52,13 @@ prompt
 server.log
 # Skills directory
 /skills/
+
+# Sandbox / dev environment artifacts
+/.zscripts/
+/Caddyfile
+/db/
+/download/
+/scripts/
+/upload/
+/worklog.md
+/.zscripts/
