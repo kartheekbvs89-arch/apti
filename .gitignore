@@ -61,4 +61,4 @@ server.log
 /scripts/
 /upload/
 /worklog.md
-/.zscripts/
+/.zscripts/tool-results/
