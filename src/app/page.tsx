@@ -146,14 +146,25 @@ export default function Home() {
           </Button>
         </div>
 
-        {/* Address bar */}
+        {/* Address bar with clickable breadcrumbs */}
         <div className="address-bar flex-1 max-w-3xl">
           <Folder className="h-3.5 w-3.5 text-yellow-500 shrink-0" />
           <span className="address-text">
             {breadcrumbs.map((b, i) => (
               <span key={i}>
                 {i > 0 && <span className="breadcrumb-sep"> › </span>}
-                <span>{b.label}</span>
+                {b.path ? (
+                  <button
+                    type="button"
+                    onClick={() => navigateTo(b.path!, b.treeNode)}
+                    className="hover:text-primary hover:underline cursor-pointer text-left"
+                    title={`Go to ${b.label}`}
+                  >
+                    {b.label}
+                  </button>
+                ) : (
+                  <span className="text-foreground font-medium">{b.label}</span>
+                )}
               </span>
             ))}
           </span>
@@ -1323,26 +1334,40 @@ function parentPath(p: Path): Path {
   return { type: "root" };
 }
 
-function buildBreadcrumbs(p: Path): { label: string }[] {
-  const crumbs: { label: string }[] = [{ label: "Quantitative Aptitude" }];
+function buildBreadcrumbs(p: Path): { label: string; path?: Path; treeNode?: string }[] {
+  const crumbs: { label: string; path?: Path; treeNode?: string }[] = [
+    { label: "Quantitative Aptitude", path: { type: "root" }, treeNode: "root" },
+  ];
   if (p.type === "root") return crumbs;
   if (p.type === "section") {
-    crumbs.push({ label: p.section });
+    crumbs.push({ label: p.section, path: { type: "section", section: p.section }, treeNode: `section-${p.section}` });
     return crumbs;
   }
   if (p.type === "chapter") {
     const ch = CHAPTERS.find((c) => c.num === p.chapterNum);
     if (!ch) return crumbs;
-    crumbs.push({ label: ch.section });
-    crumbs.push({ label: `Ch${ch.num} - ${ch.title}` });
+    crumbs.push({
+      label: ch.section,
+      path: { type: "section", section: ch.section },
+      treeNode: `section-${ch.section}`,
+    });
+    crumbs.push({
+      label: `Ch${ch.num} - ${ch.title}`,
+      path: { type: "chapter", chapterNum: ch.num },
+      treeNode: `chapter-${ch.num}`,
+    });
     if (p.sub) {
       const labels = {
         theory: "Theory",
         formulas: "Formulas",
         examples: "Solved Examples",
         exercise: "Exercise",
-      };
-      crumbs.push({ label: labels[p.sub] });
+      } as const;
+      crumbs.push({
+        label: labels[p.sub],
+        path: { type: "chapter", chapterNum: ch.num, sub: p.sub },
+        treeNode: `chapter-${ch.num}-${p.sub}`,
+      });
     }
     return crumbs;
   }
